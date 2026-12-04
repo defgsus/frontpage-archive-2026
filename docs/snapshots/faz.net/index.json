@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T08:27:04",
+  "timestamp": "2026-12-04T17:30:05",
   "url": "https://www.faz.net/aktuell/",
   "response": {
     "status": 200
@@ -36,6 +36,12 @@
       "text": null
     },
     {
+      "type": "text/javascript",
+      "src": "https://core.dpa-infocom.net/js/dpa.js",
+      "id": null,
+      "text": null
+    },
+    {
       "type": null,
       "src": "https://www.faz.net/suche/widget/widget.wc.js",
       "id": null,
@@ -55,113 +61,142 @@
     },
     {
       "type": "text/javascript",
-      "src": "https://www.faz.net/V6V-cg/E/P/3S3ph2AIZA/GbYifmEkiOQa/OCtlblY_cBA/aGElPX0/NdQB5AQ?v=3f40e1b6-bd4e-86cc-1060-26bc1c2117c9",
+      "src": "https://www.faz.net/V6V-cg/E/P/3S3ph2AIZA/GbYifmEkiOQa/OCtlblY_cBA/F2ZxUE8/WN214AQ?v=a1aec477-d7bf-5e18-cd2f-762a1f371730",
       "id": null,
       "text": null
     }
   ],
   "articles": [
     {
-      "title": "Rente für alle: Wie die Konservativen den deutschen Sozialstaat erfanden",
-      "teaser": "Die Union will Sozialleistungen kürzen, die Sozialdemokraten stemmen sich dagegen? Von wegen: In den vergangenen 150 Jahren lief es mit Bismarck oder Adenauer meist umgekehrt.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/rente-wie-die-cdu-den-deutschen-sozialstaat-erfand-accg-201739283.html"
+      "title": "F.A.Z.-Leser schreiben: Noch mehr Abschiede vom Deutschlandfunk",
+      "teaser": "Unser Leser Simon Härtel hat sich dem Deutschlandfunk Lebewohl gesagt. Er ist nicht der einzige, der mit dem Programm nach der „Reform“ nicht mehr anfangen kann. Eine Auswahl der Stimmen, die uns erreichen.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/f-a-z-leser-verabschieden-sich-vom-deutschlandfunk-201742978.html",
+      "image_url": "https://media0.faz.net/image/w1200/91bbd391c738/w6000h3375x0y504/202612/fa47069e-0da6-422e-92f4-73e0ccd64906/eine-medienvertreterin-haelt.webp",
+      "image_title": "Eine Medienvertreterin hält ein Mikrofon mit der Aufschrift „Deutschlandfunk“ während eines Interviews in der Hand."
     },
     {
-      "title": "FAZ+Rentenpunkte sichern: Wie Sie alles aus Ihrer Rente herausholen",
-      "teaser": "Erziehungszeiten, Elternzeiten, Anrechnungszeiten, Studium: Wer dem Staat nichts schenken will, muss selbst handeln. Wir zeigen Ihnen, wie Sie dabei vorgehen.",
-      "url": "https://www.faz.net/aktuell/finanzen/rente-optimieren-wie-sie-sich-fehlende-rentenpunkte-sichern-accg-201710498.html"
+      "title": "Ein Hörer schaltet ab: Mein Abschied vom Deutschlandfunk",
+      "teaser": "Seit dem Montag dieser Woche sendet der Deutschlandfunk nach neuem Programmschema. Aber auch in neuem Tonfall. Beides zusammen ist einfach zu viel: Adieu eines langjährigen Hörers.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/mein-abschied-vom-deutschlandfunk-adieu-eines-langjaehrigen-hoerers-accg-201736283.html"
+    },
+    {
+      "title": "Deutschlandfunk: Ist das unsouverän",
+      "teaser": "Mit dem Versuch, die Fachmagazine des Deutschlandfunks zu retten, ist der frühere Bürgerrechtler Günter Nooke vor Gericht gescheitert. Die Chefs im Deutschlandradio können durchschnaufen. Einer von ihnen produziert dabei heiße Luft.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/gericht-stoppt-deutschlandfunk-reform-nicht-201730734.html"
+    },
+    {
+      "title": "Deutschland Liveblog: Zwei CDU-Abgeordnete in Sachsen-Anhalt wollen auch AfD-Anträgen zustimmen",
+      "teaser": "Tullner: „Der Unvereinbarkeitsbeschluss ist an sein Ende gekommen“ +++ Grünen-Parteitag beginnt mit Entschuldigung +++ Grimm-Benne will AfD-Ministerpräsidenten verhindern +++ alle Entwicklungen im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-zwei-cdu-abgeordnete-in-sachsen-anhalt-wollen-auch-afd-antraegen-zustimmen-faz-110093143.html",
+      "image_url": "https://media0.faz.net/image/w1200/75d9557357c4/w5568h3132x0y580/202612/b74aa038-b26e-4714-8f08-4a265b0162ad/cdu-politiker-marco-tullner.webp",
+      "image_title": "CDU-Politiker Marco Tullner: „Gewählt, um für die Bürger im Land etwas zu erreichen“"
+    },
+    {
+      "title": "Beitrag im Staatsfernsehen: China schickt die Militärroboter los",
+      "teaser": "Chinas Staatsmedien präsentieren einen humanoiden Militärroboter. Ein wichtiger Partner des Herstellers hat enge Verbindungen zu Nvidia.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/china-schickt-die-militaerroboter-los-201745207.html",
+      "image_url": "https://media0.faz.net/image/w1200/a396654c7624/w2558h1439x0y0/202612/3eb56b5a-fc99-4c60-8c9c-24e807287e40/der-gepanzerte-prototyp-von.webp",
+      "image_title": "Der gepanzerte Prototyp von Norinco"
+    },
+    {
+      "title": "Show im ZDF: Warum „Wetten, dass..?“ mit den Kaulitzens nur verlieren kann",
+      "teaser": "Am Samstag wartet das ZDF mit Bill und Tom Kaulitz bei „Wetten, dass..?“ auf. Das ist die größte Fehlbesetzung, die man sich denken kann.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/wetten-dass-bill-und-tom-kaulitz-sind-die-groesste-fehlbesetzung-die-man-sich-denken-kann-201745352.html",
+      "image_url": "https://media0.faz.net/image/w1200/61b0e0f9fdd1/w5760h3240x200y48/202612/019b2424-86e3-4950-ba64-4dbf67328cad/selbstdarsteller-bill-und-tom.webp",
+      "image_title": "Selbstdarsteller: Bill und Tom Kaulitz sitzen für „Wetten, dass ..?“ auf dem Sofa."
+    },
+    {
+      "title": "Lehre in Frankfurt: Die Goethe-Uni will Griechisch und Latein streichen. Der Aufschrei der Eltern ist groß",
+      "teaser": "Kann man an der Frankfurter Goethe-Uni bald kein Latein und Griechisch mehr studieren? Die geplante Streichung der Gräzistik-Professur bedroht auch die altsprachlichen Gymnasien. Nun protestieren die Eltern.",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/griechisch-und-latein-wie-die-goethe-uni-frankfurt-mit-der-klassischen-philologie-umgeht-201745143.html",
+      "image_url": "https://media0.faz.net/image/w1100/fa23959c7513/w8446h4751x0y878/202509/43601.0.1287138319/grosses-interesse-an-der.webp",
+      "image_title": "Großes Interesse an der Antike: Altgriechisch-Tage „Philhellenia 2025“ am Lessing-Gymnasium"
+    },
+    {
+      "title": "20 Jahre Knut: Von der Mutter verstoßen, von allen geliebt",
+      "teaser": "Vor 20 Jahren wurde Knut geboren. Der kleine Eisbär begeisterte halb Deutschland. Dabei begann seine Geschichte traurig – und endete noch trauriger.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/tiere/eisbaer-knut-vor-20-jahren-begann-seine-geschichte-201742806.html",
+      "image_url": "https://media0.faz.net/image/w1100/824bc5ba2964/w3374h1898x0y167/202612/a8470a6f-cff3-4139-846c-db60cb4755cf/erster-grosser-auftritt-am-23.webp",
+      "image_title": "Erster großer Auftritt: Am 23. März 2007 wurde Knut den Besuchern des Berliner Zoos und der Presse vorgestellt."
+    },
+    {
+      "title": "Kryptographie: Was ist noch sicher vor KI?",
+      "teaser": "KI-Systeme lösen ein mathematisches Problem nach dem anderen. Für die Sicherheit von Internet oder Kryptowährungen verheißt das nichts Gutes.",
+      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/das-mathe-talent-der-ki-gefaehrdet-die-kryptographie-201731666.html",
+      "image_url": "https://media0.faz.net/image/w1100/790f9aa154e2/w7104h3996x0y226/202612/2714f399-11f4-45e2-a4f4-0e0d1487eafd/gitter-kryptographie-anno-1550.webp",
+      "image_title": "Gitter-Kryptographie anno 1550: Replik eines „Cardan-Grille“. Es wurde über einen unverfänglichen Text gelegt. Die Löcher markierten dann die Buchstaben einer darin verborgenen Geheimbotschaft."
+    },
+    {
+      "title": "Jensen Huang im Verhör: „Glauben Sie, Elvis ist noch am Leben?“",
+      "teaser": "Nvidia-Chef Jensen Huang wird vor dem US-Senat scharf attackiert. Und selbst Donald Trump geht auf Distanz.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-vor-dem-us-senat-nvidia-chef-ohne-glaubwuerdigkeit-201744738.html",
+      "image_url": "https://media0.faz.net/image/w920/e048687587b7/w2327h1309x637y318/202612/1552a762-0a3a-470e-88ac-6e62328c286e/habe-nvidias-platz-in-der.webp",
+      "image_title": "„Habe Nvidias Platz in der Geopolitik nicht klar genug gesehen“: Jensen Huang vor dem amerikanischen Senat."
+    },
+    {
+      "title": "Anhörung vor dem Senat: Die Demontage von Jensen Huang",
+      "teaser": "Externer Inhalt von Youtube",
+      "url": "https://www.faz-datenschutz.de/faz",
+      "image_url": "https://media0.faz.net/image/w1860/bf8ac51159fc/w720h1080x600y0/202612/0f22d87a-90dd-4394-866a-374384ed80cc/afp.webp",
+      "image_title": "AFP"
     },
     {
       "title": "Anhörung vor dem Senat: Die Demontage von Jensen Huang",
       "teaser": "Der Nvidia-Chef gibt vor dem Senat ein desaströses Bild ab und weckt weitere Zweifel an seiner Glaubwürdigkeit. Huang ist irreversibel beschädigt – und auch Trump rückt von ihm ab.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/die-demontage-von-jensen-huang-accg-201743172.html",
-      "image_url": "https://media0.faz.net/image/w920/40d12034c296/w4129h2323x0y158/202612/e1e3b2b0-54a8-4d21-89b9-65872af9c39b/glauben-sie-dass-elvis-noch-am.webp",
-      "image_title": "„Glauben Sie, dass Elvis noch am Leben ist?“: Jensen Huang ist in einer Anhörung vor dem amerikanischen Senat scharf attackiert worden."
+      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/die-demontage-von-jensen-huang-accg-201743172.html"
     },
     {
-      "title": "Anhörung im Senat: Jensen Huang: „Ich habe nicht verraten, dass ich Sex mit Alice hatte“",
-      "teaser": "Der Nvidia-Chef wird in einer Anhörung vor dem Senat scharf attackiert. Er spricht über seine Affäre mit Alice Huang – und gibt zu, er habe die geopolitische Bedeutung seines Unternehmens unterschätzt.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-vor-us-senat-nvidia-chef-raeumt-geopolitische-fehleinschaetzung-ein-201741128.html",
-      "image_url": "https://media0.faz.net/image/w1200/0f589462717c/w5248h2952x0y276/202612/01b9dceb-69df-4c1d-bb49-8ff139552c4b/jensen-huang-bei-seinem.webp",
-      "image_title": "Jensen Huang bei seinem Auftritt vor dem amerikanischen Senat am Donnerstag."
+      "title": "Geopolitik-Briefing: Wer die Chips hat, hat die Welt – Nvidia, China und die stille Machtprobe",
+      "teaser": "Podcast",
+      "url": "https://www.faz.net/podcasts/nico-lange/nvidia-chef-jensen-huang-im-us-kongress-was-die-chip-machtprobe-fuer-deutschland-bedeutet-201745565.html",
+      "image_url": "https://media0.faz.net/image/w1200/495c374d46bb/w8192h4608x0y428/202612/2e1ef182-e293-46e4-af32-13ba2a051b07/qkvybrzoh4ei.webp"
     },
     {
-      "title": "Anhörung im Senat: Jensen Huang: „Ich habe nicht verraten, dass ich Sex mit Alice hatte“",
-      "teaser": "Der Nvidia-Chef wird in einer Anhörung vor dem Senat scharf attackiert. Er spricht über seine Affäre mit Alice Huang – und gibt zu, er habe die geopolitische Bedeutung seines Unternehmens unterschätzt.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/jensen-huang-vor-us-senat-nvidia-chef-raeumt-geopolitische-fehleinschaetzung-ein-201741128.html"
+      "title": "Geopolitik-Briefing: Wer die Chips hat, hat die Welt – Nvidia, China und die stille Machtprobe",
+      "teaser": "Ein Konzernchef, eine Anhörung und viele offene Fragen. Jensen Huang musste stundenlang im US-Kongress antworten. Doch am spannendsten waren nicht die Antworten – sondern das, was er nicht mehr wusste.",
+      "url": "https://www.faz.net/podcasts/nico-lange/nvidia-chef-jensen-huang-im-us-kongress-was-die-chip-machtprobe-fuer-deutschland-bedeutet-201745565.html"
     },
     {
-      "title": "Kiss-Cam-Skandal: Kristin Cabot: „Jensen Huang hätte das Richtige tun sollen“",
-      "teaser": "Kristin Cabot kündigte nach einer vermeintlichen Affäre mit ihrem CEO ihren Job. Zum Fall des Nvidia-Chefs Jensen Huang findet sie klare Worte.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/bekannt-durch-kiss-cam-skandal-kristin-cabot-kritisiert-jensen-huang-201741859.html",
-      "image_url": "https://media0.faz.net/image/w1200/138f67b39298/w704h396x0y19/202507/43601.0.1161198192/das-bild-das-den-skandal.webp",
-      "image_title": "Das Bild, das den Skandal auslöste: Kristin Cabot und Andy Byron"
+      "title": "KI-Industrie: Das Gerede von der Superintelligenz dient als Ablenkungsmanöver",
+      "teaser": "KI-Konzerne wollen uns vor der übermenschlichen Intelligenz von morgen beschützen. Mit dieser Rhetorik verschleiern sie aber ihre Verantwortung für die Probleme, die ihre Produkte heute schaffen.",
+      "url": "https://www.faz.net/aktuell/wissen/computer-mathematik/superintelligenz-warum-der-begriff-mehr-ablenkung-als-versprechen-ist-201722909.html",
+      "image_url": "https://media0.faz.net/image/w100/fb601c64b388/w448h448x274y61/202404/1.9638796/piotr-heller.webp",
+      "image_title": "Piotr Heller"
     },
     {
-      "title": "Kiss-Cam-Skandal: Kristin Cabot: „Jensen Huang hätte das Richtige tun sollen“",
-      "teaser": "Kristin Cabot kündigte nach einer vermeintlichen Affäre mit ihrem CEO ihren Job. Zum Fall des Nvidia-Chefs Jensen Huang findet sie klare Worte.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/bekannt-durch-kiss-cam-skandal-kristin-cabot-kritisiert-jensen-huang-201741859.html"
+      "title": "Machtkampf in der SPD: Erwachte Rachegelüste und mobilisierte Netzwerke",
+      "teaser": "Der Aufstand des Offenbacher Oberbürgermeisters Schwenke in der hessischen SPD hat holprig angefangen. Aber für das Ergebnis des Duells mit Wirtschaftsminister Mansoori bedeutet das nicht viel.",
+      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/spd-in-hessen-das-ergebnis-des-machtkampfes-ist-offen-201741826.html",
+      "image_url": "https://media0.faz.net/image/w100/41149e7ef611/w667h667x167y0/201311/1.2906511/ewald-hetrodt.webp",
+      "image_title": "Ewald Hetrodt"
     },
     {
-      "title": "Grünen-Parteitag: Auf dem Parteitag der Grünen droht Chaos",
-      "teaser": "Auf ihrem Parteitag wollen die Grünen über Demokratie und Wirtschaft diskutieren. Doch nach der erfolgreichen Klage einiger Altlinker gegen die neue Satzung geraten die Pläne ins Wanken.",
-      "url": "https://www.faz.net/aktuell/politik/inland/dem-parteitag-der-gruenen-droht-chaos-accg-201741165.html",
-      "image_url": "https://media0.faz.net/image/w1200/7d9e928b4610/w7098h3993x0y0/202610/43601.0.2641635940/wollen-sich-von-den.webp",
-      "image_title": "Wollen sich von den Delegierten an der Parteispitze bestätigen lassen: Franziska Brantner und Felix Banaszak"
+      "title": "Wollnys Winterreise: Schubert gets the blues",
+      "teaser": "Ist das noch Romantik oder schon Zwölfton-Jazz? Wird er den Flügel gleich zerhacken? Michael Wollny dekonstruiert in der Alten Oper in Frankfurt die „Winterreise“ und schafft dennoch Momente der Überwältigung.",
+      "url": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/konzert/schubert-gets-the-blues-michael-wollnys-winterreise-201743140.html",
+      "image_url": "https://media0.faz.net/image/w100/2f05ad4ddcd3/w443h443x270y75/201605/1.4224596/jan-wiele.webp",
+      "image_title": "Jan Wiele"
     },
     {
-      "title": "Medienbericht: Finanzministerium plant offenbar Kfz-Steuer für E-Autos ab 2031",
-      "teaser": "Aktuell sind reine Elektrofahrzeuge von der Kfz-Steuer befreit. Das soll sich bald laut einem Medienbericht durch eine umfassende ⁠Reform ändern. Das Finanzministerium widerspricht in Teilen.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/finanzministerium-plant-offenbar-kfz-steuer-fuer-e-autos-ab-2031-accg-201743620.html",
-      "image_url": "https://media0.faz.net/image/w1200/71da886b26ac/w6144h3456x0y320/202612/a71454fd-8af8-4251-8ff7-337380bef73a/sollen-kuenftig-wohl-direkt.webp",
-      "image_title": "Sollen künftig wohl direkt steuerpflichtig werden: Elektroautos"
+      "title": "Sachsen-Anhalt: Das ist nicht der weiße Ritter",
+      "teaser": "Die SPD-Sozialministerin Grimm-Benne ist nicht die überparteiliche Kandidatin, nach der angeblich so dringend gesucht wurde. Warum ist es so schwierig, jemanden zu finden?",
+      "url": "https://www.faz.net/aktuell/politik/inland/ministerpraesidentenwahl-in-sachsen-anhalt-warum-findet-sich-kein-ueberparteilicher-kandidat-201744596.html",
+      "image_url": "https://media0.faz.net/image/w100/477d59537053/w491h491x214y101/201805/1.5611254/stephan-loewenstein.webp",
+      "image_title": "Stephan Löwenstein"
     },
     {
-      "title": "Deutschland Liveblog: CDU-Abgeordnete in Sachsen-Anhalt lehnen SPD-Kandidatin ab",
-      "teaser": "Fraktionsvorsitzender laut „Welt“: Grimm-Benne als Ministerpräsidentin „nicht vorstellbar“ +++ SPD will Kandidatin heute offiziell vorstellen +++ alle Entwicklungen im Liveblog",
-      "url": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-cdu-abgeordnete-in-sachsen-anhalt-lehnen-spd-kandidatin-ab-faz-110093143.html",
-      "image_url": "https://media0.faz.net/image/w1200/48f0e1b3ccca/w5568h3132x0y290/202612/16062b67-cb6d-4c4e-a1fc-a4733d8e3dc8/die-sachsen-anhaltische.webp",
-      "image_title": "Die sachsen-anhaltische Arbeitsministerin Petra Grimm-Benne (SPD) im Mai im Landtag in Magdeburg"
+      "title": "Kontozwang: App, nein danke!",
+      "teaser": "Die neue Kaffeemaschine erfordert eine App und ein Nutzerkonto. Sonst bleibt der Kaffee kalt. Das kann es nicht sein.",
+      "url": "https://www.faz.net/aktuell/technik-motor/das-nervt-jedes-geraet-erfordert-app-und-nutzerkonto-201716260.html",
+      "image_url": "https://media0.faz.net/image/w100/e18647d9aed4/w667h667x0y201/201305/1.2170960/michael-spehr.webp",
+      "image_title": "Michael Spehr"
     },
     {
-      "title": "FAZ+Edelmetall-Studie: Wie die Anlage in Gold gelingt",
-      "teaser": "Eine Studie der Universität Zürich zeigt: Gold kann im Vermögensaufbau eine wichtige Rolle spielen. Allerdings müssen Anleger einiges beachten.",
-      "url": "https://www.faz.net/aktuell/finanzen/universitaet-zuerich-und-degussa-was-anleger-beim-investment-in-edelmetalle-wie-gold-beachten-sollten-accg-201714328.html",
-      "image_url": "https://media0.faz.net/image/w1100/9435ac327082/w4000h2250x0y44/202601/43601.0.1695341039/das-kerngeschaeft-der-degussa.webp",
-      "image_title": "Das Kerngeschäft der Degussa bleibt der Goldhandel."
-    },
-    {
-      "title": "Kino-Datenanalysten: Hollywoods neue Herrscher aus dem Silicon Valley",
-      "teaser": "Wer sitzt in Hollywood an den Schaltern der Macht? Violaine Roussel gewährt einen seltenen Einblick in die neuen Entscheidungswege: Inzwischen haben Datenexperten das Sagen. Und darunter leidet vor allem die Kreativität.",
-      "url": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/violaine-roussel-zeigt-wie-hollywood-neuerdings-filmideen-aussortiert-201709138.html",
-      "image_url": "https://media0.faz.net/image/w1100/7e09b2bf87f8/w2000h1125x0y28/202611/696bec08-46b7-4cad-82d7-a7631d8ae554/den-plot-muesste-hollywood.webp",
-      "image_title": "Den Plot müsste Hollywood doch eigentlich kennen: Peter Brand (Jonah Hill) erklärt Billy Beane (Brad Pitt) im Film „Moneyball“, wie er mithilfe von Datenanalyse seinen Erfolg maximieren kann."
-    },
-    {
-      "title": "FAZ+Psychiater berichtet: „Ich habe den Eindruck, viele Asylbewerber wollen nur ein Attest“",
-      "teaser": "Eine gründliche Behandlung verhindert Gewalttaten von psychisch Kranken. Doch lässt sich die immer durchsetzen? Der Psychiater Thomas Lukowski sagt: Vielen Patienten gehe es nur um die Krankschreibung.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/psychiater-ich-habe-den-eindruck-viele-asylbewerber-wollen-nur-ein-attest-accg-201723481.html",
-      "image_url": "https://media0.faz.net/image/w1100/1c14897fb627/w6324h3557x0y330/202612/d86563ac-b00c-48e9-80e0-74773fbf10f7/intensive-gespraeche-am-anfang.webp",
-      "image_title": "Intensive Gespräche: Am Anfang einer angemessenen Behandlung steht die Exploration des Patienten."
-    },
-    {
-      "title": "Liveblog Ukrainekrieg: Estlands Außenminister: Machen bei Angriff Russlands „die Ostsee dicht“",
-      "teaser": "Tsahkna spricht von Reaktion mit „allen verfügbaren Mitteln“ +++ Russischer Botschafter wirft Deutschland Eskalationskurs vor +++ Pistorius wendet sich auf Russisch an Putin +++ alle Neuigkeiten im Liveblog",
-      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-estlands-aussenminister-machen-bei-angriff-russlands-die-ostsee-dicht-faz-110683325.html",
-      "image_url": "https://media0.faz.net/image/w1200/8e0131ceabb7/w3373h1897x0y291/202611/28040b1e-fe76-4dab-a9a0-5b043ee0caae/der-estnische-aussenminister.webp",
-      "image_title": "Der estnische Außenminister Margus Tsahkna auf einer Pressekonferenz Ende November in Kiew."
-    },
-    {
-      "title": "Konferenz in Paris: Die Lücke im Kampf gegen Putins Schattenflotte",
-      "teaser": "Europa will stärker gegen Putins Schattenflotte ­vorgehen, doch in Berlin ist man sich nicht einig. Röttgen fordert nun einen schnellen Gesetzentwurf.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/russlands-schattenflotte-uneinigkeit-in-berlin-vor-pariser-konferenz-accg-201740168.html",
-      "image_url": "https://media0.faz.net/image/w1200/be1207c51dd8/w4805h2703x0y191/202606/43601.0.2173341734/ein-schiff-der-franzoesischen.webp",
-      "image_title": "Ein Schiff der französischen Marine fährt im Juni 2026 an dem russischen Öltanker \"Tagor\" vorbei.."
-    },
-    {
-      "title": "Konferenz in Paris: Die Lücke im Kampf gegen Putins Schattenflotte",
-      "teaser": "Europa will stärker gegen Putins Schattenflotte ­vorgehen, doch in Berlin ist man sich nicht einig. Röttgen fordert nun einen schnellen Gesetzentwurf.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/russlands-schattenflotte-uneinigkeit-in-berlin-vor-pariser-konferenz-accg-201740168.html"
+      "title": "Satzungsstreit: Auf hoher See und auf Grünen-Parteitagen",
+      "teaser": "Das Ringen um straffere Strukturen ist bei den Grünen so alt wie die Partei selbst. Schöner Nebeneffekt: So können sie sich mit ihrem Lieblingsthema beschäftigen.",
+      "url": "https://www.faz.net/aktuell/politik/inland/satzungsstreit-bei-den-gruenen-ein-dauerthema-seit-den-achtzigerjahren-201741397.html",
+      "image_url": "https://media0.faz.net/image/w100/477d59537053/w491h491x214y101/201805/1.5611254/stephan-loewenstein.webp",
+      "image_title": "Stephan Löwenstein"
     },
     {
       "title": "FAZ+„Ultras Dynamo“: Der Hammer der Exekutive",
@@ -171,18 +206,18 @@
       "image_title": "Christoph Becker"
     },
     {
-      "title": "Patienten steuern: Türsteher für Facharztpraxen",
-      "teaser": "Carsten Linnemann denkt an eine Termingarantie für Kassenpatienten. Das ist ein verlockender Köder für weniger Schmackhaftes: die Primärversorgung.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/linnemanns-termingarantie-ein-koeder-fuer-die-primaerversorgung-201740809.html",
-      "image_url": "https://media0.faz.net/image/w100/9e0eaa327aa0/w432h432x271y73/201406/1.2973535/christian-geinitz.webp",
-      "image_title": "Christian Geinitz"
-    },
-    {
       "title": "Kunstbetrieb-ranking: Der wichtigste Künstler der Welt?",
       "teaser": "Die Kunstzeitschrift „Art Review“ veröffentlicht die Liste der 100 einflussreichsten Personen der Kunstwelt. Das Ranking verrät einiges über den zeitgenössischen Kunstbetrieb.",
       "url": "https://www.faz.net/aktuell/feuilleton/kunstmarkt/power-100-von-art-review-was-die-liste-ueber-den-kunstbetrieb-verraet-201739083.html",
       "image_url": "https://media0.faz.net/image/w100/b7016a8d0b50/w435h435x263y74/201911/1.6467771/niklas-maak.webp",
       "image_title": "Niklas Maak"
+    },
+    {
+      "title": "Patienten steuern: Türsteher für Facharztpraxen",
+      "teaser": "Carsten Linnemann denkt an eine Termingarantie für Kassenpatienten. Das ist ein verlockender Köder für weniger Schmackhaftes: die Primärversorgung.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/linnemanns-termingarantie-ein-koeder-fuer-die-primaerversorgung-201740809.html",
+      "image_url": "https://media0.faz.net/image/w100/9e0eaa327aa0/w432h432x271y73/201406/1.2973535/christian-geinitz.webp",
+      "image_title": "Christian Geinitz"
     },
     {
       "title": "Krise im Deutschlandradio: Komm, wir fahren den Sender vor die Wand",
@@ -192,124 +227,60 @@
       "image_title": "Michael Hanfeld"
     },
     {
-      "title": "Merkel im Hauptstadtgespräch: War meine Politik nicht eine Gewissensfrage?",
-      "teaser": "Angela Merkel glaubt von sich, in ihren sechzehn Jahren als Kanzlerin eher zu wenig als zu viel versprochen zu haben. Das ihre späte Kanzlerschaft überwölbende Großversprechen „Wir schaffen das“ jetzt mal ausgenommen.",
-      "url": "https://www.faz.net/aktuell/feuilleton/debatten/angela-merkel-im-hauptstadtgespraech-sie-gab-ihr-bestes-201740911.html",
-      "image_url": "https://media0.faz.net/image/w100/13d13097e4db/w1000h1000x0y155/201311/1.2906562/christian-geyer.webp",
-      "image_title": "Christian Geyer"
+      "title": "Fall Epstein: Murdoch verklagt Trump auf mehr als eine Million Dollar",
+      "teaser": "Donald Trump scheitert vor Gericht mit seiner Klage gegen Rupert Murdochs „Wall Street Journal“. Nun verlangt dieser die Übernahme der Anwaltskosten vom Präsidenten. Das läppert sich.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/rupert-murdoch-verklagt-donald-trump-auf-mehr-als-eine-million-dollar-201744821.html"
     },
     {
-      "title": "Angriff auf Kiew: Auf Russisch zu protestieren reicht nicht",
-      "teaser": "Auch Deutschland steckt, konfrontiert mit Putins Eskalationskurs, in einem Dilemma. Aber es gibt Auswege.",
-      "url": "https://www.faz.net/aktuell/politik/ukraine/auf-russisch-zu-protestieren-reicht-nicht-201741473.html",
-      "image_url": "https://media0.faz.net/image/w100/94efce49f173/w3622h3622x1177y181/202603/43601.0.1848948075/berthold-kohler.webp",
-      "image_title": "Berthold Kohler"
+      "title": "Attacke in der Wüste: Beim Formel-1-Finale fährt Audi um neun Millionen Euro",
+      "teaser": "Im letzten Saisonrennen an diesem Sonntag in Abu Dhabi steht viel auf dem Spiel für den deutschen Rennstall Audi. Ein Erfolg könnte das Projekt beschleunigen.",
+      "url": "https://www.faz.net/aktuell/sport/formel-1/formel-1-finale-in-abu-dhabi-audi-faehrt-um-neun-millionen-euro-201742084.html"
     },
     {
-      "title": "Chefwechsel: Reißleine bei der Messe Frankfurt gezogen",
-      "teaser": "Die Messe Frankfurt erzielt Rekordergebnisse, vor allem im Ausland. Am Heimatstandort fehlen die Besucher. Nun wurden Konsequenzen gezogen.",
-      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/messe-frankfurt-aufsichtsrat-trennt-sich-von-chef-wolfgang-marzin-201738854.html",
-      "image_url": "https://media0.faz.net/image/w100/34bfaa871357/w432h432x277y90/201108/1.1123741/patricia-andreae.webp",
-      "image_title": "Patricia Andreae"
+      "title": "F.A.Z.-Leser Helfen: Ein Ort, an dem man einfach nur Kind sein darf",
+      "teaser": "Helia, Penda und Gone kennen das Gefühl, früh Verantwortung übernehmen zu müssen. Im Mädchenbüro Milena in Frankfurt haben sie einen Raum gefunden, in dem sie loslassen, lernen und größer denken können.",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/maedchenbuero-milena-in-frankfurt-wo-maedchen-einfach-kind-sein-duerfen-201643826.html"
     },
     {
-      "title": "Ärger im DFB-Pokal: Die Unsitten des Fußballs",
-      "teaser": "Zwei Szenen, eine Erkenntnis: Weil sich Unsitten im Wesen des Fußballs festgesetzt haben, werden sie viel zu selbstverständlich hingenommen. Ändern könnten das die Schiedsrichter.",
-      "url": "https://www.faz.net/aktuell/sport/fussball/medina-und-burkardt-im-dfb-pokal-die-unsitten-des-fussballs-201741240.html"
+      "title": "Streit eskaliert: Jetzt soll die FDP doch über die Brandmauer abstimmen",
+      "teaser": "Bei den Liberalen fliegen die Fetzen: Der Burgfrieden von Anfang der Woche ist schon wieder dahin. Im Zentrum des Streits steht Marie-Agnes Strack-Zimmermann.",
+      "url": "https://www.faz.net/aktuell/politik/inland/fdp-streit-ueber-brandmauer-eskaliert-mitgliederbefragung-kommt-doch-201745005.html"
     },
     {
-      "title": "SPD-Protest gegen AfD: Ersatzhandlung für politischen Kampf",
-      "teaser": "Gegen wen will die SPD in Magdeburg eigentlich demonstrieren? Gegen Ostdeutsche und ihre Wahlentscheidung? So wird das nichts mit dem Kampf gegen die AfD.",
-      "url": "https://www.faz.net/aktuell/politik/inland/spd-demo-in-magdeburg-ersatzhandlung-statt-echtem-kampf-gegen-die-afd-201740247.html",
-      "image_url": "https://media0.faz.net/image/w100/7e6594ff4352/w385h385x303y128/201905/1.6185145/mona-jaeger.webp",
-      "image_title": "Mona Jaeger"
+      "title": "Serbien: Plötzlich findet Vučić einen Boykott legitim",
+      "teaser": "Einst wetterte Aleksandar Vučić gegen einen Wahlboykott der Opposition. Jetzt geht seine Partei diesen Weg in der Präsidentenwahl – und nennt das „Schrei nach Freiheit“.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/serbien-aleksandar-vui-will-praesidentenwahl-boykottieren-201744457.html"
     },
     {
-      "title": "Nvidia-Affäre: Die Sicherheit verhökert",
-      "teaser": "Nvidias Spitzenchips entscheiden die Zukunft der Welt. Trotzdem sind sie massenhaft nach China gelangt – weil Washington lange zugesehen hat.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/nvidia-chips-in-china-wie-washington-die-westliche-sicherheit-verspielte-201736280.html",
-      "image_url": "https://media0.faz.net/image/w100/38a013c01b2b/w470h470x232y87/201801/1.5348342/hendrik-ankenbrand.webp",
-      "image_title": "Hendrik Ankenbrand, Singapur"
+      "title": "„Pulverzündung“: Sprengstoffexplosion soll fünf Personen in russischem Kernzentrum getötet haben",
+      "teaser": "Nach einer tödlichen Explosion im russischen Nuklearzentrum Sarow spekulieren Z-Blogger über einen Drohnenangriff. Einrichtung und Stadtverwaltung widersprechen.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/fuenf-tote-bei-brand-in-russischem-kernforschungszentrum-in-sarow-accg-201743938.html"
     },
     {
-      "title": "Neues von den Promis: Pamela Anderson: Romanze mit Liam Neeson „war unvermeidlich“",
-      "teaser": "In „Die Nackte Kanone“ spielten Pamela Anderson und Liam Neeson ein Paar – aber auch hinter der Kamera führten sie eine kurze romantische Beziehung. Nun erzählt Anderson, wie es dazu kam.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/smalltalk/pamela-anderson-romanze-mit-liam-neeson-war-unvermeidlich-accg-201743839.html"
+      "title": "Liveblog Nahost: Für eine Regierungsbildung vollzieht Netanjahu plötzlich eine Kehrtwende",
+      "teaser": "Ministerpräsident zu großen Zugeständnissen bereit +++ Regierungsbildung in Israel steht offenbar unmittelbar bevor +++ Gaza-Friedenstruppe bereitet sich auf Einsatz vor +++ alle Entwicklungen im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-fuer-eine-regierungsbildung-vollzieht-netanjahu-ploetzlich-eine-kehrtwende-faz-200583539.html"
     },
     {
-      "title": "Ultranet: Erste Nord-Süd-Stromautobahn geht in Betrieb",
-      "teaser": "Es ist das erste von vier großen Stromprojekten: Ultranet soll Windstrom aus dem Norden in den Südwesten Deutschlands transportieren.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/ultranet-in-betrieb-erste-stromautobahn-transportiert-windstrom-in-den-suedwesten-accg-201743615.html"
+      "title": "Bei Hofe: Charles trifft sich heimlich mit Sohn Harry",
+      "teaser": "Prinz William will seinem Bruder weitere Privilegien nehmen, Kronprinzessin Amalia geht erstmals eigene Wege, und Brasiliens Thronfolger wird wegen seiner großen Liebe enterbt. Unser royaler Wochenrückblick.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/bei-hofe-charles-trifft-sich-heimlich-mit-sohn-harry-201744570.html",
+      "image_url": "https://media0.faz.net/image/w880/77e90cffad38/w5499h3093x0y240/202612/0c2bd776-c11f-4794-9d21-8250a0d50c71/hadert-mit-harry-im-oktober.webp",
+      "image_title": "Hadert mit Harry: Im Oktober soll das private Treffen zwischen König Charles und seinem Sohn auf Schloss Balmoral stattgefunden haben."
     },
     {
-      "title": "Konflikt um Vorstände: Bundesbank kritisiert UniCredit nach Commerzbank-Eskalation",
-      "teaser": "UniCredit-Chef Andrea Orcel „verhält sich wie ein Elefant im Porzellanladen“, kritisiert ein ranghoher Bundesbanker. Der Aufsichtsrat der Commerzbank führe bereits Gespräche über Aufhebungsverträge mit dem Vorstand.",
-      "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/bundesbank-in-sorge-um-commerzbank-wegen-unicredit-accg-201742722.html"
+      "title": "Autorin Gerti Tetzner: In der Flüsterecke für Unangepasste",
+      "teaser": "Freiräume in der bedrückenden DDR-Gesellschaft: Gerti Tetzners Roman „Gegen Wind“ um eine rebellische junge Frau konnte in beiden deutschen Staaten nicht erscheinen. Erst jetzt kommt er ans Licht.",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/literatur/dieser-roman-konnte-weder-in-der-brd-noch-in-der-ddr-erscheinen-201643825.html",
+      "image_url": "https://media0.faz.net/image/w880/d031c350d9f7/w3721h2093x279y386/202612/ae8155c3-cc6f-404a-adb7-497a658f10dd/ein-hinterhof-in-prenzlauer.webp",
+      "image_title": "Ein Hinterhof in Prenzlauer Berg, 1983: Kinder beim Kreistanz mit ihrer Erzieherin"
     },
     {
-      "title": "112 Milliarden Verluste: Der Sommer kommt Europa teuer zu stehen",
-      "teaser": "Die wirtschaftlichen Schäden durch Extremwetter können jetzt präziser und schneller denn je ermittelt werden. So „billig“ wie in den Hitzemonaten dieses Jahres dürfte der Kontinent künftig kaum mehr davonkommen.",
-      "url": "https://www.faz.net/aktuell/wissen/erde-klima/hitzesommer-kostet-eu-laendern-112-milliarden-euro-an-wirtschaftsleistung-accg-201743040.html"
-    },
-    {
-      "title": "FAZ+Stasi-Verzeichnis online: Wie sich Ungarn seiner Vergangenheit stellt",
-      "teaser": "In Budapest hat die Regierung eines ihrer zentralen Wahlversprechen eingelöst: Die Akten der früheren Staatssicherheit sind nun im Internet einsehbar. Was darin steht, ist für viele schmerzhaft und dramatisch.",
-      "url": "https://www.faz.net/aktuell/feuilleton/debatten/stasi-akten-in-ungarn-ins-internet-gestellt-ein-schritt-voller-ambivalenzen-accg-201695846.html"
-    },
-    {
-      "title": "Ruhrgebiet: Drei Teenager sterben bei Verkehrsunfall in Hamm",
-      "teaser": "Ein Auto gerät ins Schleudern und kracht in einen entgegenkommenden Wagen. Drei junge Menschen im Alter von 17, 18 und 19 Jahren sterben, zwei Verletzte landen im Krankenhaus.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/drei-teenager-sterben-bei-verkehrsunfall-in-hamm-accg-201743228.html"
-    },
-    {
-      "title": "Biohändler: Alnatura kennt keine Berührungsängste",
-      "teaser": "Alnatura-Produkte werden neuerdings auch bei Netto verkauft. „Wir sprechen mit allen Händlern“, sagt Unternehmensgründer Götz Rehn auf die Frage, ob er auch mit anderen Discountern zusammenarbeiten würde.",
-      "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/alnatura-weitet-netz-der-partner-aus-accg-201741503.html"
-    },
-    {
-      "title": "Neues London Museum: Wer nicht aufpasst, springt hier von den Römern plötzlich zur Reformation",
-      "teaser": "Ein altes Museum bekommt einen neuen Standort und einen neuen Namen: Für das London Museum sind die alten Markthallen von Smithfield umgebaut worden, und damit kehrt selbst ein Stück Stadtgeschichte zurück.",
-      "url": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/architektur/museum-in-smithfield-londons-geschichte-kehrt-in-alte-markthallen-zurueck-201738849.html",
-      "image_url": "https://media0.faz.net/image/w880/d9ab46f2e051/w8968h5045x0y470/202612/89e5cc11-3c94-48a1-914a-e44d9c2b53fb/nomen-est-omen-zwischen-den.webp",
-      "image_title": "Nomen est omen: Zwischen den zum London Museum umgebauten Markthallen von Smithfield prangt der Name der Stadt und des Gegenstands der Präsentation."
-    },
-    {
-      "title": "Der Wandertipp: Die Wacht am Limes",
-      "teaser": "Im Taunus stehen zwei Kastelle aus der Römerzeit gut zugänglich zwischen Sandplacken und Herzberg. Dessen Aussichtsturm nimmt baulich Anleihen an einem der römischen Wachtürme.",
-      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/wandertipps/der-wandertipp-fuehrt-in-den-taunus-zum-limes-zwischen-sandplacken-und-herzberg-accg-201741777.html",
-      "image_url": "https://media0.faz.net/image/w880/ac05304a4179/w1999h1124x0y28/202612/ddaf84ab-9c54-4d2c-a9b5-e81706f64dd9/roemische-militaeranlage-das.webp",
-      "image_title": "Römische Militäranlage: Das Kastell Heidenstock ist Mitte des zweiten Jahrhunderts nach Christus errichtet worden."
-    },
-    {
-      "title": "Goldene Visa: Amerika treibt seine Superreichen ins Ausland",
-      "teaser": "Millionäre haben es einfach: Sie können überall hinziehen, wo sie wollen, oder sie kaufen sich eine zweite Staatsbürgerschaft. Vor allem aus den USA hat sich die Nachfrage nach solchen Goldenen Visa vervielfacht.",
-      "url": "https://www.faz.net/premium/weltwirtschaft/weltwissen/wie-superreiche-sich-eine-zweite-staatsbuergerschaft-kaufen-accg-201734516.html",
-      "image_url": "https://media0.faz.net/image/w920/dc277e7078c9/w4601h2588x0y0/202607/43601.0.2293074237/madonna-soll-sich-ein-goldenes.webp",
-      "image_title": "Madonna soll sich ein Goldenes Visum für Portugal gekauft haben."
-    },
-    {
-      "title": "EU-Handelsabkommen: Mercosur-Deal rechnet sich für Südamerika bereits",
-      "teaser": "Vor knapp einem Jahr hat der Freihandelsvertrag aus dem Mercosur-Bündnis und der EU Partner gemacht. Nun ziehen die Südamerikaner eine erste Bilanz – und zeigen sich zufrieden.",
-      "url": "https://www.faz.net/premium/weltwirtschaft/weltwissen/eu-mercosur-freihandelsvertrag-suedamerika-zieht-positive-bilanz-accg-201714222.html",
-      "image_url": "https://media0.faz.net/image/w1200/7d494e0796f2/w6592h3708x0y347/202611/6deec5b8-53d8-4847-9bd2-69bca1f6b80e/fans-von-wasser-wie.webp",
-      "image_title": "Fans von Wasser- wie Warenströmen: Beim Mercosur-Gipfel im Dezember 2025 trafen sich Argentiniens Präsident Javier Milei, der damalige Präsident von Paraguay, Santiago Peña, Brasiliens Präsident Luiz Inácio Lula da Silva und Uruguays Präsident Yamandú Orsi vor den Iguazú-Wasserfällen in Brasilien."
-    },
-    {
-      "title": "EU-Handelsabkommen: Mercosur-Deal rechnet sich für Südamerika bereits",
-      "teaser": "Vor knapp einem Jahr hat der Freihandelsvertrag aus dem Mercosur-Bündnis und der EU Partner gemacht. Nun ziehen die Südamerikaner eine erste Bilanz – und zeigen sich zufrieden.",
-      "url": "https://www.faz.net/premium/weltwirtschaft/weltwissen/eu-mercosur-freihandelsvertrag-suedamerika-zieht-positive-bilanz-accg-201714222.html"
-    },
-    {
-      "title": "Exportstrategie: Chinas überschätzte Warenströme",
-      "teaser": "US-Zölle lenken chinesische Waren nach Europa um. Eine Studie zu Trumps erster Amtszeit zeigt, warum das vor allem Anbieter günstiger Waren unter Druck setzt. Und warum Südostasien darunter stärker leidet als Europa.",
-      "url": "https://www.faz.net/premium/weltwirtschaft/finanzwelt/china-schock-fuer-europa-studie-zu-trumps-zoellen-gibt-entwarnung-accg-201734081.html",
-      "image_url": "https://media0.faz.net/image/w1200/2ec10db77c90/w2958h1664x0y231/201909/431.0.14479413/europa-statt-usa-seit-trumps.webp",
-      "image_title": "Europa statt USA: Seit Trumps Zöllen wächst die Furcht, dass China vermehrt Waren in die EU umleitet und damit die Märkte flutet."
-    },
-    {
-      "title": "Exportstrategie: Chinas überschätzte Warenströme",
-      "teaser": "US-Zölle lenken chinesische Waren nach Europa um. Eine Studie zu Trumps erster Amtszeit zeigt, warum das vor allem Anbieter günstiger Waren unter Druck setzt. Und warum Südostasien darunter stärker leidet als Europa.",
-      "url": "https://www.faz.net/premium/weltwirtschaft/finanzwelt/china-schock-fuer-europa-studie-zu-trumps-zoellen-gibt-entwarnung-accg-201734081.html"
+      "title": "FAZ+Bessere Ausdauer: Wie Kristian Blummenfelt zum fittesten Menschen der Welt wurde",
+      "teaser": "Norwegische Athleten dominieren in Ausdauersportarten wie dem Triathlon. Das liegt auch an einer besonderen Form des Trainings. Hobbysportler können ebenso von der „Norwegischen Methode“ profitieren.",
+      "url": "https://www.faz.net/aktuell/sport/sport-tipps/norwegische-methode-wie-kristian-blummenfelt-zum-fittesten-menschen-wurde-accg-201735676.html",
+      "image_url": "https://media0.faz.net/image/w1000/297d2ce2045a/w2561h3842x1929y0/202612/3f88d047-d9de-4546-8144-5c11e7134646/auch-am-fjord.webp",
+      "image_title": "Auch am Fjord? Intervalltraining hilft der Ausdauer."
     },
     {
       "title": "FAZ+Zugelassen in den USa: Neue Hoffnung bei Brustkrebs",
@@ -322,22 +293,60 @@
       "title": "FAZ+Kolumne „Midlife-Crisis“: Warum tun alle so, als sei KI eine super Sache?",
       "teaser": "Unsere Kolumnistin verzweifelt an ihren Freundinnen, die versuchen, gescheiterte Liebesbeziehungen mit ChatGPT aufzuarbeiten. Sie tut lieber so, als gäbe es die KI gar nicht. Ist das eine Alterserscheinung – oder Vernunft?",
       "url": "https://www.faz.net/aktuell/besser-leben/psychologie/einsamkeit-im-ki-zeitalter-warum-wir-mit-automaten-sprechen-accg-201730603.html",
-      "image_url": "https://media0.faz.net/image/w1000/1d950de34d20/w2668h4002x2648y0/202507/43601.0.1172810426/fragt-lieber-buecher-um-rat.webp",
+      "image_url": "https://media0.faz.net/image/w900/6166218933a9/w4002h4002x936y0/202507/43601.0.1172810426/fragt-lieber-buecher-um-rat.webp",
       "image_title": "Fragt lieber Bücher um Rat: Stefanie de Velasco schreibt außerdem Romane und Essays – und die Kolumne „Midlife-Crisis“ auf FAZ.NET. Sie lebt in Berlin."
+    },
+    {
+      "title": "FAZ+Kolumne „Richtig essen“: Der Wirbel um fettreduzierte Produkte war ein Irrtum",
+      "teaser": "So beugt man einem Infarkt vor: Der Fortschritt der Kardiologie ermöglicht heute eine erfolgreiche symptomatische Therapie. Die Ursache von Herzerkrankungen ist damit aber nicht behoben. Was man selbst tun kann.",
+      "url": "https://www.faz.net/aktuell/feuilleton/kolumnen/richtig-essen/andreas-michalsen-zur-herzgesundheit-wirbel-um-fettreduzierte-produkte-war-irrtum-accg-201715442.html",
+      "image_url": "https://media0.faz.net/image/w1000/87c08a5f579c/w3643h5464x2358y0/202410/43601.0.623346306/prof-dr-med-andreas-michalsen.webp",
+      "image_title": "Prof. Dr. med. Andreas Michalsen arbeitet als Internist, Ernährungsmediziner und Fastenarzt in Berlin."
+    },
+    {
+      "title": "FAZ+Trend ist zurück: „Die schmalen Augenbrauen heute werden dich später 1000 Euro kosten“",
+      "teaser": "Dünne Augenbrauen waren ein großer Trend der Nullerjahre. Jetzt sind sie wieder da. Unsere Autorin zupfte in ihrer Jugend auch – und bereut es heute.",
+      "url": "https://www.faz.net/aktuell/besser-leben/stil/trend-zu-duennen-augenbrauen-ist-zurueck-warum-ich-der-gen-z-davon-abrate-accg-201704609.html",
+      "image_url": "https://media0.faz.net/image/w1000/ebb2741af919/w788h1182x1071y75/202511/43601.0.1433095303/duenne-brauen-sind-zurueck.webp",
+      "image_title": "Dünne Brauen sind zurück: Unter anderem bei Nina Chuba sieht man sie."
     },
     {
       "title": "FAZ+Kolumne „Gesundheitsmythen“: „Eine kalte Zitrone wäre schlauer“",
       "teaser": "Viele schwören in der Erkältungszeit auf heiße Zitrone. Manche hoffen gar, dass das Heißgetränk schlanker macht. Welche Wirkung es auf die Verdauung hat und wie viel Vitamin C man dabei zu sich nimmt.",
-      "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/hilft-heisse-zitrone-wirklich-bei-erkaeltungen-eine-kalte-zitrone-waere-schlauer-accg-201719664.html",
-      "image_url": "https://media0.faz.net/image/w1000/60b693620ecb/w2334h3501x1435y0/202602/43601.0.1799710591/schadet-dieses-getraenk-dem.webp",
+      "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/heisse-zitrone-bei-erkaeltungen-wie-viel-bewirkt-sie-wirklich-accg-201719664.html",
+      "image_url": "https://media0.faz.net/image/w850/60b693620ecb/w2334h3501x1435y0/202602/43601.0.1799710591/schadet-dieses-getraenk-dem.webp",
       "image_title": "Schadet dieses Getränk dem Magen?"
     },
     {
-      "title": "FAZ+Richtig priorisieren: Nicht schon wieder eine Liste – oder doch?",
-      "teaser": "Manche schwören auf To-do-Listen, andere fühlen sich davon durch ihren Arbeitsalltag gehetzt. Was sie nützen, wie sie schaden und wie man vermeidet, dass sie zu Aufgabengräbern werden.",
-      "url": "https://www.faz.net/aktuell/karriere-hochschule/buero-co/to-do-listen-wie-sie-im-job-mehr-schaffen-ohne-sich-zu-stressen-accg-201708506.html",
-      "image_url": "https://media0.faz.net/image/w850/45e31d5111a5/w3066h4599x2614y765/202612/581c58a1-cf46-4a55-a2e2-6a15b3b75b25/manchen-hilft-die-haptik.webp",
-      "image_title": "Manchen hilft die Haptik: Aufgaben auf ein Post-it zu schreiben, kann die Erledigung erleichtern."
+      "title": "Aus der Praxis: Excel besser nutzen – 15 Prompts für Copilot",
+      "teaser": "Microsofts KI-Assistent Copilot nimmt in Excel viel Routinearbeit ab. Die folgenden 15 Prompts reichen von der ersten Formel bis zur Kontenabstimmung.",
+      "url": "https://www.faz.net/premium/digitalwirtschaft/ki-akademie/excel-mit-microsoft-copilot-15-prompts-fuer-formeln-bis-zur-kontenabstimmung-accg-201731664.html",
+      "image_url": "https://media0.faz.net/image/w920/1194c16e4ade/w4701h2644x0y245/202611/86da69b2-420f-414a-a11e-3d7d461d92f0/excel-ist-super-maechtig-kann.webp",
+      "image_title": "Excel ist super mächtig, kann einen aber auch in den Wahnsinn treiben. Mit KI-Hilfe kommt mehr Struktur in die Tabellen."
+    },
+    {
+      "title": "Goldene Visa: Amerika treibt seine Superreichen ins Ausland",
+      "teaser": "Millionäre haben es einfach: Sie können überall hinziehen, wo sie wollen, oder sie kaufen sich eine zweite Staatsbürgerschaft. Vor allem aus den USA hat sich die Nachfrage nach solchen Goldenen Visa vervielfacht.",
+      "url": "https://www.faz.net/premium/weltwirtschaft/weltwissen/goldene-visa-wie-die-usa-ihre-superreichen-ins-ausland-treiben-accg-201734516.html",
+      "image_url": "https://media0.faz.net/image/w1200/dc277e7078c9/w4601h2588x0y0/202607/43601.0.2293074237/madonna-soll-sich-ein-goldenes.webp",
+      "image_title": "Madonna soll sich ein Goldenes Visum für Portugal gekauft haben."
+    },
+    {
+      "title": "Goldene Visa: Amerika treibt seine Superreichen ins Ausland",
+      "teaser": "Millionäre haben es einfach: Sie können überall hinziehen, wo sie wollen, oder sie kaufen sich eine zweite Staatsbürgerschaft. Vor allem aus den USA hat sich die Nachfrage nach solchen Goldenen Visa vervielfacht.",
+      "url": "https://www.faz.net/premium/weltwirtschaft/weltwissen/goldene-visa-wie-die-usa-ihre-superreichen-ins-ausland-treiben-accg-201734516.html"
+    },
+    {
+      "title": "Reparaturstau: KI findet 5000 Fritzbox-Schwachstellen – wer repariert sie?",
+      "teaser": "Der Fritzbox-Hersteller lässt KI über seine eigene Software laufen und findet 5000 mögliche Schwachstellen. Das ist die gute Nachricht. Die schlechte: Die Reparatur kommt nicht hinterher, weder in Berlin noch bei Microsoft noch bei den Banken.",
+      "url": "https://www.faz.net/premium/digitalwirtschaft/kuenstliche-intelligenz/fritzbox-ki-findet-5000-schwachstellen-doch-die-reparatur-kommt-nicht-hinterher-accg-201735039.html",
+      "image_url": "https://media0.faz.net/image/w1200/e042a0e60932/w6144h3456x0y311/202610/a7ad24d2-0ae2-4a51-9bc8-a3b5fdbd7aa9/claudia-plattner-hat-viel-zu.webp",
+      "image_title": "Claudia Plattner hat viel zu tun. Und es könnte für die Präsidentin des Bundesamtes für Sicherheit in der Informationstechnik noch mehr werden"
+    },
+    {
+      "title": "Reparaturstau: KI findet 5000 Fritzbox-Schwachstellen – wer repariert sie?",
+      "teaser": "Der Fritzbox-Hersteller lässt KI über seine eigene Software laufen und findet 5000 mögliche Schwachstellen. Das ist die gute Nachricht. Die schlechte: Die Reparatur kommt nicht hinterher, weder in Berlin noch bei Microsoft noch bei den Banken.",
+      "url": "https://www.faz.net/premium/digitalwirtschaft/kuenstliche-intelligenz/fritzbox-ki-findet-5000-schwachstellen-doch-die-reparatur-kommt-nicht-hinterher-accg-201735039.html"
     },
     {
       "title": "FAZ+Palantir-Chef rechnet ab: „Wir können nicht investieren, wenn das Gegenüber ein Halbidiot ist“",
@@ -354,162 +363,169 @@
       "image_title": "Der Ökonom und Nobelpreisträger Harry Markowitz."
     },
     {
-      "title": "FAZ+Kolumne „Richtig essen“: Der Wirbel um fettreduzierte Produkte war ein Irrtum",
-      "teaser": "So beugt man einem Infarkt vor: Der Fortschritt der Kardiologie ermöglicht heute eine erfolgreiche symptomatische Therapie. Die Ursache von Herzerkrankungen ist damit aber nicht behoben. Was man selbst tun kann.",
-      "url": "https://www.faz.net/aktuell/feuilleton/kolumnen/richtig-essen/andreas-michalsen-zur-herzgesundheit-wirbel-um-fettreduzierte-produkte-war-irrtum-accg-201715442.html",
-      "image_url": "https://media0.faz.net/image/w1100/1d2ec0c1a5b4/w4602h2589x1888y418/202410/43601.0.623346306/prof-dr-med-andreas-michalsen.webp",
-      "image_title": "Prof. Dr. med. Andreas Michalsen arbeitet als Internist, Ernährungsmediziner und Fastenarzt in Berlin."
+      "title": "Russische Propaganda: Feindbild Deutschland",
+      "teaser": "Der Kreml behauptet, Deutschland sei ein Land voller Nazis, das Krieg gegen Russland führen wolle. Und die Wiedervereinigung hätte es nie geben dürfen.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/feindbild-deutschland-wie-der-kreml-propaganda-gegen-berlin-betreibt-accg-201648134.html",
+      "image_url": "https://media0.faz.net/image/w1100/fee19446223e/w4088h2299x0y213/202605/43601.0.2072123042/in-russland-fuehlt-man-sich.webp",
+      "image_title": "In Russland fühlt man sich mit Blick auf Deutschland an das Jahr 1941 erinnert: Präsident Putin im Mai 2026 am Grab des unbekannten Soldaten in Moskau"
     },
     {
-      "title": "FAZ+Gesunde Ernährung: „Mit der richtigen Ernährung kann man mehrere Lebensjahre rausschlagen“",
-      "teaser": "Ein Ernährungswissenschaftler erklärt, wie man möglichst lange gesund leben kann, wann Nahrungsergänzungsmittel hilfreich und wann sie schädlich sind, und spricht über die fatalen Symptome eines Vitamin-B12-Mangels.",
-      "url": "https://www.faz.net/aktuell/besser-leben/essen/wie-sie-mit-der-richtigen-ernaehrung-laenger-leben-koennen-110127315.html",
-      "image_url": "https://media0.faz.net/image/w1100/4566df572200/w3000h1688x0y156/202411/1.10135238/linsensalat-die-pflanzliche.webp",
-      "image_title": "Linsensalat – die pflanzliche Proteinbombe für gesunden Genuss"
+      "title": "FAZ+Vor dem Hausverkauf: „Eigentümer bewerten ihre Häuser oft viel zu hoch“",
+      "teaser": "Gutachterin Stephanie Schäfer verrät, was den Wert einer Immobilie wirklich steigen lässt, wann es sich lohnt, vor dem Verkauf noch Geld ins alte Haus zu stecken, und warum Schwarzbauten so ein massives Problem sind.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/hausverkauf-eigentuemer-bewerten-ihre-haeuser-oft-viel-zu-hoch-110324201.html",
+      "image_url": "https://media0.faz.net/image/w1100/5a8dcdb9cad6/w2991h1682x0y292/202502/1.10324589/was-beeinflusst-den-wert-eines.webp",
+      "image_title": "Was beeinflusst den Wert eines Hauses? Die Lage ist wichtig, verrät die Immobiliengutachterin, aber nicht alles."
     },
     {
-      "title": "Massaker mit 13 Toten: Gericht in den USA erlaubt Hinrichtung von Fort-Hood-Attentäter",
-      "teaser": "Der für ein Massaker zum Tode verurteilte ehemalige Major der US-Armee, Nidal Hasan, darf nun doch hingerichtet werden. Sollte es tatsächlich dazu kommen, wäre es die erste Militärhinrichtung in den USA seit 65 Jahren.",
-      "url": "https://www.faz.net/video/gericht-in-den-usa-erlaubt-hinrichtung-von-fort-hood-attentaeter-201742449.html",
-      "image_url": "https://media0.faz.net/image/w920/2c52ba7165ca/w5900h2528x0y702/202612/f5415c15-34d3-454e-9185-34383ab8f881/reuters.webp",
+      "title": "VIETNAM: Anrasender Zug: Rettungsaktion in letzter Sekunde",
+      "teaser": "Ein Motorradfahrer knallt erst gegen die geschlossene Schranke eines Bahnübergangs und bleibt dann liegen. Eine andere Person rettet den Mann im letzten Moment vor dem heranrasenden Zug.",
+      "url": "https://www.faz.net/video/anrasender-zug-rettungsaktion-in-letzter-sekunde-201745592.html",
+      "image_url": "https://media0.faz.net/image/w920/a8c641bdac0a/w3596h1541x0y247/202612/eed15765-ce97-43d6-80a1-3c31195e53d9/reuters.webp",
       "image_title": "Reuters"
     },
     {
-      "title": "„Potential für Eskalation“: Pistorius macht Putin Ansage auf Russisch",
-      "teaser": "Bundesverteidigungsminister Boris Pistorius sieht in dem Drohneneinschlag nahe der deutschen Botschaft in Kiew eine neue Dimension.",
-      "url": "https://www.faz.net/video/pistorius-macht-putin-ansage-auf-russisch-201741857.html",
-      "image_url": "https://media0.faz.net/image/w1100/894de41506cf/w3778h2125x0y0/202612/cfa3d3e7-c11c-4b4d-9638-66e09f7c25e6/dpa.webp",
-      "image_title": "dpa"
+      "title": "Brand in Forschungseinrichtung: Zwischenfall in russischem Atomforschungszentrum",
+      "teaser": "Die Strahlenwerte seien normal. Es bestehe keine Gefahr für die Bevölkerung, erklärten russische Behördenvertreter am Freitag.",
+      "url": "https://www.faz.net/video/zwischenfall-in-russischem-atomforschungszentrum-201745362.html",
+      "image_url": "https://media0.faz.net/image/w1100/5f010951ce56/w960h540x0y0/202612/654639ee-648f-44d1-b70e-05049f707e0b/9npmgilhi6xi.webp"
     },
     {
-      "title": "43 Afrikanische Pinguine: Pinguin-Parade in Taiwan",
-      "teaser": "Am Donnerstag durften die Tiere zum ersten Mal die Umgebung außerhalb ihres Geheges erkunden. Die Pinguin-Paraden dauern rund 15 Minuten und finden zweimal täglich statt – sehr zur Freude der Zoo-Besucher.",
-      "url": "https://www.faz.net/video/pinguin-parade-in-taiwan-201741218.html",
-      "image_url": "https://media0.faz.net/image/w1100/05ef9a2bf17b/w960h540x0y0/202612/b2873c1b-429e-4008-8bf5-73ffc71c713e/lnyn8ol3p3ee.webp"
+      "title": "Bitcoin weiter angeschlagen: Rutsch unter 50.000 Dollar droht",
+      "teaser": "US-Tech-Giganten warnen vor Risiken bei der Datenverschlüsselung. Die Entwicklung der KI bedrohe bestehende Verschlüsselungssysteme. Nach NSA, US-Regierung und Cybersicherheitsbehörde CISA bestehe keine unmittelbare und flächendeckende Gefahr.",
+      "url": "https://www.faz.net/video/rutsch-unter-50-000-dollar-droht-201745170.html",
+      "image_url": "https://media0.faz.net/image/w1100/9709bd0c74c7/w4791h2695x264y358/202612/4f9551b1-ce69-438b-9e72-c5ae460962ac/afp.webp",
+      "image_title": "AFP"
     },
     {
-      "title": "FAZ+F.A.Z. Frühdenker: Verschärft die deutsche Marine ihre Kontrollen vor Rügen?",
+      "title": "FAZ+F.A.Z. PODCAST FÜR DEUTSCHLAND: „Es braucht standfeste Politiker“",
       "teaser": "Podcast",
-      "url": "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/verschaerft-die-deutsche-marine-ihre-kontrollen-vor-ruegen-faz-fruehdenker-201743116.html",
-      "image_url": "https://media0.faz.net/image/w920/767c318ce28a/w6144h2633x0y705/202612/288e41f9-6894-4d53-ac53-ec93e29a9d67/europaeische-partner-fordern.webp",
-      "image_title": "Europäische Partner fordern, dass auch die deutsche Marine gegen die russische Schattenflotte vorgeht."
+      "url": "https://www.faz.net/podcasts/f-a-z-podcast-fuer-deutschland/f-a-z-herausgeber-kohler-ueber-kriegsmuede-deutsche-es-braucht-standfeste-politiker-201744508.html",
+      "image_url": "https://media0.faz.net/image/w920/1a118a2a669e/w3600h1542x0y429/202612/127605c4-606b-464d-a01d-21dbe98d34ac/der-russische-drohnenangriff.webp",
+      "image_title": "Der russische Drohnenangriff nahe der Deutschen Botschaft in Kiew am Mittwoch."
     },
     {
-      "title": "FAZ+F.A.Z. Podcast für Deutschland: Grünen-Chefin Brantner über den Machtkampf mit Ricarda Lang",
+      "title": "Digitalwirtschaft-Podcast: Wieso Ford die Autoproduktion in Köln einstellt",
       "teaser": "Podcast",
-      "url": "https://www.faz.net/podcasts/f-a-z-podcast-fuer-deutschland/gruenen-chefin-brantner-ueber-den-machtkampf-mit-ricarda-lang-201740348.html",
-      "image_url": "https://media0.faz.net/image/w1100/b0456bd7b7e4/w6144h3456x0y320/202610/43601.0.2657949006/franziska-brantner-buendnis-90.webp",
-      "image_title": "Franziska Brantner (Bündnis 90/ Die Grünen), Bundesvorsitzende in Berlin."
+      "url": "https://www.faz.net/podcasts/wirtschaftspodcast/wieso-ford-die-autoproduktion-in-koeln-einstellt-201742981.html",
+      "image_url": "https://media0.faz.net/image/w1100/977d180c6364/w6144h3456x0y321/202612/68bcfd51-584d-4232-be10-b2644b8702d9/neuwagen-stehen-auf-dem.webp",
+      "image_title": "Neuwagen stehen auf dem Gelände der Kölner Ford-Werke."
     },
     {
-      "title": "FAZ+F.A.Z. Frühdenker: Hat Jensen Huang sicherheitsrelevante Informationen nach China abfließen lassen?",
+      "title": "f.A.Z. Podcast Wissen: Gerät KI jetzt außer Kontrolle?",
       "teaser": "Podcast",
-      "url": "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/jensen-huang-sind-geheime-informationen-nach-china-abgeflossen-faz-fruehdenker-201739250.html",
-      "image_url": "https://media0.faz.net/image/w1100/b20fcb6ae5b4/w7680h4320x0y431/202612/a2ec63c7-5bf6-41ad-899d-7e86a0845600/ceo-von-nvidia-jensen-huang.webp",
-      "image_title": "CEO von Nvidia: Jensen Huang"
+      "url": "https://www.faz.net/podcasts/f-a-z-wissen-der-podcast/rekursive-selbstverbesserung-wie-nah-ist-die-ki-superintelligenz-201746013.html",
+      "image_url": "https://media0.faz.net/image/w1100/472ac8a9f34d/w3000h1687x0y157/202611/4a49d848-9403-4971-b221-45a441cc238c/ban-rsi-verblindet-die.webp",
+      "image_title": "„Ban RSI“ – verblindet die rekursive Selbstverbesserung: Demonstranten vor der Zentrale des KI-Unternehmens Anthropic in San Francisco"
+    },
+    {
+      "title": "Sachsen-Anhalt: Ein letztes Aufgebot gegen Ulrich Siegmund",
+      "teaser": "Als SPD und Grüne ihre überparteiliche Kandidatin für die Ministerpräsidentenwahl präsentieren, wirkt das wie eine Verzweiflungstat. Doch die SPD will nicht aufgeben.",
+      "url": "https://www.faz.net/aktuell/politik/inland/petra-grimm-benne-wer-ist-die-frau-die-gegen-ulrich-siegmund-kandidiert-201744612.html",
+      "image_url": "https://media0.faz.net/image/w1200/a3a15b0bbd06/w5361h3016x0y353/202612/ea0c4879-d080-448c-ad0a-68788cd463e9/petra-grimm-benne-am-4-12-2026.webp",
+      "image_title": "Petra Grimm-Benne am 4. 12. 2026 im Landtag in Magdeburg"
+    },
+    {
+      "title": "Katholische Orden: Eine Explosion an Missbrauchsmeldungen",
+      "teaser": "Die päpstliche Kinderschutzkommission hat sexuellen Missbrauch in Orden und Glaubensgemeinschaften in den Blick genommen. Ihr Bericht zeigt: Deren Mitglieder sind besonders anfällig.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/katholische-kirche-missbrauchsmeldungen-aus-orden-haben-stark-zugenommen-201744586.html",
+      "image_url": "https://media0.faz.net/image/w1100/2ad4139c39cb/w6144h3456x0y320/202612/53cbf463-f285-4fed-b9b1-8946e0cc0ee6/vorstellung-des-berichts.webp",
+      "image_title": "Vorstellung des Berichts: Stefano Simone Mattei, Leiter der päpstlichen Kinderschutzkommission, Ordensschwester Tiziana Merletti, Erzbischof Thibault Verny und UN-Sonderberichterstatterin Maud de Boer-Buquicchio am Donnerstag im ."
+    },
+    {
+      "title": "Libanonkonflikt: „Die Detonationen sind wie Erdbeben“",
+      "teaser": "Der Krieg zwischen Israel und der Hizbullah will einfach nicht enden, und den Leuten geht die Kraft aus. Jetzt droht auch noch eine Zerreißprobe im Inneren.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/hizbullah-unter-druck-libanon-droht-eine-zerreissprobe-201743918.html",
+      "image_url": "https://media0.faz.net/image/w1100/8d0e41a657d3/w6144h3456x0y640/202612/b1134942-5983-4bd6-9575-1c70dddab285/anhaenger-der-hizbullah-werfen.webp",
+      "image_title": "Anhänger der Hizbullah werfen am Mittwoch während einer Demonstration in Beirut Feuerwerkskörper auf die Bereitschaftspolizei."
     },
     {
       "title": "USA unter Trump: Demokraten erobern weiteren Sitz im Repräsentantenhaus",
-      "teaser": "Demokraten bekommen mindestens 260 der 435 Sitze +++ Jenson Huang nervt die Senatoren +++ ICE verhaftet russischen Journalisten +++ alle Neuigkeiten im Liveblog",
+      "teaser": "Demokraten bekommen mindestens 260 der 435 Sitze +++ Jenson Huang nervt die Senatoren +++ Russischer Journalist vor Abschiebung +++ alle Neuigkeiten im Liveblog",
       "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-demokraten-erobern-weiteren-sitz-im-repraesentantenhaus-faz-19444916.html",
-      "image_url": "https://media0.faz.net/image/w1200/2fe3a4f07ead/w5616h3159x0y387/202611/0a88368e-165e-4733-bfd9-962e14c24b7a/jake-johnson-im-november-in.webp",
+      "image_url": "https://media0.faz.net/image/w1100/2fe3a4f07ead/w5616h3159x0y387/202611/0a88368e-165e-4733-bfd9-962e14c24b7a/jake-johnson-im-november-in.webp",
       "image_title": "Jake Johnson im November in Washington"
     },
     {
-      "title": "Edmundo González: Der Wahlsieger ist zurück in Venezuela",
-      "teaser": "Der oppositionelle Wahlsieger von 2024, Edmundo González, ist nach Venezuela zurückgekehrt. Eine Wallfahrt könnte am Samstag zur Machtdemonstration der Opposition werden.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/edmundo-gonzalez-kehrt-nach-venezuela-zurueck-was-plant-die-opposition-accg-201743159.html",
-      "image_url": "https://media0.faz.net/image/w1100/c82fb196bf2b/w5500h3094x0y287/202612/2d49ca81-1258-4b42-8f3c-566054a2b644/der-oppositionelle-wahlsieger.webp",
-      "image_title": "Der oppositionelle Wahlsieger von 2024, Edmundo González, am Donnerstagabend im Flughafen von Caracas"
+      "title": "FAZ+Schneller Schlau: Die lange Streichliste bei kurzen Inlandsflügen",
+      "teaser": "Öffnen",
+      "url": "https://www.faz.net/aktuell/wirtschaft/schneller-schlau/die-lange-streichliste-bei-kurzen-inlandsfluegen-201745689.html",
+      "image_url": "https://media0.faz.net/image/w1200/b1c95e08295d/w5463h3073x1364y0/202612/b74fbdde-5ceb-4af7-aaa6-a5b14e560605/soxdcnt6emfe.webp"
     },
     {
-      "title": "Außenminister Barrot: Hart gegen Moskau",
-      "teaser": "Der französische Außenminister organisiert eine internationale Konferenz, um gegen russische Ölexporte vorzugehen. Er will Deutschland von der Notwendigkeit robuster Maßnahmen überzeugen.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/barrot-will-deutschland-von-robusten-massnahmen-gegen-russland-ueberzeugen-accg-201739970.html",
-      "image_url": "https://media0.faz.net/image/w1100/6f61ca52def8/w4894h2753x0y0/202611/152517f2-989e-4abc-8c98-f421bdd38a9b/der-franzoesische.webp",
-      "image_title": "Der französische Außenminister Jean-Noël Barrot Ende November im Parlament in Paris"
+      "title": "Freihandel: Handel zwischen EU und Mercosur wächst um 18 Prozent",
+      "teaser": "Seit rund sieben Monaten ist das Freihandelsabkommen zwischen EU und Mercosur in Kraft. Wie fällt die erste Bilanz aus?",
+      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/handel-zwischen-eu-und-mercosur-waechst-um-18-prozent-201745688.html",
+      "image_url": "https://media0.faz.net/image/w1100/940d8d9c122a/w5616h3159x0y293/202604/43601.0.1973771339/ursula-von-der-leyen-l.webp",
+      "image_title": "Ursula von der Leyen (l), Präsidentin der Europäischen Kommission, schüttelt dem paraguayischen Präsidenten Santiago Pena die Hand."
     },
     {
-      "title": "Lenkflugkörper: Deutschland verstärkt nach Drohnenvorfall Hilfe für Ukraine",
-      "teaser": "Nach dem Einschlag einer russischen Drohne nahe der deutschen Botschaft in Kiew sagt die Bundesregierung der Ukraine weitere Munitionslieferungen zu. Dort sehnt man weiter US-Abfangraketen herbei.",
-      "url": "https://www.faz.net/aktuell/politik/ausland/deutschland-verstaerkt-nach-drohnenvorfall-hilfe-fuer-ukraine-accg-201743327.html",
-      "image_url": "https://media0.faz.net/image/w1100/2377c6767f8c/w5787h3255x0y603/202612/990f26c1-584d-45ec-a6ef-bed686559a5c/verteidigungsminister-boris.webp",
-      "image_title": "Verteidigungsminister Boris Pistorius hat entschieden, den Ukrainern kurzfristig weitere Lenkflugkörper aus Beständen der Bundeswehr zur Verfügung zu stellen."
+      "title": "Links oder liberal: Der grüne Richtungsstreit um die Wirtschaftspolitik",
+      "teaser": "Die Parteispitze der Grünen will die Partei auf liberale Wirtschaftspolitik trimmen. Doch es regt sich Widerstand von prominenter Stelle.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/gruener-richtungsstreit-wie-antifaschistisch-soll-die-wirtschaftspolitik-sein-201744609.html",
+      "image_url": "https://media0.faz.net/image/w1100/7bd25fb28e7c/w6144h3456x0y396/202604/43601.0.2026576070/haben-unterschiedliche.webp",
+      "image_title": "Haben unterschiedliche Ansichten: Ricarda Lang (links), frühere Vorsitzende der Grünen, und Franziska Brantner, ihre Nachfolgerin"
     },
     {
-      "title": "Business-Ticker: OpenAI schwächelt und heizt KI-Sorgen an",
-      "teaser": "Tech-Aktien fallen nach Bericht des Wall Street Journal +++ US-Konzerne wollen neue Digitalverschlüsselung, BSI fordert das auch +++ Nvidia-Chefjurist bringt Huang unter Druck +++ alle Neuigkeiten im Unternehmen-Liveblog",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-open-ai-schwaechelt-und-heizt-tech-sorgen-an-faz-200452404.html",
-      "image_url": "https://media0.faz.net/image/w1200/944103c58f34/w3000h1687x0y156/202612/5f08ba2f-459e-4cf8-a9bd-749148868c79/sind-ki-aktien-zu-teuer-open.webp",
-      "image_title": "Sind KI-Aktien zu teuer? Open AI kann wohl nicht alle Umsatzziele erreichen."
+      "title": "Verzögerung: 2027 beginnt mit zu hoher Lohnsteuer",
+      "teaser": "Schlechte Nachricht für Arbeitnehmer: Weil das Gesetz zur neuen Einkommensteuer sich verzögert, wird bis auf Weiteres der alte Tarif genutzt.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/lohnsteuer-2027-arbeitgeber-muessen-zunaechst-alten-tarif-nutzen-201745097.html",
+      "image_url": "https://media0.faz.net/image/w1100/f9d6d1973221/w5709h3211x0y254/202610/6253cccb-e1ab-4af5-99c6-9464d4600667/die-lohnsteuer-sorgt-fuer.webp",
+      "image_title": "Die Lohnsteuer sorgt für Ärger."
     },
     {
-      "title": "Hohe Heizkosten: Forscher fordern energetische Sanierungen",
-      "teaser": "Die Heizkosten sind zuletzt stark gestiegen. Einkommensschwache Haushalte wohnen besonders oft in Gebäuden mit hohem Heizenergieverbrauch.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/energie-heizung/diw-fordert-mehr-gebaeudesanierungen-einkommensschwache-tragen-groesste-last-accg-201740527.html",
-      "image_url": "https://media0.faz.net/image/w1100/47011e322da9/w3000h1687x0y156/202609/43601.0.2560007163/neue-daten-der-verbrauch-an.webp",
-      "image_title": "Neue Daten: Der Verbrauch an Heizenergie ist im Jahr 2025 um etwa vier Prozent gestiegen."
+      "title": "In Russland in Haft: „Wir sind Sklavinnen, die als Strafgefangene getarnt sind“",
+      "teaser": "Die Brasilianerin Letícia Villar, eine der besten Beach-Fußballerinnen, näht in russischer Haft Uniformen. Für ihre Freilassung soll Moskau einen mutmaßlichen Spion fordern.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/beach-fussball-star-leticia-villar-naeht-in-russland-uniformen-als-geisel-201736980.html",
+      "image_url": "https://media0.faz.net/image/w920/8524679857da/w4067h1743x222y359/202612/381f33a6-1d04-4b87-ac31-0db328eca38f/let-cia-villar-pais-links-im.webp",
+      "image_title": "Letícia Villar Pais (links) im Zweikampf mit der Russin Anna Petrowa 2021 in Moskau."
     },
     {
-      "title": "Sicherer Strom: Neues RWE-Kraftwerk soll uns vor der Dunkelflaute schützen",
-      "teaser": "RWE baut in Weisweiler ein Gaskraftwerk für Stromengpässe. Der Zeitpunkt hätte passender nicht sein können. In der Energiebranche aber gibt es Ärger über einen Trick mit Kohlekraft.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/rwe-baut-ein-kraftwerk-das-uns-vor-dunkelflauten-schuetzen-soll-accg-201739078.html",
-      "image_url": "https://media0.faz.net/image/w1100/e60d2de39cea/w3775h2123x77y0/202612/8692358b-dff6-48c6-b5f5-72a7a71ec708/chefsache-die-rwe-spitze-mit.webp",
-      "image_title": "Chefsache: Die RWE-Spitze mit NRW-Ministerpräsident Wüst und weiteren Politikern"
+      "title": "FAZ+Richtungsstreit: Jetzt geben die Realos den Ton an",
+      "teaser": "Auf ihrem Parteitag wollen die Grünen Ökologie und Wachstum versöhnen, so will es jedenfalls die Parteiführung. Beim linken Flügel kommt das nicht so gut an.",
+      "url": "https://www.faz.net/aktuell/politik/inland/streit-ueber-wachstum-wie-gruen-wollen-die-gruenen-noch-sein-201731161.html",
+      "image_url": "https://media0.faz.net/image/w1100/38011bdb3051/w5227h2940x379y1042/202612/9fe08747-39e7-44a0-96e4-24d492a56772/betonen-im-leitantrag-die.webp",
+      "image_title": "Betonen im Leitantrag die Bedeutung von wirtschaftlichem Wachstum für die grüne Agenda: die Parteivorsitzenden Franziska Brantner und Felix Banaszak vor dem Parteitag im City Cube in Berlin"
     },
     {
-      "title": "Humanoide Roboter: Nähen für die Roboter",
-      "teaser": "Externer Inhalt von Youtube",
-      "url": "https://www.faz-datenschutz.de/faz",
-      "image_url": "https://media0.faz.net/image/w1860/9c7b62678f94/w720h1080x600y0/202611/91d9c12b-f5d3-4044-a320-4defd564a570/la7nom7g6uzj.webp"
+      "title": "Gegenkandidatin: Wer ist Petra Grimm-Benne?",
+      "teaser": "SPD und Grüne in Sachsen-Anhalt setzen für die Ministerpräsidentenwahl auf die umstrittene Sozialministerin. Das führt in den anderen Fraktionen zu Verstörung. Oder Erheiterung.",
+      "url": "https://www.faz.net/aktuell/politik/inland/gegen-ulrich-siegmund-wer-ist-petra-grimm-benne-201743962.html",
+      "image_url": "https://media0.faz.net/image/w1100/c58e2fdd52b9/w5568h3132x0y290/202612/3b8fc84e-db81-44c5-b6b9-36863c267906/petra-grimm-benne-spd.webp",
+      "image_title": "Petra Grimm-Benne (SPD), Sozialministerin in Sachsen-Anhalt, ist chancenlos gegen Ulrich Siegmund. Dennoch erfüllt ihre Kandidatur eine Funktion."
     },
     {
-      "title": "FAZ+Digitale Fußballwelt: Die Bundesliga-Klubs und das Geschäft mit den Apps",
-      "teaser": "Apps sind für Fußballklubs nicht nur eine moderne, sondern auch eine höchst lukrative Kontaktmöglichkeit zu Fans. Den Ideen der Vereine sind kaum Grenzen gesetzt. Was passiert mit dem Datenschatz?",
-      "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/fussball-bundesliga-apps-als-geschaeftsmodell-fuer-die-vereine-accg-201718745.html",
-      "image_url": "https://media0.faz.net/image/w920/432ed11f9992/w3318h1422x114y152/202611/a22efbb8-4b8d-4b1e-a843-a4cd837ec31a/wer-bei-dortmunder-spielen.webp",
-      "image_title": "Wer bei Dortmunder Spielen nicht aufs Handy schaut, kann belohnt werden."
+      "title": "Vermögensverwalter: Wie BlackRock Europas Altersvorsorge-Strategien bewertet",
+      "teaser": "BlackRock traut Europa zu, wirtschaftlich wieder stärker zu werden. Altersvorsorgereformen könnten ein Instrument dafür sein. Voraussetzung dafür sei aber ein grundlegendes Umdenken.",
+      "url": "https://www.faz.net/aktuell/finanzen/wie-blackrock-europas-altersvorsorge-strategien-bewertet-201738727.html",
+      "image_url": "https://media0.faz.net/image/w920/10929d1c076c/w5689h2438x0y1137/202612/1c7a3db2-0c84-4abb-a4aa-e50256a0b62e/ein-beispiel-fuer-eine.webp",
+      "image_title": "Ein Beispiel für eine erfolgreiche europäische Innovation oder für einen falschen Entwicklungspfad? Das Minitel 12 von France Télécom war ein Vorläufer des Internets, hier ein Bild einer späteren Version"
     },
     {
-      "title": "Neue Show im ZDF: Was gibt es bei Kurt Krömer eigentlich zu lachen?",
-      "teaser": "Hier sagt niemand leise Servus: Kurt Krömer ist zurück und feiert im ZDF seine „letzte Stunde“. Was da stattfindet, ist nicht weniger als ein glorioser Kampf gegen die Versteinerung der Fernsehunterhaltung.",
-      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/talkshow/genial-kurt-kroemers-letzte-stunde-im-zdf-201738311.html",
-      "image_url": "https://media0.faz.net/image/w1100/826e9f0449e4/w4724h2657x0y110/202612/6d3afd03-ecea-47a7-8dee-6176a6f05339/kurt-kroemer-moderiert-die.webp",
-      "image_title": "Kurt Krömer moderiert die ZDFneo-Sendung „Krömers letzte Stunde“."
+      "title": "Handel ohne Atempause: In New York gibt es künftig Aktienhandel auch nachts",
+      "teaser": "In New York wird von der kommenden Woche an auch nachts mit Aktien gehandelt. Die Amerikaner organisieren das anders als die Deutsche Börse. Worauf müssen sich Anleger einstellen?",
+      "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/nyse-und-nasdaq-starten-nachthandel-was-das-fuer-anleger-bedeutet-accg-201741783.html",
+      "image_url": "https://media0.faz.net/image/w1100/dc106bc73379/w2000h1125x0y209/202612/b328bd93-1063-430e-b5e5-01b5faae25e8/haendler-an-der-wall-street.webp",
+      "image_title": "Händler an der Wall Street"
     },
     {
-      "title": "Geld fürs Alter: Österreichs Rente ist doch nicht vorbildlich",
-      "teaser": "Auch im Nachbarland gerät die gesetzliche Vorsorge unter Druck. Doch SPÖ und ÖVP lehnen es ab, das Renteneintrittsalter zu erhöhen – die Finanzen drohen aus dem Ruder zu laufen.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/oesterreichs-rentensystem-unter-druck-was-deutschland-daraus-lernen-kann-201738592.html",
-      "image_url": "https://media0.faz.net/image/w1100/9b57c7575297/w3500h1969x0y296/202408/43601.0.502274770/schoene-aussichten-ruhepause.webp",
-      "image_title": "Schöne Aussichten: Ruhepause mit Blick auf das Kitzsteinhorn nahe Kaprun, Österreich"
+      "title": "FAZ+Edelmetall-Studie: Wie die Anlage in Gold gelingt",
+      "teaser": "Eine Studie der Universität Zürich zeigt: Gold kann im Vermögensaufbau eine wichtige Rolle spielen. Allerdings müssen Anleger einiges beachten.",
+      "url": "https://www.faz.net/aktuell/finanzen/universitaet-zuerich-und-degussa-was-anleger-beim-investment-in-edelmetalle-wie-gold-beachten-sollten-accg-201714328.html",
+      "image_url": "https://media0.faz.net/image/w1100/9435ac327082/w4000h2250x0y44/202601/43601.0.1695341039/das-kerngeschaeft-der-degussa.webp",
+      "image_title": "Das Kerngeschäft der Degussa bleibt der Goldhandel."
     },
     {
-      "title": "Untergrund-Dienst: Ermittler zerschlagen Geldwäschedienst „Seva“",
-      "teaser": "Die mutmaßlichen Betreiber wurden in Serbien festgenommen. Das Untergrund-Netzwerk tauschte Kryptowährungen. Der Schaden geht in die Milliarden.",
-      "url": "https://www.faz.net/aktuell/finanzen/ermittler-zerschlagen-geldwaeschedienst-seva-201742759.html",
-      "image_url": "https://media0.faz.net/image/w920/3e64975dd11d/w4000h1714x0y476/202611/078217ea-be96-4c46-91f3-49d7d293a20a/muenzen-mit-den-symbolen-von.webp",
-      "image_title": "Münzen mit den Symbolen von Bitcoin (M) und Ethereum sind auf einem Tisch angeordnet."
-    },
-    {
-      "title": "Umstrittene PrÜfung für die EU: Bafin genehmigt erstmals Anleihen von Israel EU-weit",
-      "teaser": "Irland lehnte es ab, den Prospekt für iraelische Anleihen zu prüfen. Die Bafin zögerte, doch Israel kam zurück mit einem verfahrenstechnischen Kniff.",
-      "url": "https://www.faz.net/aktuell/finanzen/bafin-genehmigt-erstmals-israel-bonds-fuer-den-eu-vertrieb-201741192.html",
-      "image_url": "https://media0.faz.net/image/w1100/473ae24569df/w6000h3375x0y313/202612/5a017510-ca72-450f-8208-8c1d536f2611/starke-regenfaelle.webp",
-      "image_title": "Starke Regenfälle verschlechtern die Situation im Gazastreifen. In der EU wächst die Kritik an Israel."
-    },
-    {
-      "title": "De Cos & Co: Die neue EZB-Spitze tritt an die Öffentlichkeit",
-      "teaser": "Die künftigen Spitzenmanager der EZB haben sich bislang mit Äußerungen über ihren Kurs sehr zurückgehalten. Jetzt beantworten sie aber ein paar Fragen von EU-Abgeordneten – mit einem Plädoyer für das Maßhalten.",
-      "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/die-neue-ezb-spitze-tritt-an-die-oeffentlichkeit-201742285.html",
-      "image_url": "https://media0.faz.net/image/w1100/bc1283b3d23e/w4896h2754x0y255/202611/13aa833c-b3c9-4428-858f-9c3501090ebd/pablo-hern-ndez-de-cos-soll.webp",
-      "image_title": "Pablo Hernández de Cos soll der neue EZB-Präsident werden."
+      "title": "Barrage of drones: See the Drone ‚Hellscape‘ That Taiwan Hopes Will Stop China",
+      "teaser": "Strategists believe they found the way to foil an invasion. An expensive military overhaul is under way to make it possible.",
+      "url": "https://www.faz.net/aktuell/wall-street-journal/taiwan-will-stop-china-with-drones-201743733.html",
+      "image_url": "https://media0.faz.net/image/w920/de05d9144193/w4000h1714x0y476/202607/43601.0.2350562011/taiwan-navy-land-based.webp",
+      "image_title": "Taiwan navy Land-based surveillance drone hovers during the Taiwan Military Combat Readiness Drill"
     },
     {
       "title": "FAZ+AI growth: She Brought Meta and Trump Together—Just in Time for the Democratic Onslaught",
       "teaser": "Dina Powell McCormick helped Mark Zuckerberg win the president’s favor, but the company now faces a Congress wary of AI.",
       "url": "https://www.faz.net/aktuell/wall-street-journal/dina-powell-mccormick-brought-meta-and-trump-together-201740116.html",
-      "image_url": "https://media0.faz.net/image/w920/e8a840d6a888/w4881h2091x0y581/202607/43601.0.2338984017/dina-powell-mccormick-in.webp",
+      "image_url": "https://media0.faz.net/image/w1100/ca9a6f3653f2/w4881h2746x0y254/202607/43601.0.2338984017/dina-powell-mccormick-in.webp",
       "image_title": "Dina Powell McCormick in Carlisl during the Pennsylvania Defense and Innovation Summit"
     },
     {
@@ -520,39 +536,32 @@
       "image_title": "The SpaceX Starship and Super Heavy v3 Booster lift off"
     },
     {
-      "title": "FAZ+Hedge Fund: Aschenbrenner’s Situational Awareness Tells Investors It Lost 65% in Third Quarter",
-      "teaser": "Hedge fund that nearly went out of business after steep losses this summer says it worked to learn from its mistakes.",
-      "url": "https://www.faz.net/aktuell/wall-street-journal/leopold-aschenbrenner-told-investors-his-situational-awareness-hedge-fund-lost-65-201722359.html",
-      "image_url": "https://media0.faz.net/image/w1100/572f24ec0311/w7124h4007x0y293/202509/43601.0.1261974274/leopold-aschenbrenner-in-san.webp",
-      "image_title": "Leopold Aschenbrenner in San Francisco"
+      "title": "Vor Wahl in Magdeburg: MDR dementiert AfD-Vorwurf, zu Demo aufzurufen",
+      "teaser": "Die AfD-Fraktion in Sachsen behauptet, der MDR rufe seine Mitarbeiter zu einer Demo gegen den AfD-Politiker Ulrich Siegmund auf. Hinter dem Vorwurf steckt mehr Kalkül als Wahrheit.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/mdr-dementiert-zu-anti-afd-demo-in-magdeburg-aufzurufen-201744843.html",
+      "image_url": "https://media0.faz.net/image/w1200/47a81cbc8a98/w6144h3456x0y90/202605/43601.0.2070374412/die-afd-will-den-mdr-in.webp",
+      "image_title": "Die AfD will den MDR in Sachsen-Anhalt mit wehenden Fahnen abschaffen."
     },
     {
-      "title": "Aus neuem Album: Grönemeyer veröffentlicht neue Single „Familie“",
-      "teaser": "Erst vor wenigen Tagen hat Herbert Grönemeyer ein neues Album und eine Tour angekündigt. Mit seiner neuen Single gibt er einen ersten Vorgeschmack. Es geht um Zusammenhalt und einen „Zukunftspakt“.",
-      "url": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/groenemeyer-veroeffentlicht-neue-single-familie-accg-201743383.html",
-      "image_url": "https://media0.faz.net/image/w1200/fd90a0c08d41/w4810h2706x0y355/202612/717821fd-7a37-403d-9ded-fb7da82335c3/herbert-groenemeyer-bringt.webp",
-      "image_title": "Herbert Grönemeyer bringt eine Single heraus, kündigt ein neues Album für April an und wird 2028 auf Tour 2028 gehen."
+      "title": "Art Basel Miami Beach: Junges Geld und späte Anerkennung",
+      "teaser": "Ist die Art Basel Miami Beach diesmal etwa ruhiger als sonst? Von großen Hypes hört man erst einmal wenig. Dafür gibt es bislang zu wenig gewürdigte Künstlerinnen zu entdecken. Und Roboter sind nicht mehr wegzudenken.",
+      "url": "https://www.faz.net/aktuell/feuilleton/kunstmarkt/art-basel-miami-beach-2026-junges-geld-und-spaete-anerkennung-201742849.html",
+      "image_url": "https://media0.faz.net/image/w1100/c33328c3b09f/w2395h1347x43y130/202612/6ea7fcaa-8345-41e6-bb3a-215c9bb96f79/am-stand-der-galerie-helly.webp",
+      "image_title": "Am Stand der Galerie Helly Nahmad auf der Art Basel Miami Beach 2026: Jean Dubuffets Figur „Incivil“"
     },
     {
-      "title": "Pommersches Landesmuseum: Greifswalds unerwartete Schätze",
-      "teaser": "Das Pommersche Landesmuseum Greifswald ordnet die Bestände seiner Gemäldegalerie zu einer neuen Dauerausstellung. Dabei tritt einiges zutage, was man hier noch nie gesehen hat.",
-      "url": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/ausstellung/das-pommersche-landesmuseum-greifswald-richtet-dauerausstellung-ein-201719243.html",
-      "image_url": "https://media0.faz.net/image/w1100/bffc216c3ea9/w984h553x0y151/202611/01e3f7f3-7906-4ecf-8128-fac140fff1b7/trinken-im-tanzenden-licht-max.webp",
-      "image_title": "Trinken im tanzenden Licht: Max Liebermann, „Gartenlokal am Wasser“, 1915"
+      "title": "„The Pelicot Trial“: Die Scham hat die Seite noch nicht gewechselt",
+      "teaser": "Der Regisseur Milo Rau tourt mit „The Pelicot Trial“ um die Welt und bringt in London ein Star-Ensemble auf die Bühne. Kann man über einen Fall, über den so ausführlich berichtet wurde, noch etwas erzählen?",
+      "url": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/theater/milo-rau-inszeniert-den-pelicot-prozess-in-london-201732133.html",
+      "image_url": "https://media0.faz.net/image/w1100/336773d030f7/w6000h3375x0y88/202612/d02b190d-2e24-4cb6-8e3d-71dc4a8a68e5/kate-winslet-als-gis-le.webp",
+      "image_title": "Kate Winslet als Gisèle Pelicot in Milo Raus „The Pelicot Trial“ in der Londoner County Hall"
     },
     {
-      "title": "Eva Illouz: Universitäten sind Nährböden des neuen Antisemitismus",
-      "teaser": "Nach dem Überfall der Hamas auf Israel blieb in Teilen der Linken das Mitgefühl aus. Die Soziologin Eva Illouz sucht nach den Gründen dafür – und findet sie an den Universitäten.",
-      "url": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/eva-illouz-der-linke-antisemitismus-wurde-an-den-universitaeten-gross-201672769.html",
-      "image_url": "https://media0.faz.net/image/w1100/0a32538251cd/w3000h1687x0y34/202505/43601.0.1013980928/die-grenze-von.webp",
-      "image_title": "Die Grenze von propalästinensischer Solidarität und israelbezogenem Antisemitismus ist hart umkämpft: Delegierte der Linkspartei auf dem Bundesparteitag in Chemnitz 2025."
-    },
-    {
-      "title": "Visionen der Zukunft: Was die Science-Fiction über KI aussagt",
-      "teaser": "Die Phantastische Bibliothek in Wetzlar verkauft Zukunftsstudien an Unternehmen. Ihre Quelle: 100.000 Bände Science-Fiction. Wie verändert KI das Geschäft? Ein Gespräch mit den Initiatoren Thomas Le Blanc und Klaudia Seibel.",
-      "url": "https://www.faz.net/aktuell/feuilleton/buecher/was-weiss-ki-ueber-science-fiction-201693659.html",
-      "image_url": "https://media0.faz.net/image/w1100/ec3da90f5cc4/w1985h1117x117y827/202612/810dab1b-d0df-4677-9c85-90132a2e4dc8/ein-verwirrendes-viertel.webp",
-      "image_title": "„Ein verwirrendes Viertel“ betitelte Albert Robida seine Illustration, die er Ende des 19. Jahrhunderts als Vorausschau auf das zwanzigste anfertigte. „Das elektrische Leben“, das er darin beschwört, ist wahr geworden – und mehr"
+      "title": "Kulturzentrum „kanal“: Wo einst die Göttin parkte, soll jetzt die Kunst es richten",
+      "teaser": "In Brüssel eröffnet in einem Industriedenkmal das Kulturzentrum „Kanal“, das mit dem Centre Pompidou kooperiert. Architektonisch gelungen, zeigt das neue Museum die Sackgassen aktueller Kunstpräsentation.",
+      "url": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/architektur/in-bruessel-eroeffnet-das-kulturzentrum-kanal-201738375.html",
+      "image_url": "https://media0.faz.net/image/w1100/1e325755a863/w8256h4644x0y611/202612/0f094a3e-52cc-44ff-9fc9-863647cd2001/1934-war-dieses-von-citro-n.webp",
+      "image_title": "1934 war dieses von Citroën errichtete Gebäude der größte Auto-Showroom Europas. Seit dieser Woche ist hier das Kulturzentrum „Kanal“ beheimatet – und ein Teil der Sammlung des Pariser Centre Pompidou."
     },
     {
       "title": "Nathan Cofnas in Oxford: Eine Frage der akademischen Ehre",
@@ -562,6 +571,13 @@
       "image_title": "Protest gegen den Auftritt von Nathan Cofnas an der Universität Oxford"
     },
     {
+      "title": "FAZ+Richtig priorisieren: Nicht schon wieder eine Liste – oder doch?",
+      "teaser": "Manche schwören auf To-do-Listen, andere fühlen sich davon durch ihren Arbeitsalltag gehetzt. Was sie nützen, wie sie schaden und wie man vermeidet, dass sie zu Aufgabengräbern werden.",
+      "url": "https://www.faz.net/aktuell/karriere-hochschule/buero-co/to-do-listen-wie-sie-im-job-mehr-schaffen-ohne-sich-zu-stressen-accg-201708506.html",
+      "image_url": "https://media0.faz.net/image/w1100/9e8a7513db37/w7079h3982x1046y1382/202612/581c58a1-cf46-4a55-a2e2-6a15b3b75b25/manchen-hilft-die-haptik.webp",
+      "image_title": "Manchen hilft die Haptik: Aufgaben auf ein Post-it zu schreiben, kann die Erledigung erleichtern."
+    },
+    {
       "title": "Phänomen „Robomobbing“: Wenn der Mensch die Maschine sabotiert",
       "teaser": "Künstliche Intelligenz oder Roboter übernehmen mehr Aufgaben am Arbeitsplatz. Doch wird diese Entwicklung schlecht gemanagt, entstehen Konflikte – und manche Menschen gehen aus Angst gegen die Technik vor.",
       "url": "https://www.faz.net/aktuell/karriere-hochschule/buero-co/robomobbing-warum-beschaeftigte-die-firmen-ki-sabotieren-accg-201673529.html",
@@ -569,74 +585,60 @@
       "image_title": "Tanzende Maschinen: Roboterpräsentation während des APEC-Gipfels im November in der chinesischen Stadt Shenzhen"
     },
     {
-      "title": "Das Unternehmergespräch: Eigentlich war er mit Schach ganz zufrieden",
-      "teaser": "Mit 16 musste Hermann Hutter die Schule verlassen, mit 37 verkaufte er seine Bürohandelskette. In seinem dritten Leben ist er wieder erfolgreich.",
-      "url": "https://www.faz.net/aktuell/karriere-hochschule/unternehmergespraech/huch-ein-unternehmer-der-nicht-jammert-sondern-anpackt-accg-201719462.html",
-      "image_url": "https://media0.faz.net/image/w1100/4e664e9f3b51/w7947h4470x0y272/1ca143d2-e089-48ef-a73c-b2d81ef479b6-26-11-11_15-59_FR83183_Hermann-Hutter-Trades-Spiele_-Felix-Kaspar-Rosic-_FAZ-Job-201655842.jpg/jede-menge-frische-ware.webp",
-      "image_title": "Jede Menge frische Ware: Hermann Hutter in seinem Büro in Günzburg"
+      "title": "Hochfilzen-Weltcup: „Eine schöne Sache“: Biathlet Nawrath glänzt als Zweiter",
+      "teaser": "Philipp Nawrath sichert sich den nächsten Podestplatz für Deutschlands Biathleten. Nur ein Rückkehrer ist noch schneller. Eine Strafrunde kostet Janina Hettich-Walz derweil ein besseres Ergebnis.",
+      "url": "https://www.faz.net/aktuell/sport/wintersport/philipp-nawrath-zweiter-bei-biathlon-weltcup-in-hochfilzen-201746031.html",
+      "image_url": "https://media0.faz.net/image/w1200/99631ebec527/w4025h2264x520y599/202612/a43ea7d9-0031-41e4-ad79-99479137cd46/hier-ein-podium-zu-erreichen.webp",
+      "image_title": "„Hier ein Podium zu erreichen, ist eine schöne Sache“: Philipp Nawrath"
     },
     {
-      "title": "Spielergewerkschaft: Fifpro fordert 14 Tage Freizeit ohne Training für Fußballspieler",
-      "teaser": "74 Spiele von Declan Rice, 70 Spiele von Bayerns Luis Díaz: Nach Ansicht der Spielergewerkschaft Fifpro sind die Fußball-Kalender viel zu voll. Die Gewerkschaft möchte neue Vereinbarungen aushandeln.",
-      "url": "https://www.faz.net/aktuell/sport/fussball/spielergewerkschaft-fifpro-fordert-mehr-freizeit-im-fussball-accg-201743772.html",
-      "image_url": "https://media0.faz.net/image/w1200/4e62b1586a76/w6052h3404x0y315/202612/a6f9bcf1-1dc2-480f-b20b-13af6e595874/einfach-zu-viele-spiele.webp",
-      "image_title": "Einfach zu viele Spiele? Arsenals Declan Rice absolvierte in der Saison 2025/26 insgesamt 74 Partien."
+      "title": "Eintracht Frankfurt: Mit frischem Wind und starkem Widerstand",
+      "teaser": "Dass es nach dem Stotterstart bei der Eintracht läuft, hat viel mit der ernsthaften Arbeit gegen den Ball zu tun. Und mit Adi Hütters Idee, Elias Baum auf die linke Abwehrseite zu beordern.",
+      "url": "https://www.faz.net/aktuell/sport/rhein-main-sport/eintracht-frankfurt/eintracht-frankfurt-mit-frischem-wind-und-neuer-widerstandskraft-201743794.html",
+      "image_url": "https://media0.faz.net/image/w1100/864b7590cd3e/w2926h1646x0y215/202612/7576c0f6-7b91-42f5-bb75-2367e7b7b8f9/gemeinsam-sind-sie-stark.webp",
+      "image_title": "Gemeinsam sind sie stark: Onyedika (oben) und Baum lassen in einer Ko-Produktion den Dortmunder Chukwuemeka nicht zum Zug kommen."
     },
     {
-      "title": "Comeback auf Bahamas: Woods mit schwacher Auftaktrunde nach langer Turnierpause",
-      "teaser": "Für Golfstar Tiger Woods verläuft das langersehnte Comeback nach 867 Tagen dürftig. Nach den Schlagzeilen zuletzt soll der Fokus wieder auf dem Golfplatz liegen.",
-      "url": "https://www.faz.net/aktuell/sport/mehr-sport/golfstar-tiger-woods-mit-schwachem-comeback-auf-den-bahamas-accg-201743661.html",
-      "image_url": "https://media0.faz.net/image/w1100/ec4f564bf814/w6144h3456x0y0/202612/0c6be407-339e-47ff-84f5-b275220d9081/tiger-woods-bei-der-hero-world.webp",
-      "image_title": "Tiger Woods bei der Hero World Challenge auf den Bahamas."
+      "title": "Transferticker: Fede Valverde verlängert vorzeitig bei Real Madrid",
+      "teaser": "Kapitän bleibt bis mindestens 2031 +++ Eintracht erhält Ablöse für Krösche +++ Thorup soll Union retten +++ Klara Bühl liebäugelt mit Barcelona +++ alle Infos im Transferticker.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/fussball-transferticker-fede-valverde-verlaengert-bei-real-madrid-18134600.html",
+      "image_url": "https://media0.faz.net/image/w1100/81f5ae8af400/w2955h1662x0y124/202611/1a4101b8-7b8c-4347-afee-ba9f5a14bff7/fede-valverde-hat-seinen-2029.webp",
+      "image_title": "Fede Valverde hat seinen 2029 auslaufenden Vertrag bei Real Madrid verlängert."
     },
     {
-      "title": "Kuriose Regel: EM-Handballerinnen fahren 200 Meter mit dem Bus",
-      "teaser": "Die deutschen Handballspielerinnen wohnen bei der EM-Vorrunde in Bratislava direkt neben der Halle. Zu den Spielen müssen sie trotzdem mit dem Bus anreisen.",
-      "url": "https://www.faz.net/aktuell/sport/em-handballerinnen-fahren-200-meter-mit-dem-bus-accg-201743407.html",
-      "image_url": "https://media0.faz.net/image/w1100/e139e77db650/w4252h2392x0y222/202612/43c495c8-eec8-4964-89ef-8b6b2cf26637/nationalspielerin-katharina.webp",
-      "image_title": "Nationalspielerin Katharina Filter und ihre Teamkolleginnen dürfen nicht zum Spiel laufen."
+      "title": "„Players’ Council“: Fußball-Stars kritisieren FIFA-Führung und fordern Einfluss",
+      "teaser": "Mehrere Fußball-Stars mischen sich in den FIFA-Machtkampf ein. Sie kritisieren Präsident Infantino und fordern Einfluss in einem wichtigen Gremium. Mit dabei sind auch deutsche Profis.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/fussball-stars-kritisieren-gianni-infantino-und-fifa-accg-201744962.html",
+      "image_url": "https://media0.faz.net/image/w1100/257b59a4ad53/w3142h1767x0y110/202612/8ffce886-8ea2-4dd1-9400-96e4c5c01598/die-drei-weltmeister-mesut.webp",
+      "image_title": "Die drei Weltmeister Mesut Özil (links), Mario Götze (Mitte) und Ilkay Gündogan sind an der Kritik an der FIFA beteiligt."
     },
     {
-      "title": "Schach-WM: Herausforderer Sindarow verteidigt Vorsprung",
-      "teaser": "Sechstes Remis, aber Sindarows Vorsprung bleibt deutlich: Der 20-Jährige liegt bei der Schach-WM weiter auf Titelkurs.",
-      "url": "https://www.faz.net/aktuell/sport/mehr-sport/schach-wm-herausforderer-sindarow-verteidigt-vorsprung-201742781.html",
-      "image_url": "https://media0.faz.net/image/w1100/59b6b07b2bc8/w5136h2889x0y268/202612/a6377b2f-9a3a-4729-b72f-2344722664a4/javokhir-sindarov-aus.webp",
-      "image_title": "Javokhir Sindarov aus Usbekistan (links) liegt gegen Weltmeister Gukesh Dommaraju aus Indien vorne."
+      "title": "FAZ+Psychiater berichtet: „Ich habe den Eindruck, viele Asylbewerber wollen nur ein Attest“",
+      "teaser": "Eine gründliche Behandlung verhindert Gewalttaten von psychisch Kranken. Doch lässt sich die immer durchsetzen? Der Psychiater Thomas Lukowski sagt: Vielen Patienten gehe es nur um die Krankschreibung.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/psychiater-ich-habe-den-eindruck-viele-asylbewerber-wollen-nur-ein-attest-accg-201723481.html",
+      "image_url": "https://media0.faz.net/image/w1200/1c14897fb627/w6324h3557x0y330/202612/d86563ac-b00c-48e9-80e0-74773fbf10f7/intensive-gespraeche-am-anfang.webp",
+      "image_title": "Intensive Gespräche: Am Anfang einer angemessenen Behandlung steht die Exploration des Patienten."
     },
     {
-      "title": "FAZ+Fall „Maskenmann“: „Er hat mir ins Gesicht gesagt, dass ich meiner Schwester mein Leben verdanke“",
-      "teaser": "Als Junge wurde Martin Wichmann vom Kindermörder „Maskenmann“ missbraucht. Jahre später konnte er den Ermittlern den entscheidenden Hinweis geben. Wie verarbeitet man ein solches Erlebnis?",
-      "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/maskenmann-martin-wichmann-ueberlebte-den-serienmoerder-accg-201267520.html",
-      "image_url": "https://media0.faz.net/image/w1200/c5cd929dcff3/w8114h4564x0y422/202610/43601.0.2637304791/martin-wichmann-hat-seinen.webp",
-      "image_title": "Martin Wichmann hat seinen Frieden mit der Tat gemacht. Aber was ihm als Kind angetan wurde, bleibt Teil seines Lebens."
+      "title": "Berlin: Razzia gegen mutmaßliches Geldwäschenetzwerk im Clan-Umfeld",
+      "teaser": "Rund 50 Firmen im In- und Ausland sollen zur Geldwäsche für arabische Großfamilien gegründet worden sein. Bei einer Großrazzia beschlagnahmten Ermittler nun Datenträger und Bargeld.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/razzia-in-berlin-300-beamte-ermitteln-wegen-geldwaesche-im-clan-umfeld-201746043.html",
+      "image_url": "https://media0.faz.net/image/w1100/4d223b579b58/w5179h2913x0y441/202612/56d828bd-d6da-4aad-83b9-a50ae62547ac/berlin-mit-ueber-300-beamten.webp",
+      "image_title": "Berlin: Mit über 300 Beamten war die Polizei insgesamt im Einsatz."
     },
     {
-      "title": "New York City: Gemeinde will eigene Kirche abreißen – Stars protestieren",
-      "teaser": "Einer New Yorker Gemeinde fällt die Kirche auseinander. Weil die Sanierung zu teuer ist, will sie ihr Gotteshaus nun verkaufen und abreißen lassen. Doch das stößt auf Widerstand bei Promis wie Scarlett Johansson und Mark Ruffalo.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/gemeinde-will-eigene-kirche-abreissen-stars-protestieren-accg-201743486.html",
-      "image_url": "https://media0.faz.net/image/w1100/0ebe687cf995/w5712h3213x0y536/202612/9a695812-e2ee-429e-9e6c-ba4670a03891/die-west-park-church-in.webp",
-      "image_title": "Die West Park Church in Manhattan. Die mehr als 100 Jahre alte Kirche in New York könnte abgerissen werden."
+      "title": "Vor „White Tiger“-Urteil: Sie treiben die Opfer bis in den Suizid",
+      "teaser": "Sie suchen sich über Messengerdienste junge Opfer, die sie erpressen und quälen: In Deutschland laufen mehrere Ermittlungs- und Gerichtsverfahren gegen mutmaßliche Online-Sadisten.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/sie-treiben-die-opfer-bis-in-den-suizid-viele-verfahren-gegen-online-sadisten-201744747.html",
+      "image_url": "https://media0.faz.net/image/w1100/487907c84132/w5103h2870x0y680/202612/d848b4dd-254f-4575-ad6f-c7bb376c61ca/blick-in-einen-saal-des.webp",
+      "image_title": "Blick in einen Saal des Landgerichts Hamburg, in dem Anfang Januar der nichtöffentliche „White Tiger“-Prozess begann."
     },
     {
-      "title": "NASA: Rad von Mondfahrzeug gestohlen und bei Facebook angeboten",
-      "teaser": "Die NASA will mit einem speziellen Raumfahrzeug den Mond nach Eis absuchen – ein einzelnes Rad des Vehikels ist rund 40.000 Dollar wert. Ein externer Mitarbeiter sah darin eine Geschäftsidee.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/rad-von-mondfahrzeug-gestohlen-und-bei-facebook-angeboten-accg-201743247.html",
-      "image_url": "https://media0.faz.net/image/w1100/446be2c0c5d5/w6144h3456x0y159/202612/cbda30e1-bdbc-4122-a6cd-bcb86eaf68aa/das-rad-des-mond-rovers-viper.webp",
-      "image_title": "Das Rad des Mond-Rovers „Viper“ war bei Facebook Marketplace zum Schnäppchenpreis zu haben."
-    },
-    {
-      "title": "SEXUALSTRAFTÄTER: Russell Brand legt Berufung gegen Urteil und Haftstrafe ein",
-      "teaser": "Der frühere britische Comedian wurde wegen Vergewaltigung und sexueller Nötigung zu mehr als zehn Jahren Haft verurteilt. Die Vorwürfe bestreitet er. Auch seine Strafe will er nicht akzeptieren.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/russell-brand-legt-berufung-gegen-urteil-und-haftstrafe-ein-accg-201743213.html",
-      "image_url": "https://media0.faz.net/image/w1100/eaf16a64fb52/w3778h2125x0y82/202610/43601.0.2654978620/russell-brand-verbuesst-seine.webp",
-      "image_title": "Russell Brand verbüßt seine Haftstrafe derzeit in einer auf Sexualstraftäter spezialisierten Justizvollzugsanstalt (Archivbild)."
-    },
-    {
-      "title": "FAZ+Trend ist zurück: „Die schmalen Augenbrauen heute werden dich später 1000 Euro kosten“",
-      "teaser": "Dünne Augenbrauen waren ein großer Trend der Nullerjahre. Jetzt sind sie wieder da. Unsere Autorin zupfte in ihrer Jugend auch – und bereut es heute.",
-      "url": "https://www.faz.net/aktuell/besser-leben/stil/trend-zu-duennen-augenbrauen-ist-zurueck-warum-ich-der-gen-z-davon-abrate-accg-201704609.html",
-      "image_url": "https://media0.faz.net/image/w1100/ed867fdd7485/w2128h1197x347y37/202511/43601.0.1433095303/duenne-brauen-sind-zurueck.webp",
-      "image_title": "Dünne Brauen sind zurück: Unter anderem bei Nina Chuba sieht man sie."
+      "title": "Keine deutsche Konzession: Sportwettenanbieter soll 122.000 Euro zurückzahlen",
+      "teaser": "Ein Sportwettenanbieter soll jahrelang ohne deutsche Konzession tätig gewesen sein. Ein Spieler klagte deshalb auf die Rückzahlung seiner Verluste. Nun soll er 122.000 Euro zurückerhalten.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/landgericht-koblenz-sportwettenanbieter-muss-122-000-euro-zurueckzahlen-accg-201744934.html",
+      "image_url": "https://media0.faz.net/image/w1100/3bc243d75466/w6000h3375x0y625/202611/baf29088-ff19-4d2c-a034-93426a0a1dbd/koblenz-zwischen-2016-und-2020.webp",
+      "image_title": "Koblenz: Zwischen 2016 und 2020 verlor der Kläger eine hohe Summe bei Sportwetten – nun soll er das Geld zurückerhalten."
     },
     {
       "title": "Als würde er schweben: Wie hält dieser Tisch die Balance?",
@@ -646,95 +648,99 @@
       "image_title": "Einzelteile nach links und rechts versetzt: Der Tisch Ligna soll eine Balance sichtbar machen, die unmöglich erscheint."
     },
     {
-      "title": "Wiesbaden: Für Tausende Mieter wird es teurer",
-      "teaser": "Die Koalition in Wiesbaden lehnt die Verlängerung der kommunalen Mietpreisbremse ab. Einigen Bürgern drohen deshalb deutliche Mieterhöhungen. Opposition und Mieterschützer laufen Sturm.",
-      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/tausende-wiesbadener-betroffen-mieten-bei-gww-und-gewege-steigen-2027-um-zehn-prozent-accg-201740605.html",
-      "image_url": "https://media0.faz.net/image/w1200/013686d4acde/w4252h2392x0y0/202011/43600.0.1106741227/kuenftig-ein-wohl-teureres.webp",
-      "image_title": "Künftig ein wohl teureres Pflaster: Blick in den Hinterhof eines Wiesbadener Mietshauses"
+      "title": "20 aus 2026: Das sind die wichtigsten Beautyneuheiten des Jahres",
+      "teaser": "Öffnen",
+      "url": "https://www.faz.net/aktuell/besser-leben/stil/das-sind-die-wichtigsten-beautyneuheiten-des-jahres-201694357.html",
+      "image_url": "https://media0.faz.net/image/w1100/cd84a4b98f40/w4821h2712x1558y4265/202610/c79b4594-66db-4e3e-85fb-095c7e23b540/psmbwa00myxw.webp"
     },
     {
-      "title": "Jugendliche und Drogen: „Es ist einfach nicht mehr uncool, nicht zu konsumieren“",
-      "teaser": "Eine Studie zeigt: Zwei Jahre nach der Teillegalisierung von Cannabis sind Jugendliche so abstinent von der Droge wie noch nie. Laut Experten hat das auch mit Social Media zu tun.",
-      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/drogentrendstudie-jugendliche-kiffen-rauchen-und-saufen-so-selten-wie-nie-accg-201741191.html",
-      "image_url": "https://media0.faz.net/image/w1100/2f20981cdeee/w5969h3358x0y311/202602/43601.0.1807770387/kein-alkoholkonsum-ein-junger.webp",
-      "image_title": "Kein Alkoholkonsum: Ein junger Mann kippt den Inhalt einer Wodka-Flasche in einen Gully."
+      "title": "„Beck-Noxtua“: Hessen stattet Justiz als erstes Bundesland mit KI-Tool aus",
+      "teaser": "Seit Jahren klagen hessische Staatsanwaltschaften und Gerichte über eine hohe Belastung. Ein neues KI-System soll sie nun entlasten.",
+      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/hessen-stattet-justiz-als-erstes-bundesland-mit-ki-tool-beck-noxtua-aus-201743700.html",
+      "image_url": "https://media0.faz.net/image/w1200/f51eda60b5e9/w3871h2177x0y278/202611/08a27df3-c3a2-4926-aad3-ff1ed1204524/das-ki-system-soll-fuer-die.webp",
+      "image_title": "Das KI-System soll für die gesamte Justiz bereitgestellt werden."
     },
     {
-      "title": "Rhein-Main-Liveblog: Wolken, Nebel und Glätte in Hessen",
-      "teaser": "Bürger geben Hinweise: Dealer in Gießen in U-Haft +++ Frau von Auto erfasst und schwer verletzt +++ Offenbach: Mutter und drei Kinder nach Brand in Klinik +++ Dutzende Verstöße bei Kontrollen in Kiosken in Frankfurt +++ Liveblog zu Rhein-Main und Hessen",
-      "url": "https://www.faz.net/aktuell/rhein-main/wolken-nebel-und-glaette-in-hessen-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
-      "image_url": "https://media0.faz.net/image/w1100/6cfd52af5adc/w6144h3456x0y576/202612/80bd62cc-ff6e-49a4-b6ca-8fd4c30e7a5a/es-wird-winterlich-nebel-zieht.webp",
-      "image_title": "Es wird winterlich: Nebel zieht über die mit Frost bedeckten Wipfel der Bäume auf dem Feldberg im Taunus hinweg."
+      "title": "Rhein-Main-Liveblog: Polizeischüsse und Anklage nach Angriff mit Nagelschere",
+      "teaser": "CDU Wetterau, Grüne und AfD für neue Regel im OVAG-Aufsichtsrat +++ Wiesbaden richtet Ehrengrab für Jazzgitarrist Volker Kriegel ein +++ Bürger geben Hinweise: Dealer in Gießen in U-Haft +++ Liveblog zu Rhein-Main und Hessen",
+      "url": "https://www.faz.net/aktuell/rhein-main/anklage-nach-angriff-auf-polizisten-mit-nagelschere-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
+      "image_url": "https://media0.faz.net/image/w1100/f50e97e23aa0/w5660h3184x0y295/202603/43601.0.1918940577/muessen-auf-vieles-gefasst.webp",
+      "image_title": "Müssen auf vieles gefasst sein: Polizeibeamte im Frankfurter Bahnhofsviertel"
     },
     {
-      "title": "Am 6. Dezember: A3 Richtung Würzburg gesperrt: Wie Fahrer ans Ziel kommen",
-      "teaser": "Wer am Sonntag am Offenbacher Kreuz auf der A3 in Richtung Würzburg unterwegs ist, sollte mehr Fahrzeit einplanen. Diese Möglichkeiten gibt es zur Umfahrung.",
-      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/a3-richtung-wuerzburg-gesperrt-wie-fahrer-ans-ziel-kommen-accg-201743684.html",
-      "image_url": "https://media0.faz.net/image/w1100/ec95d6eb8f9b/w917h516x40y0/202612/9c445017-5168-4e34-b871-074f57d498cf/wegen-bauarbeiten-wird-die-a3.webp",
-      "image_title": "Wegen Bauarbeiten wird die A3 am Offenbacher Kreuz am 6. Dezember in Fahrtrichtung Würzburg gesperrt."
+      "title": "„Begrenzte Aussagekraft“: Kritik an Greenpeace-Studie zu Rechenzentren",
+      "teaser": "Die Umweltorganisation Greenpeace hat eine Studie zur Verträglichkeit von großen Rechenzentren vorgelegt – und fast alle Vorhaben als ökologisch und sozial schädlich eingestuft. Die Vorgehensweise wirft Fragen auf.",
+      "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/greenpeace-gegen-mega-datacenter-kann-man-sie-so-bewerten-201744649.html",
+      "image_url": "https://media0.faz.net/image/w1100/5a73f7d5a674/w5854h3293x0y198/202611/c8e1876e-50af-4a63-864f-a1218350edf1/200-megawatt-anschlussleistung.webp",
+      "image_title": "200 Megawatt Anschlussleistung, elf Milliarden Euro teuer: Das Großprojekt der Lidl-Tochtergesellschaft Schwarz Digits in Lübbenau ist für Greenpeace „noch vertretbar“."
     },
     {
-      "title": "Kultmarke: Kleben und kleben lassen",
-      "teaser": "Revell feiert seinen 75. Geburtstag. Ein Mainzer Modellbau-Club erzählt von Autolegenden, Raumschiffen und den Beatles.",
-      "url": "https://www.faz.net/aktuell/technik-motor/technik/revell-wird-75-jahre-alt-ein-modellbau-club-erzaehlt-201697929.html",
-      "image_url": "https://media0.faz.net/image/w1100/088a92659e51/w3610h2031x256y325/202611/2de60f26-ba5e-46d5-ac78-f9171d7e60b5/frisch-ausgepackt-die.webp",
-      "image_title": "Frisch ausgepackt: Die Einzelteile für den britischen Kult-Roadster MGB"
+      "title": "Frankfurter Bühnen: Die Haushaltslage ändert alles",
+      "teaser": "Lange wurden die Pläne für den Neubau von Oper und Schauspiel in Frankfurt von einer breiten Mehrheit getragen. Doch die Unterstützung schrumpft vor allem bei der CDU. Was ist passiert?",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/frankfurt-scheitern-die-neubauplaene-fuer-oper-und-schauspiel-am-geld-201737857.html",
+      "image_url": "https://media0.faz.net/image/w1100/c0d3940ee679/w4208h2367x0y242/202310/43600.0.2136113844/am-ende-die-theater.webp",
+      "image_title": "Am Ende: Die Theater-Doppelanlage am Willy-Brandt-Platz soll abgerissen und durch Neubauten ersetzt werden."
     },
     {
-      "title": "Toyota Corolla: Der Jubilar ist noch gut in Form",
-      "teaser": "Wann kauft man einen Toyota Corolla Hybrid TS 2.0? Wenn Vernunft und Sparsamkeit statt Esprit und Fahrspaß gefragt sind.",
-      "url": "https://www.faz.net/aktuell/technik-motor/motor/toyota-corolla-hybrid-ts-2-0-vernunft-statt-fahrspass-accg-201678447.html",
-      "image_url": "https://media0.faz.net/image/w1100/159006915948/w2680h1507x0y354/202611/bb78a58f-50dc-4aab-9929-54246d794eb7/dauerlaeufer-der-toyota.webp",
-      "image_title": "Dauerläufer: der Toyota Corolla in der zwölften Generation"
+      "title": "FAZ+Fahrbericht Geely E2: Attacke mit Abstrichen",
+      "teaser": "Der chinesische Kleinwagen Geely E2 wird im Netz gefeiert. Sein niedriger Basispreis lässt aufhorchen, der neue VW ID Polo kostet deutlich mehr. Aber Geely kocht auch nur mit Wasser, bisweilen ziemlich dünnem.",
+      "url": "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/fahrbericht-geely-e2-attacke-mit-abstrichen-accg-201712069.html",
+      "image_url": "https://media0.faz.net/image/w1100/1d964dab8ceb/w1518h854x104y31/202611/7428f6c3-93a3-414d-b0ba-51be0273c76b/neuling-mit-macken-geely-e2.webp",
+      "image_title": "Neuling mit Macken: Geely E2 Max"
     },
     {
-      "title": "Kubicki und Schmitt: Wir flechten die alten Zöpfe fort",
-      "teaser": "Bei einem „Philosophie-Festival“ in Berlin trafen Wolfgang Kubicki und der linke Filmkritikerpapst Wolfgang M. Schmitt aufeinander, um über die Krise des Liberalismus zu diskutieren. Im Begrifflichen war man erstaunlich einig.",
-      "url": "https://www.faz.net/aktuell/wissen/geist-soziales/wolfgang-kubicki-und-wolfgang-m-schmitt-zur-krise-des-liberalismus-201708239.html",
-      "image_url": "https://media0.faz.net/image/w920/8678d71fb5eb/w6138h2630x1407y1640/202611/5688790f-ff1f-4596-88f4-3c4d681e462a/feuerschlucker-der-freiheit.webp",
-      "image_title": "Feuerschlucker der Freiheit: Wolfgang Kubicki, Wolfram Eilenberger (Mitte) und Wolfgang M. Schmitt in Berlin"
+      "title": "Fünf am Freitag: Stilvoll durch den Winter",
+      "teaser": "Eine Leica im neuen Kleid, Armbänder für die Apple Watch, Miniaturversionen einer Fotovorlage, eine elektrische Pistenraupe und die Harley Road King ST: Das sind unsere Neuheiten aus der Technikkiste.",
+      "url": "https://www.faz.net/aktuell/technik-motor/fuenf-am-freitag-neue-leica-in-hammerschlag-optik-accg-201202891.html",
+      "image_url": "https://media0.faz.net/image/w1100/43e9a956b430/w6396h3598x0y600/202611/de4eaad7-815f-4a67-b4e3-a344e5eb41a7/fpoqgnz6qd8g.webp"
     },
     {
-      "title": "Weltraumteleskop GAIA: Volkszählung in der Milchstraße",
-      "teaser": "Die europäische Raumfahrtagentur ESA hat die Beobachtungsdaten veröffentlicht, die das Observatorium Gaia während seiner elfjährigen Mission gesammelt hat. Sie umfassen Milliarden Sterne, zahlreiche Schwarze Löcher und Exoplaneten.",
-      "url": "https://www.faz.net/aktuell/wissen/weltraum/esa-veroeffentlicht-gaia-daten-2-8-milliarden-himmelsobjekte-beobachtet-201737585.html",
-      "image_url": "https://media0.faz.net/image/w1100/c0af1aa01f01/w6000h3375x0y313/202612/638eb506-7c48-4c43-8117-fc0d675bfedb/feingliedrige-darstellung-der.webp",
-      "image_title": "Feingliedrige Darstellung der Milchstraße basierend auf den Bobachtungsdaten des Weltraumteleskops Gaia"
+      "title": "FAZ+Krebs: Warum Früherkennung nicht ausreicht",
+      "teaser": "Öffnen",
+      "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/krebsstatistik-welche-tumoren-haeufiger-werden-201744686.html",
+      "image_url": "https://media0.faz.net/image/w920/b25eb97ee2d0/w5618h2407x0y671/202612/a02a0ae9-be21-438f-bfcc-bfb9044825a1/dxpkk681jlwq.webp"
     },
     {
-      "title": "FAZ+Anstatt Manschette: Wie verlässlich messen Smartwatches den Blutdruck?",
-      "teaser": "Bluthochdruck entwickelt sich schleichend; viele wissen nicht, dass sie betroffen sind. Smartwatches sollen helfen, erste Anzeichen zu erkennen. Wie weit ist die Technik?",
-      "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/blutdruck-per-smartwatch-messen-wie-verlaesslich-ist-das-accg-201659336.html",
-      "image_url": "https://media0.faz.net/image/w1100/f33b9c9aeec6/w8256h4644x0y430/202611/ef4c6c95-9dd5-4da6-a3c0-103b5816e635/noch-immer-der-goldstandard.webp",
-      "image_title": "Noch immer der Goldstandard: Blutdruckmessung mit Manschette"
+      "title": "Nahrungsergänzung: Wann man seine Vitamin-D-Werte bestimmen lassen sollte",
+      "teaser": "Vorsorglich nehmen viele Menschen Vitamin-D-Präparate ein, zumal wenn der Blutwert im Winter niedrig ausfällt. Doch die Messwerte könnten trügerisch sein. Wie man einen wirklichen Mangel erkennt.",
+      "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/vitamin-d-wann-ist-der-beste-zeitpunkt-fuer-einen-bluttest-201743793.html",
+      "image_url": "https://media0.faz.net/image/w1100/a66a84f068e1/w8256h4644x0y430/202208/43600.0.1093330488/kurze-sonnenbaeder-im-sommer.webp",
+      "image_title": "Kurze Sonnenbäder im Sommer können die Vitamin-D-Speicher langfristig füllen."
+    },
+    {
+      "title": "112 Milliarden Verluste: Der Sommer kommt Europa teuer zu stehen",
+      "teaser": "Die wirtschaftlichen Schäden durch Extremwetter können jetzt präziser und schneller denn je ermittelt werden. So „billig“ wie in den Hitzemonaten dieses Jahres dürfte der Kontinent künftig kaum mehr davonkommen.",
+      "url": "https://www.faz.net/aktuell/wissen/erde-klima/hitzesommer-kostet-eu-laender-112-milliarden-euro-an-wirtschaftsleistung-accg-201743040.html",
+      "image_url": "https://media0.faz.net/image/w1100/aba75ce0e35f/w6144h3456x0y320/202610/e99f457e-d5d3-42a4-921d-48abeeade9f8/bei-karlsruhe-anfang-august.webp",
+      "image_title": "Bei Karlsruhe Anfang August: Die Binnenschifffahrt auf dem Rhein war über Monate stark eingeschränkt – mit Folgen für die Wirtschaft."
     },
     {
       "title": "Greser & Lenz: Immer im Bilde",
-      "teaser": "187 Bilder",
+      "teaser": "191 Bilder",
       "url": "https://www.faz.net/aktuell/faz-karikaturen-von-greser-und-lenz-aus-dem-jahr-2024-bis-heute-110218020.html",
-      "image_url": "https://media0.faz.net/image/w1100/45482380d185/w2443h1374x0y198/202611/351143cd-e7d7-4def-8e8e-99d6aea21d53/greser-lenz-honigfalle-fuer.webp",
-      "image_title": "Greser & Lenz Honigfalle für Putin"
+      "image_url": "https://media0.faz.net/image/w1100/474f13d4288c/w2296h1291x65y258/202612/39f31cc5-c19e-42df-9f1f-453bf9404dd6/rentenkompromiss.webp",
+      "image_title": "Rentenkompromiss"
+    },
+    {
+      "title": "FAZ+Kostspielige Büros: Wo die Spitzenmieten noch weiter steigen",
+      "teaser": "Der Leerstand steigt, aber zentrale Büros finden Mieter. Dabei unterscheiden sich die Höchstpreise zwischen den Großstädten deutlich. Für Markt und Mietpreise gibt es größere Bandbreiten.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/buero-gewerbe/bueromieten-in-deutschland-wo-die-spitzenmieten-weiter-steigen-accg-201738051.html",
+      "image_url": "https://media0.faz.net/image/w920/39f124491717/w4921h2109x0y620/202502/43601.0.831559191/neues-four-hochhaus-in.webp",
+      "image_title": "Neues „Four“-Hochhaus in Frankfurt: Arbeitsplätze bleiben in Innenstädten begehrt."
+    },
+    {
+      "title": "Hohe Heizkosten: Forscher fordern energetische Sanierungen",
+      "teaser": "Die Heizkosten sind zuletzt stark gestiegen. Einkommensschwache Haushalte wohnen besonders oft in Gebäuden mit hohem Heizenergieverbrauch.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/energie-heizung/diw-fordert-mehr-gebaeudesanierungen-einkommensschwache-tragen-groesste-last-accg-201740527.html",
+      "image_url": "https://media0.faz.net/image/w1100/47011e322da9/w3000h1687x0y156/202609/43601.0.2560007163/neue-daten-der-verbrauch-an.webp",
+      "image_title": "Neue Daten: Der Verbrauch an Heizenergie ist im Jahr 2025 um etwa vier Prozent gestiegen."
     },
     {
       "title": "Einfaches Bauen: Gebäudetyp E „wie enttäuschend“",
       "teaser": "Die Regierung will mit dem Gebäudetyp E die Baukosten um zehn Prozent senken. Doch Praktiker zweifeln daran, dass das klappt.",
       "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/bauen-kaufen/gebaeudetyp-e-justizministerin-stefanie-hubig-will-bauen-in-deutschland-vereinfachen-accg-201740427.html",
-      "image_url": "https://media0.faz.net/image/w920/ea1f766918ca/w6000h2571x0y714/202612/6a02d6f7-2c69-47d1-8ab5-cf15f62186b9/ministerin-stefanie-hubig-von.webp",
+      "image_url": "https://media0.faz.net/image/w1100/5310ad28387e/w6000h3375x0y313/202612/6a02d6f7-2c69-47d1-8ab5-cf15f62186b9/ministerin-stefanie-hubig-von.webp",
       "image_title": "Ministerin Stefanie Hubig (von links) mit ihren Kollegen Karsten Wildberger und Verena Hubertz"
-    },
-    {
-      "title": "Immobilien vor Gericht: Hausbau über die Grundstücksgrenze sorgt spät für Ärger",
-      "teaser": "Gastbeitrag Am Platz des alten Schuppens baute der Eigentümer ein Wohnhaus, das teilweise auf dem Nachbargrundstück steht. Aber das fiel erst nach dem Verkauf der Immobilie auf.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/bauen-kaufen/hausbau-ueber-die-grundstuecksgrenze-was-kaeufer-und-verkaeufer-wissen-muessen-accg-201663231.html",
-      "image_url": "https://media0.faz.net/image/w1100/66da9da17d2e/w8150h4584x0y848/202607/43601.0.2367728292/baut-jemand-ohne-vorsatz-oder.webp",
-      "image_title": "Baut jemand ohne Vorsatz oder grobe Fahrlässigkeit über die Grenze und widerspricht der Nachbar nicht unverzüglich, muss er den Überbau dulden."
-    },
-    {
-      "title": "FAZ+Brachliegende Grundstücke: Kommunen drängen Eigentümer zu Wohnungsbau",
-      "teaser": "Hilft nur noch Zwang? Manche Eigentümer lassen ihre Grundstücke brachliegen, obwohl Wohnungen fehlen. Viele Städte nehmen das nicht mehr hin.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/bauen-kaufen/baugebot-wann-staedte-grundstueckseigentuemer-zum-bauen-zwingen-koennen-accg-201672484.html",
-      "image_url": "https://media0.faz.net/image/w1100/8c29005898fb/w3000h1687x0y313/202010/43600.0.975521291/mit-etwas-druck-vom-amt.webp",
-      "image_title": "Mit etwas Druck vom Amt: Nürnberg hat unwillige Eigentümer erfolgreich zum Bauen motiviert."
     },
     {
       "title": "Nacktheit verboten: Wellness in der Wüste",
@@ -772,10 +778,17 @@
       "image_title": "Vom Hafen zum Kulturstandort? Deutzer Hafen im Jahr 2013"
     },
     {
+      "title": "Sicherer Strom: Neues RWE-Kraftwerk soll uns vor der Dunkelflaute schützen",
+      "teaser": "RWE baut in Weisweiler ein Gaskraftwerk für Stromengpässe. Der Zeitpunkt hätte passender nicht sein können. In der Energiebranche aber gibt es Ärger über einen Trick mit Kohlekraft.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/rwe-baut-ein-kraftwerk-das-uns-vor-dunkelflauten-schuetzen-soll-accg-201739078.html",
+      "image_url": "https://media0.faz.net/image/w920/f03fe640cc2d/w3889h1666x0y628/202612/8692358b-dff6-48c6-b5f5-72a7a71ec708/chefsache-die-rwe-spitze-mit.webp",
+      "image_title": "Chefsache: Die RWE-Spitze mit NRW-Ministerpräsident Wüst und weiteren Politikern"
+    },
+    {
       "title": "Energiewende: Dunkelflaute treibt Strompreis auf höchsten Wert seit Jahren",
       "teaser": "Fast 1000 Euro kostet Strom am Donnerstag in der Spitze. Besserung in den nächsten Tagen ist nicht in Sicht. Woran liegt das?",
       "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/dunkelflaute-treibt-strompreis-auf-hoechsten-wert-seit-jahren-accg-201740433.html",
-      "image_url": "https://media0.faz.net/image/w920/c609894ab6b2/w4866h2085x0y326/202611/fc011d11-b045-4a5a-aded-9c3fb14d1458/ein-mangel-an-sonne-und-wind.webp",
+      "image_url": "https://media0.faz.net/image/w1100/8194aa9a5102/w4866h2737x0y0/202611/fc011d11-b045-4a5a-aded-9c3fb14d1458/ein-mangel-an-sonne-und-wind.webp",
       "image_title": "Ein Mangel an Sonne und Wind treibt die Strompreise in die Höhe."
     },
     {
@@ -784,13 +797,6 @@
       "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/wie-die-eu-der-naechsten-energiekrise-vorbeugen-will-201737501.html",
       "image_url": "https://media0.faz.net/image/w1100/2ab4885b0413/w5792h3258x0y302/202611/479b1aee-7284-44f4-bfbc-b5b9a2cef32e/schneller-wieder-ans-netz-eu.webp",
       "image_title": "Schneller wieder ans Netz: EU-Kommission macht Vorgaben für die Ersatzteillagerung."
-    },
-    {
-      "title": "EU-Klimapolitik: Europaparlament einigt sich auf weniger Klimavorgaben für Industrie",
-      "teaser": "Nach dem Scheitern der Klimakonferenz von Antalya will das EU-Parlament energieintensive Unternehmen entlasten. Sie sollen deutlich mehr CO₂ kostenlos ausstoßen dürfen.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/eu-parlament-einigt-sich-auf-weniger-klimavorgaben-fuer-die-industrie-201733664.html",
-      "image_url": "https://media0.faz.net/image/w1100/58f48f211417/w4578h2575x247y0/202502/43601.0.854801646/die-chemiebranche-klagt-ueber.webp",
-      "image_title": "Die Chemiebranche klagt über zu strikte Klimaauflagen."
     },
     {
       "title": "FAZ+Weihnachtsempfehlungen: Ratschläge für Unentschlossene",
@@ -811,11 +817,11 @@
       "image_url": "https://media0.faz.net/image/w1100/484679d2ad58/w2877h1618x266y2/202611/2918fb2b-4cc2-4aee-bfef-07a3be36102f/3l8nnwiyvdha.webp"
     },
     {
-      "title": "FAZ+Fotografin Graciela Iturbide: Der Tod und das Leben als gegenständliche Abstraktion",
-      "teaser": "In Mexiko ist Graciela Iturbide ein Star. Nach zuletzt zwei großen Ausstellungen in Deutschland, ehrt Leica die Fotografin für ihr Lebenswerk und präsentiert ihr Werk in Wetzlar.",
-      "url": "https://www.faz.net/aktuell/fotografie/graciela-iturbide-leica-ehrt-die-fotografin-in-der-hall-of-fame-accg-201678548.html",
-      "image_url": "https://media0.faz.net/image/w1800/26b106cbcfe2/w3000h1687x0y177/202611/a333dd39-695d-4f35-84b9-3a4a2d318c13/quito-ecuador-1982.webp",
-      "image_title": "Quito, Ecuador 1982"
+      "title": "das Leben auf den Färöern: Vom Nordatlantik umspült",
+      "teaser": "Der umfangreiche Bildband des Outdoor-Fotografen Hannes Becker zeigt das Leben der Färinger mitten im Nordatlantik. Die Bilder machen spürbar, wie hart und entbehrungsreich dieses Leben ist.",
+      "url": "https://www.faz.net/aktuell/fotografie/faeroeer-inseln-hannes-beckers-bildband-zeigt-ein-leben-am-rand-der-welt-accg-201305815.html",
+      "image_url": "https://media0.faz.net/image/w1800/c0017b4c2f1c/w5000h2813x0y522/202610/43601.0.2774705719/mensch-und-tier-bilden-auf-den.webp",
+      "image_title": "Mensch und Tier bilden auf den Färöern eine Symbiose. Das alljährliche Schaftreiben auf Stakkurin"
     }
   ]
 }
