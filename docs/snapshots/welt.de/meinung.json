@@ -1,10 +1,16 @@
 {
-  "timestamp": "2026-12-08T03:52:11",
+  "timestamp": "2026-12-08T14:58:46",
   "url": "https://www.welt.de/debatte/",
   "response": {
     "status": 200
   },
   "scripts": [
+    {
+      "type": null,
+      "src": "https://affinity-track.prod.tech.as-nmt.de/v1/sdk/welt.js",
+      "id": null,
+      "text": null
+    },
     {
       "type": null,
       "src": "https://jnt.welt.de/6pzfc2.js",
@@ -13,12 +19,44 @@
     },
     {
       "type": "module",
-      "src": "https://www.welt.de/assets/bff-section/scripts/section.module.BQQje3Ue.js",
+      "src": "https://www.welt.de/assets/bff-section/scripts/section.module.BemLvKDc.js",
       "id": null,
       "text": null
     }
   ],
   "articles": [
+    {
+      "title": "Warum Friedrich Merz an der Rente scheitert",
+      "teaser": "Der Bundeskanzler hatte eine große Reform bis Weihnachten versprochen. Doch daraus wird nichts, denn die SPD torpediert die wichtigen Reformteile. Merz hätte sich Gerhard Schröder zum Vorbild nehmen müssen.",
+      "url": "https://www.welt.de/debatte/plus6b17a2ae5f60270cb38225f5/koalitions-streit-warum-friedrich-merz-an-der-rente-scheitert.html",
+      "image_url": "https://images.welt.de/6b17a2ae5f60270cb38225f5/8edd0bd70b6aeaf6023cb98486c8c5b7/ci23x11-w200/635754508-jpg",
+      "image_title": "Arbeitsminister Alexander Schweitzer (SPD) und Bundeskanzler Friedrich Merz (CDU)",
+      "author": "Dorothea Siems"
+    },
+    {
+      "title": "Die Feigheit hinter der Brandmauer",
+      "teaser": "575.971 Menschen in Sachsen-Anhalt haben Siegmund gewählt. Doch mit welchen Stimmen er zum Ministerpräsidenten gewählt wurde, bleibt unklar. Dabei wäre es die Stunde der Wahrheit gewesen.",
+      "url": "https://www.welt.de/debatte/plus6b17c5b852c1d70cd415d3e2/siegmund-wahl-die-feigheit-hinter-der-brandmauer.html",
+      "image_url": "https://images.welt.de/6b17c5b852c1d70cd415d3e2/2e2ef41ec44c92a71625ed995819cf0c/ci23x11-w200/dwosb-neue-autoren-fuhst-or-jpg",
+      "image_title": "Helge Fuhst, Vorsitzender der Chefredaktionen der PREMIUM-Gruppe",
+      "author": "Helge Fuhst"
+    },
+    {
+      "title": "Gelöschte Bankkonten, Kühlschränke ohne Strom – Zeit, sich auf die Katastrophe vorzubereiten",
+      "teaser": "Was tun, wenn das Stromnetz ausfällt – für unbestimmte Zeit? Allister Heath, Chefredakteur des „Sunday Telegraph“, hat entschieden, sich für den Ernstfall zu wappnen. Hier sind seine Maßnahmen.",
+      "url": "https://www.welt.de/debatte/plus6b09738b3d0d9d6539f8fa4b/blackouts-geloeschte-bankkonten-kuehlschraenke-ohne-strom-zeit-sich-auf-die-katastrophe-vorzubereiten.html",
+      "image_url": "https://images.welt.de/6b09738b3d0d9d6539f8fa4b/0204e0b75fa9f98550956fdd1b7b0ed1/ci23x11-w200/1795605141301-afp-d8hv8ct-jpg",
+      "image_title": "Können Blackouts wie hier in Kuba künftig auch Großbritannien treffen?",
+      "author": "Allister Heath"
+    },
+    {
+      "title": "Die Kopftuch-Kapitulation",
+      "teaser": "Während im Iran Frauen ihr Leben riskieren, um das Kopftuch abzulegen, zwingen britische Schulen es Siebenjährigen per Kleiderordnung auf. Die Bildungsministerin findet das inakzeptabel – tut aber nichts dagegen.",
+      "url": "https://www.welt.de/debatte/plus6b16a6f185c5a949b450bfa2/britische-schulen-die-kopftuch-kapitulation.html",
+      "image_url": "https://images.welt.de/6b16a6f185c5a949b450bfa2/37423b1c9dfa0e06866e2bf4a388809d/ci23x11-w200/90684542-jpg",
+      "image_title": "Schülerin mit Kopftuch",
+      "author": "Henry Donovan"
+    },
     {
       "title": "Die fatale Botschaft der Siegmund-Verhinderungsmanöver",
       "teaser": "Wenn die regierenden Parteien so lange an den Stellschrauben der Demokratie herumdrehen, bis ihre Abwahl faktisch unmöglich wird, können die Wähler nur einen Schluss ziehen.",
@@ -70,7 +108,7 @@
     {
       "title": "Nikolaus war kein Türke – und Jesus kein Palästinenser",
       "teaser": "In der Vorweihnachtszeit werden vertraute Figuren der Kirchengeschichte identitätspolitisch neu zugeordnet – aber meistens falsch. Nikolaus und Jesus sind nicht die einzigen Beispiele.",
-      "url": "https://www.welt.de/debatte/plus6b0d8a0739eb86163fa23d68/kirchengeschichte-nikolaus-war-kein-tuerke-und-jesus-kein-palaestinenser.html",
+      "url": "https://www.welt.de/debatte/plus6b0d8a0739eb86163fa23d68/nikolaus-war-kein-tuerke-und-jesus-kein-palaestinenser.html",
       "image_url": "https://images.welt.de/6b0d8a0739eb86163fa23d68/768376297c81dc2e1c388cbabc0d7c9a/ci23x11-w200/445096705-jpg",
       "image_title": "Darstellung des Heiligen Nikolaus auf dem Servatiusaltar im Chiemgau (um 1500)",
       "author": "Richard Meusers von Wissmann"
@@ -86,7 +124,7 @@
     {
       "title": "Erdogan hat gezeigt, wie man auf russische Provokationen reagiert",
       "teaser": "Abschreckung gegenüber Moskau gelingt nicht durch pubertäre Großmäuligkeit. Glaubwürdig wird sie nur durch entschlossenes Handeln. Ausgerechnet der türkische Präsident hat gezeigt, wie das funktioniert.",
-      "url": "https://www.welt.de/debatte/plus6b12b507d08af517bfabd97a/erdogan-er-hat-gezeigt-wie-man-auf-russische-provokationen-reagiert.html",
+      "url": "https://www.welt.de/debatte/plus6b12b507d08af517bfabd97a/erdogan-hat-gezeigt-wie-man-auf-russische-provokationen-reagiert.html",
       "image_url": "https://images.welt.de/6b12b507d08af517bfabd97a/97520006b08a40097a52162bac4fb4a1/ci23x11-w200/dwosb-jacques-schuster-blau",
       "image_title": "Jacques Schuster, Chefredakteur WELT AM SONNTAG",
       "author": "Jacques Schuster"
@@ -174,7 +212,7 @@
     {
       "title": "Deutschlands fataler Irrtum über die frühe Kindheit",
       "teaser": "Hierzulande werden zu viele Kinder eingeschult, die zu Hause kein Deutsch sprechen. Deshalb finden sie nie den Anschluss. Wie man die Kleinsten schon früh fördern kann, zeigt das Beispiel England.",
-      "url": "https://www.welt.de/debatte/plus6b0eb2a8741a4ef947856389/bildung-deutschlands-fataler-irrtum-ueber-die-fruehe-kindheit.html",
+      "url": "https://www.welt.de/debatte/plus6b0eb2a8741a4ef947856389/bildung-warum-deutschland-sich-ein-beispiel-an-england-nehmen-sollte.html",
       "image_url": "https://images.welt.de/6b0eb2a8741a4ef947856389/cff9a7965b2f99c12318fc01e638f78a/ci23x11-w200/29600782-jpg",
       "image_title": "Immer noch die Ausnahme: frühe Sprachförderung in einer Kita in Troisdorf",
       "author": "Christine Brinck"
@@ -214,7 +252,7 @@
     {
       "title": "So sichert sich die Lobby ihre Subventionen",
       "teaser": "Es gibt einen Kompromiss bei der EEG-Reform. Anstatt die Energiewende stärker am Markt auszurichten, will die Bundesregierung Planwirtschaft zementieren – zulasten der Steuerzahler.",
-      "url": "https://www.welt.de/debatte/plus6b0ec03039eb86163fa2d2a5/bundesregierung-will-planwirtschaft-zementieren-zulasten-der-steuerzahler.html",
+      "url": "https://www.welt.de/debatte/plus6b0ec03039eb86163fa2d2a5/eeg-bundesregierung-will-planwirtschaft-zementieren-zulasten-der-steuerzahler.html",
       "image_url": "https://images.welt.de/6b0ec03039eb86163fa2d2a5/cb382fc7a70b7f72a37eb695f3a69ba6/ci23x11-w200/dwosb-axel-bojanowski-gruen",
       "image_title": "WELT-Autor Axel Bojanowski",
       "author": "Axel Bojanowski"
@@ -226,38 +264,6 @@
       "image_url": "https://images.welt.de/6b0d415b741a4ef94784d85f/51d485b148d1b8d70d45ce3160bad747/ci23x11-w200/1795191553715-afp-d86v3cq-jpg",
       "image_title": "Der Rechtsaußen-Aktivist Daniel Thomas, auch bekannt als Danny Tommo, im Juli 2024 auf der „Enough is Enough“-Demonstration",
       "author": "Henry Donovan"
-    },
-    {
-      "title": "Die Respekt-Rente wird in Form von warmen Händedrücken ausgezahlt",
-      "teaser": "Das hat sich Friedrich Merz vom Papst absegnen lassen.",
-      "url": "https://www.welt.de/debatte/kolumnen/zippert_zappt/article6b0dd2cf741a4ef94784e9bb/zippert-zappt-die-respekt-rente-wird-in-form-von-warmen-haendedruecken-ausgezahlt.html",
-      "image_url": "https://images.welt.de/6b0dd2cf741a4ef94784e9bb/de7ea75ec4dc78aba1857cb64c603da5/ci23x11-w200/dscf3016-17d43f3d-f1fc-4428-b7b6-c4ecd8612851-jpg",
-      "image_title": "WELT-Kolumnist Hans Zippert",
-      "author": "Hans Zippert"
-    },
-    {
-      "title": "Klassenfahrt der Ohnmacht",
-      "teaser": "Für eine Protestfahrt nach Magdeburg hat die SPD Sonderbusse bestellt. Für die Rückkehr zu ihren Wählern hat sie keinen Fahrplan.",
-      "url": "https://www.welt.de/debatte/plus6b0d42cb7855beb71c5344da/spd-protest-in-sachsen-anhalt-klassenfahrt-der-ohnmacht.html",
-      "image_url": "https://images.welt.de/6b0d42cb7855beb71c5344da/790ece09ef1bdbcbeae73360bf234866/ci23x11-w200/dpa-com-261006-936-112720-jpg",
-      "image_title": "WELT-Autorin Fatina Keilani",
-      "author": "Fatina Keilani"
-    },
-    {
-      "title": "Was gedruckt werden darf – und was nicht",
-      "teaser": "Eine Zensur findet nicht statt, heißt es im Grundgesetz. Doch nun kündigt das Druckhaus VRM auf Druck von SPD, Grünen, Linken und Verdi den Vertrag mit dem Internetportal „Nius“. Was kommt als Nächstes?",
-      "url": "https://www.welt.de/debatte/plus6b0d6bfa39eb86163fa2385f/nius-wochenzeitung-was-gedruckt-werden-darf-und-was-nicht.html",
-      "image_url": "https://images.welt.de/6b0d6bfa39eb86163fa2385f/22f6dbc6c3ee20f1aa8b38a486fa30f7/ci23x11-w200/635748832-jpg",
-      "image_title": "Die erste Ausgabe der „Nius“-Wochenzeitung, ein Ableger des gleichnamigen Internet-Portals",
-      "author": "Reinhard Mohr"
-    },
-    {
-      "title": "Europa rutscht nicht nach rechts, sondern kommt zur Vernunft",
-      "teaser": "Die spanischen Konservativen haben die Wahl gewonnen, weil die Geduld der Bevölkerung mit sozialistischen Experimenten erschöpft ist. Das unterstreicht einen Trend: Mehr Europäer haben genug von diesen Rezepten – auch bei der Migration.",
-      "url": "https://www.welt.de/debatte/plus6b0d3b7139eb86163fa22fbb/wahl-in-spanien-europa-rutscht-nicht-nach-rechts-sondern-kommt-zur-vernunft.html",
-      "image_url": "https://images.welt.de/6b0d3b7139eb86163fa22fbb/64e126ca42b266703c7dd3509ea13c70/ci23x11-w200/dwosb-ulf-poschardt-blau",
-      "image_title": "WELT-Autor Ulf Poschardt Autorenfoto BUNT blau",
-      "author": "Ulf Poschardt"
     },
     {
       "title": "Jetzt gilt schon Sympathie für Javier Milei als potenziell verfassungsfeindlich",
@@ -274,6 +280,14 @@
       "image_url": "https://images.welt.de/6afd7885fc384ca056385db9/0f14d41a69feacb0c846898b6726ad0b/ci23x11-w200/img-0101-jpg",
       "image_title": "Autorin Rebecca Brodsky",
       "author": "Rebecca Brodsky"
+    },
+    {
+      "title": "Was gedruckt werden darf – und was nicht",
+      "teaser": "Eine Zensur findet nicht statt, heißt es im Grundgesetz. Doch nun kündigt das Druckhaus VRM auf Druck von SPD, Grünen, Linken und Verdi den Vertrag mit dem Internetportal „Nius“. Was kommt als Nächstes?",
+      "url": "https://www.welt.de/debatte/plus6b0d6bfa39eb86163fa2385f/nius-wochenzeitung-was-gedruckt-werden-darf-und-was-nicht.html",
+      "image_url": "https://images.welt.de/6b0d6bfa39eb86163fa2385f/22f6dbc6c3ee20f1aa8b38a486fa30f7/ci23x11-w200/635748832-jpg",
+      "image_title": "Die erste Ausgabe der „Nius“-Wochenzeitung, ein Ableger des gleichnamigen Internet-Portals",
+      "author": "Reinhard Mohr"
     },
     {
       "title": "„Das Parteiverbotsverfahren wird 2027 kommen“",
@@ -298,14 +312,6 @@
       "image_url": "https://images.welt.de/6b069898c75e09cb88d14f3e/2e9227b37f79aa6260e388788cb2dac9/ci23x11-w200/dwosb-autor-fatina-keilani-tuerkis-jpg",
       "image_title": "WELT-Autorin Fatina Keilani",
       "author": "Fatina Keilani"
-    },
-    {
-      "title": "Die Metaller tun mehr gegen die Deindustrialisierung als die SPD",
-      "teaser": "In kriselnden Unternehmen können Löhne nun abgesenkt und unbezahlte Mehrarbeit vereinbart werden – dank IG Metall. Solche Schritte braucht Deutschland. Aber die SPD verweigert sich.",
-      "url": "https://www.welt.de/debatte/plus6b093c0346039c5f0be5bdc8/ig-metall-die-metaller-tun-mehr-gegen-die-deindustrialisierung-als-die-spd.html",
-      "image_url": "https://images.welt.de/6b093c0346039c5f0be5bdc8/c2fc23659e00f6375d28aaf7ab8534f5/ci23x11-w200/dpa-com-261124-936-154931-jpg",
-      "image_title": "Beschäftigte von Volkswagen mit IG-Metall-Fahnen in Emden",
-      "author": "Dorothea Siems"
     }
   ]
 }

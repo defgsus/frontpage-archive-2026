@@ -1,10 +1,16 @@
 {
-  "timestamp": "2026-12-08T03:52:08",
+  "timestamp": "2026-12-08T14:58:44",
   "url": "https://www.welt.de/wissenschaft/",
   "response": {
     "status": 200
   },
   "scripts": [
+    {
+      "type": null,
+      "src": "https://affinity-track.prod.tech.as-nmt.de/v1/sdk/welt.js",
+      "id": null,
+      "text": null
+    },
     {
       "type": null,
       "src": "https://jnt.welt.de/6pzfc2.js",
@@ -13,12 +19,28 @@
     },
     {
       "type": "module",
-      "src": "https://www.welt.de/assets/bff-section/scripts/section.module.BQQje3Ue.js",
+      "src": "https://www.welt.de/assets/bff-section/scripts/section.module.BemLvKDc.js",
       "id": null,
       "text": null
     }
   ],
   "articles": [
+    {
+      "title": "„Ich bin seit vierzig Jahren Archäologe und habe so etwas noch nie gesehen“",
+      "teaser": "Ein geplanter Kanalbau in Nordfrankreich legt die größte steinzeitliche Fundstelle Europas frei. Analysen ergeben, dass Neandertaler dorthin über zig Jahrtausende zurückkehrten – wegen einer bestimmten Ressource.",
+      "url": "https://www.welt.de/wissenschaft/",
+      "image_url": "https://images.welt.de/6b16d351b7d040826c9239cb/c169761ac94a882497dfb4ae09cb6142/ci23x11-w200/vue-generale-cl-moran-webp",
+      "image_title": "Aufnahmen entlang des Canal du Nord während der Ausgrabungen",
+      "author": "Louis Polczynski"
+    },
+    {
+      "title": "Dieser Mechanismus im Mikrobiom beschleunigt den Stoffwechsel bei Hundertjährigen",
+      "teaser": "Das Mikrobiom Hundertjähriger weist besondere Eigenschaften auf. Forscher haben nun erstmals belegt, welche spezielle Fähigkeit der Darmbakterien mit einem langen, gesunden Leben zusammenhängt – ein Haken bleibt allerdings.",
+      "url": "https://www.welt.de/gesundheit/",
+      "image_url": "https://images.welt.de/6b1668805dd56e60f2c906ce/0df28623aa2fb99c468cf4af9d8a0845/ci23x11-w200/gettyimages-2194018538-jpg",
+      "image_title": "Frühere Studien zeigten bereits, dass Hundertjährige ein besonderes Mikrobiom aufweisen",
+      "author": "Lynn Pinders"
+    },
     {
       "title": "Forscherteam stößt bei Grabungen auf den Halsknochen eines gigantischen Dinosauriers",
       "teaser": "Über 70 Millionen Jahre lag der riesige Halsknochen eines Dinosauriers unter der Erde Spaniens verborgen. Paläontologen bargen nun die Überreste mit einer aufwendigen Technik. Ein Rätsel gibt es jedoch noch zu lösen.",
@@ -55,21 +77,6 @@
       "url": "https://www.welt.de/gesundheit/",
       "image_url": "https://images.welt.de/6b1522f6a267554989bb9442/c7defc2a53502d7c5a48fc3da99a12bc-master/ci23x11-w200/gettyimages-2265829811-jpg",
       "image_title": "Ein Bluttest auf Vitamin-Mangel kann in die Irre führen – wenn er zum falschen Zeitpunkt stattfindet"
-    },
-    {
-      "title": "Wie sich Sport in der Jugend noch Jahrzehnte später auszahlt",
-      "teaser": "Wer als Jugendlicher Sport treibt, erreicht als Erwachsener im Schnitt drei Punkte mehr auf einer Gesundheitsskala. Eine Langzeitstudie hat gezeigt, wo dieser Unterschied genau liegt – und warum er bei manchen ausbleibt.",
-      "url": "https://www.welt.de/gesundheit/",
-      "image_url": "https://images.welt.de/6b152b64a267554989bb94e3/c82f6d9b48e2fcbdb2a99acdf2691f24-master/ci23x11-w200/gettyimages-523107208-jpg",
-      "image_title": "Ob Bolzplatz oder Leichtathletik – Bewegung in der Jugend zahlt sich noch lange aus"
-    },
-    {
-      "title": "„Aus meiner Erfahrung: Fünf Dinge entscheiden, wie zufrieden Kinder später durchs Leben gehen“",
-      "teaser": "Kaum jemand hat die Entwicklung von Kindern so detailliert erforscht wie Oskar Jenni. WELT hat den berühmten Entwicklungsforscher in der Schweiz besucht und viel über Eltern und Kinder gelernt. Das sind seine zeitlosen Grundsätze der Erziehung.",
-      "url": "https://www.welt.de/wissenschaft/plus6aeb3ec1eca9cecdd5d46910/erziehung-lange-hiess-es-mit-dem-richtigen-erziehungsstil-liessen-sich-kinder-lenken-das-sehe-ich-anders.html",
-      "image_url": "https://images.welt.de/6aeb3ec1eca9cecdd5d46910/2d51154f9529ca0e05e310672384d6c1/ci23x11-w200/oskar-jenni-008-jpg",
-      "image_title": "Oskar Jenni - ist Kinder- und Jugendarzt am Universitäts-Kinderspital Zürich",
-      "author": "Larena Klöckner"
     },
     {
       "title": "Krebsgefahr durch Cannabisrauchen – Experten stufen Risiko hoch",
@@ -109,6 +116,21 @@
       "author": "Louis Polczynski"
     },
     {
+      "title": "Wie sich Sport in der Jugend noch Jahrzehnte später auszahlt",
+      "teaser": "Wer als Jugendlicher Sport treibt, erreicht als Erwachsener im Schnitt drei Punkte mehr auf einer Gesundheitsskala. Eine Langzeitstudie hat gezeigt, wo dieser Unterschied genau liegt – und warum er bei manchen ausbleibt.",
+      "url": "https://www.welt.de/gesundheit/",
+      "image_url": "https://images.welt.de/6b152b64a267554989bb94e3/c82f6d9b48e2fcbdb2a99acdf2691f24-master/ci23x11-w200/gettyimages-523107208-jpg",
+      "image_title": "Ob Bolzplatz oder Leichtathletik – Bewegung in der Jugend zahlt sich noch lange aus"
+    },
+    {
+      "title": "„Aus meiner Erfahrung: Fünf Dinge entscheiden, wie zufrieden Kinder später durchs Leben gehen“",
+      "teaser": "Kaum jemand hat die Entwicklung von Kindern so detailliert erforscht wie Oskar Jenni. WELT hat den berühmten Entwicklungsforscher in der Schweiz besucht und viel über Eltern und Kinder gelernt. Das sind seine zeitlosen Grundsätze der Erziehung.",
+      "url": "https://www.welt.de/wissenschaft/plus6aeb3ec1eca9cecdd5d46910/erziehung-lange-hiess-es-mit-dem-richtigen-erziehungsstil-liessen-sich-kinder-lenken-das-sehe-ich-anders.html",
+      "image_url": "https://images.welt.de/6aeb3ec1eca9cecdd5d46910/2d51154f9529ca0e05e310672384d6c1/ci23x11-w200/oskar-jenni-008-jpg",
+      "image_title": "Oskar Jenni - ist Kinder- und Jugendarzt am Universitäts-Kinderspital Zürich",
+      "author": "Larena Klöckner"
+    },
+    {
       "title": "Wie ausgerechnet der Herzschlag verhindern könnte, dass sich das Herz selbst heilt",
       "teaser": "Das Herz arbeitet ein Leben lang ohne Pause. Doch genau das könnte seine große Schwäche erklären: Forscher zeigen, warum Herzmuskelzellen zwischen Schlagen und Regeneration in einen grundlegenden Konflikt geraten.",
       "url": "https://www.welt.de/gesundheit/",
@@ -130,22 +152,6 @@
       "image_url": "https://images.welt.de/6b12844466480c799eaa44ae/fc8b620b2c9962f51c9a46b0fd564871/ci23x11-w200/384807908-jpg",
       "image_title": "Überlandleitungen und Windkraftanlagen in der Nähe von Grevenbroich (Rhein-Kreis Neuss NRW)",
       "author": "Louis Polczynski"
-    },
-    {
-      "title": "Der ungewöhnliche Fall einer Frau, die 30 Jahre lang in einen Winterschlaf verfiel",
-      "teaser": "Jedes Jahr fiel eine Frau aus den Niederlanden in einen Winterschlaf. Ihr Körper kühlte über Monate weit unter den Normalwert. Was nach ihrem Tod in ihrem Gehirn gefunden wurde, überraschte Forscher zutiefst – und ist für die Raumfahrt interessant.",
-      "url": "https://www.welt.de/wissenschaft/",
-      "image_url": "https://images.welt.de/6b1138f3da8687562b84f4f1/f81146f85b8fd6b24e9143d0dc806d1d/ci23x11-w200/gettyimages-2291926472-2-jpg",
-      "image_title": "Woman lying in snow, eyes closed, overhead view, close-up",
-      "author": "Louis Polczynski"
-    },
-    {
-      "title": "Der Blutdruck liegt unter den Grenzwerten. Trotzdem nehmen die Arterien bereits Schaden",
-      "teaser": "Bluthochdruck beginnt in der Medizin erst ab bestimmten Grenzwerten. Doch Forscher haben entdeckt, dass bereits niedrigere Werte mit Schäden an den Arterien zusammenhängen. Auffällig war vor allem ein Faktor.",
-      "url": "https://www.welt.de/gesundheit/",
-      "image_url": "https://images.welt.de/6b126a7fd08af517bfabce55/8f5fd8c89218f0235a3ecc7c95cb2896/ci23x11-w200/gettyimages-85757876-jpg",
-      "image_title": "xx",
-      "author": "Larena Klöckner"
     },
     {
       "title": "Mit zehn Minuten pro Tag zum Experten für Künstliche Intelligenz",
@@ -228,6 +234,22 @@
       "author": "Clara Ott"
     },
     {
+      "title": "Der ungewöhnliche Fall einer Frau, die 30 Jahre lang in einen Winterschlaf verfiel",
+      "teaser": "Jedes Jahr fiel eine Frau aus den Niederlanden in einen Winterschlaf. Ihr Körper kühlte über Monate weit unter den Normalwert. Was nach ihrem Tod in ihrem Gehirn gefunden wurde, überraschte Forscher zutiefst – und ist für die Raumfahrt interessant.",
+      "url": "https://www.welt.de/wissenschaft/",
+      "image_url": "https://images.welt.de/6b1138f3da8687562b84f4f1/f81146f85b8fd6b24e9143d0dc806d1d/ci23x11-w200/gettyimages-2291926472-2-jpg",
+      "image_title": "Woman lying in snow, eyes closed, overhead view, close-up",
+      "author": "Louis Polczynski"
+    },
+    {
+      "title": "Der Blutdruck liegt unter den Grenzwerten. Trotzdem nehmen die Arterien bereits Schaden",
+      "teaser": "Bluthochdruck beginnt in der Medizin erst ab bestimmten Grenzwerten. Doch Forscher haben entdeckt, dass bereits niedrigere Werte mit Schäden an den Arterien zusammenhängen. Auffällig war vor allem ein Faktor.",
+      "url": "https://www.welt.de/gesundheit/",
+      "image_url": "https://images.welt.de/6b126a7fd08af517bfabce55/8f5fd8c89218f0235a3ecc7c95cb2896/ci23x11-w200/gettyimages-85757876-jpg",
+      "image_title": "xx",
+      "author": "Larena Klöckner"
+    },
+    {
       "title": "„Diese kleine Veränderung macht bei einer Knie-Arthrose bereits einen gewaltigen Unterschied“",
       "teaser": "Bei einer Knie-Arthrose ringen viele mit der Entscheidung über eine Operation. Von Ernährung und Beweglichkeit bis hin zu Nahrungsergänzung und Schuhen: Drei Experten erläutern detailliert (oft ungenutzte) Hebel, um Ihr Knie-Problem zu beheben – ohne OP.",
       "url": "https://www.welt.de/gesundheit/plus6aa92dc2ce1a73b32a4fc5c8/arthrose-diese-kleine-veraenderung-kann-ihre-knie-enorm-entlasten-ganz-ohne-op.html",
@@ -245,26 +267,10 @@
     {
       "title": "„Als junger Arzt habe ich jeden Morgen Orangensaft getrunken. Ich hielt ihn für eine gesunde Wahl“",
       "teaser": "Die moderne westliche Ernährung schadet unserem Darm. Der weltweit anerkannte Epidemiologe und Ernährungsexperte Tim Spector nennt sieben Getränke, die Ihr Mikrobiom unbemerkt zerstören – und die gesunden Alternativen.",
-      "url": "https://www.welt.de/gesundheit/plus6b05946aaabf9675c80f360f/darm-als-junger-arzt-trank-ich-jeden-morgen-orangensaft-ich-hielt-ihn-fuer-eine-gesunde-wahl.html",
+      "url": "https://www.welt.de/gesundheit/plus6b05946aaabf9675c80f360f/darm-beim-entsaften-gehen-fast-alle-ballaststoffe-verloren-sodass-der-zucker-schnell-ins-blut-gelangt.html",
       "image_url": "https://images.welt.de/6b05946aaabf9675c80f360f/99736fc3c82d92b948b60d869eef5267-master/ci23x11-w200/gettyimages-2267448913-jpg",
       "image_title": "Der Brite Tim Spector gilt als einer der führenden Ernährungsmediziner",
       "author": "Damon Syson"
-    },
-    {
-      "title": "„Der Blutdruck verändert sich ständig. Ich empfehle meinen Patienten eine einfache Methode“",
-      "teaser": "Viele Menschen überprüfen ihren Blutdruck falsch, unregelmäßig oder nur beim Arzt. Internist Markus van der Giet erklärt, mit welcher simplen Technik man aussagekräftige Ergebnisse erzielt – ohne Arzttermin.",
-      "url": "https://www.welt.de/gesundheit/",
-      "image_url": "https://images.welt.de/6afc3791028f6e41ab3f280e/ee401b4bde6b47168e19645a08d6983c-master/ci23x11-w200/gettyimages-1700252021-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "author": "Markus van der Giet"
-    },
-    {
-      "title": "Harmloser Hustenstiller? Warum Kanada Ricola erst ab 12 Jahren empfiehlt",
-      "teaser": "Fast jeder kennt sie: Kräuterbonbons von Ricola. Für die Halspastillen gelten in manchen Ländern deutlich strengere Regeln als hierzulande. Warum? Der Hersteller und die Schweizer Zulassungsbehörde klären auf.",
-      "url": "https://www.welt.de/gesundheit/",
-      "image_url": "https://images.welt.de/6b0e83df39eb86163fa2aefe/17bab541e768c6288212f0723947b30a/ci23x11-w200/43583811-jpg",
-      "image_title": "Das berühmte Kräuterbonbon von Ricola gibt es seit 1940 (damals jedoch ohne Zucker)",
-      "author": "Caroline Zuercher"
     },
     {
       "title": "Paracetamol hat mögliche negative Auswirkungen auf spätere Fruchtbarkeit",
@@ -379,6 +385,14 @@
       "author": "Louis Polczynski"
     },
     {
+      "title": "Harmloser Hustenstiller? Warum Kanada Ricola erst ab 12 Jahren empfiehlt",
+      "teaser": "Fast jeder kennt sie: Kräuterbonbons von Ricola. Für die Halspastillen gelten in manchen Ländern deutlich strengere Regeln als hierzulande. Warum? Der Hersteller und die Schweizer Zulassungsbehörde klären auf.",
+      "url": "https://www.welt.de/gesundheit/",
+      "image_url": "https://images.welt.de/6b0e83df39eb86163fa2aefe/17bab541e768c6288212f0723947b30a/ci23x11-w200/43583811-jpg",
+      "image_title": "Das berühmte Kräuterbonbon von Ricola gibt es seit 1940 (damals jedoch ohne Zucker)",
+      "author": "Caroline Zuercher"
+    },
+    {
       "title": "„Eine der traurigen Wahrheiten der Paarforschung“",
       "teaser": "Im Laufe einer Beziehung durchleben Paare so einige Krisen, überstehen diese – oder trennen sich. Solche Partnerschaften folgen einem anderen Muster, was einer der beiden Partner meist früher bemerkt, denn es gibt Anzeichen.",
       "url": "https://www.welt.de/gesundheit/plus255850170/beziehungskrise-eine-der-traurigen-wahrheiten-der-paarforschung.html",
@@ -427,7 +441,7 @@
     {
       "title": "Tatsächlich ist die Lebensmitte eine merkwürdige Phase",
       "teaser": "Die Lebenszufriedenheit der Deutschen ist erstmals seit 2021 wieder gesunken. Forscher sprechen von der U-Kurve des Glücks, die ihren Tiefpunkt in der Lebensmitte erreicht. Das ist deprimierend und tröstlich zugleich.",
-      "url": "https://www.welt.de/gesundheit/plus6b0993553d0d9d6539f8ff1e/zufriedenheit-warum-wir-ausgerechnet-mit-47-unser-ganzes-leben-hinterfragen.html",
+      "url": "https://www.welt.de/gesundheit/plus6b0993553d0d9d6539f8ff1e/warum-wir-ausgerechnet-mit-47-unser-ganzes-leben-hinterfragen.html",
       "image_url": "https://images.welt.de/6b0993553d0d9d6539f8ff1e/bbac65e32d957b92f53468c6c2421070/ci23x11-w200/dwosb-autoren-clara-ott-tuerkis-jpg",
       "image_title": "Kein alternativer Text für dieses Bild vorhanden",
       "author": "Clara Ott"
@@ -503,14 +517,6 @@
       "author": "Axel Bojanowski"
     },
     {
-      "title": "Die neuen Durchbrüche bei der Behandlung von Fettlebern",
-      "teaser": "Jeder dritte Deutsche über 40 hat eine Fettleber. Sie wird oft erst spät entdeckt. Zwei neue Studien machen Hoffnung auf einen „grundlegenden Wandel“ in der Therapie. Hepatologe Jörn Schattenberg ordnet die Resultate ein.",
-      "url": "https://www.welt.de/gesundheit/plus6b06a46ecd4642ba2eb17f97/fettleber-gewichtsverlust-wirkt-positiv-aber-es-gibt-medikamente-die-gezielt-in-der-leber-wirken.html",
-      "image_url": "https://images.welt.de/6b06a46ecd4642ba2eb17f97/79258deb7622e1e31ff3b2f6a5bac7d3/ci23x11-w200/gettyimages-1073069882-jpg",
-      "image_title": "Jeder dritte über 40 hat eine Fettleber",
-      "author": "Lynn Pinders"
-    },
-    {
       "title": "„Das alles sind Zeichen für das späte Stadium einer Erkrankung der Niere“",
       "teaser": "Eine erkrankte Niere wird oft erst bemerkt, wenn die Schädigung fortgeschritten ist. Ein Nierenexperte räumt mit Irrtümern über das lebenswichtige Organ auf und erklärt die Warnzeichen.",
       "url": "https://www.welt.de/gesundheit/",
@@ -556,6 +562,10 @@
       "image_url": "https://images.welt.de/65e5ec223f035e2410c6b9da/c23efefd6a5fb4a1a41527998f8560da/ci23x11-w200/dwo-teaser-schizophrenie-js",
       "image_title": "Chaos im Kopf: Psychiater Andreas Bechdolf ist Experte für Psychosen und deren Prävention",
       "author": "Julian Aé"
+    },
+    {
+      "title": "Die neuen Durchbrüche bei der Behandlung von Fettlebern",
+      "url": "https://www.welt.de/gesundheit/plus6b06a46ecd4642ba2eb17f97/fettleber-gewichtsverlust-wirkt-positiv-aber-es-gibt-medikamente-die-gezielt-in-der-leber-wirken.html"
     },
     {
       "title": "„Sind Gefahren aus dem All nicht ausgeliefert“ – Forscher rammen Asteroiden mit Sonde",
@@ -674,8 +684,16 @@
       "url": "https://www.welt.de/wissenschaft/article6afaee62f3f8db1dd9f41995/passiert-einmal-im-leben-polnischer-fischer-holt-faustgrossen-bernstein-aus-dem-netz.html"
     },
     {
-      "title": "„Wenn Sex nicht mehr als Erfüllung angesehen wird, ist das ein erstes Warnzeichen“",
-      "url": "https://www.welt.de/wissenschaft/plus69f8d91123e6b3dbf3c98f0c/beziehung-wenn-sex-nicht-mehr-als-erfuellung-angesehen-wird-ist-das-ein-erstes-warnzeichen.html"
+      "title": "WHO: 3,8 Millionen Leben durch Wasser-Maßnahmen gerettet",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b17b4027dc4abf2161dee76/who-3-8-millionen-leben-durch-wasser-massnahmen-gerettet.html"
+    },
+    {
+      "title": "Satelliten könnten Nachthimmel extrem verändern",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b179d82cce8a9aaa244c159/satelliten-koennten-nachthimmel-extrem-veraendern.html"
+    },
+    {
+      "title": "Neuseelands Hihi: 280.000 Bäume ermöglichen Vogel-Comeback",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b1788e29131fa5726bd0a13/neuseelands-hihi-280-000-baeume-ermoeglichen-vogel-comeback.html"
     },
     {
       "title": "Erkundung des rätselhaften Planeten: «BepiColombo» am Merkur",
@@ -784,18 +802,6 @@
     {
       "title": "Darum sind Haustiere kein geeignetes Weihnachtsgeschenk",
       "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b0f8b7e39eb86163fa32b23/darum-sind-haustiere-kein-geeignetes-weihnachtsgeschenk.html"
-    },
-    {
-      "title": "Dr. Rick, Dr. Nick und die Lifestyle-Spritze",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b0e9caa39eb86163fa2c493/dr-rick-dr-nick-und-die-lifestyle-spritze.html"
-    },
-    {
-      "title": "Forscher benennen Tiefsee-Wurm nach Dolly Parton",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b0e5c3539eb86163fa24865/forscher-benennen-tiefsee-wurm-nach-dolly-parton.html"
-    },
-    {
-      "title": "Rettung für Pumas? - Weltgrößte Wildbrücke wird eröffnet",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wissenschaft_nt/article6b0e3a3a39eb86163fa24712/rettung-fuer-pumas-weltgroesste-wildbruecke-wird-eroeffnet.html"
     },
     {
       "title": "„Mit diesem Training wird die Leistung der Mitochondrien nahezu verdoppelt“",
