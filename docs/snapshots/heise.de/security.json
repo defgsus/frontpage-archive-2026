@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T01:07:57",
+  "timestamp": "2026-12-09T13:50:07",
   "url": "https://www.heise.de/security/",
   "response": {
     "status": 200
@@ -20,36 +20,77 @@
   ],
   "articles": [
     {
-      "title": "Keine Updates mehrLinux-Kernel 5.10 und 5.15 erreichen Support-Ende",
-      "teaser": "Die Linux-Kernel 5.10 und 5.15 haben ihr Support-Ende erreicht. Die Updates vom vergangenen Dienstag sind die letzten dafür.",
-      "url": "https://www.heise.de/news/Linux-Kernel-5-10-und-5-15-RIP-11552971.html",
-      "image_title": "Das Linux-Maskottchen Tux sitzt vor einem violetten Hintergrund"
+      "title": "Alert„NemesIIS“ und „iis2bleed“Admins müssen hochriskante Lücken in Microsoft IIS patchen",
+      "teaser": "Admins von Microsofts IIS müssen rasch handeln und ihre Server mit Patches versorgen. Zwei Lücken ermöglichen Codeschmuggel.",
+      "url": "https://www.heise.de/news/NemesIIS-und-iis2bleed-Admins-muessen-Microsoft-IIS-patchen-11554135.html",
+      "image_title": "Eine Hand zeigt auf einen roten Kasten mit der Aufschrift Update."
     },
     {
-      "title": "AlertAndroid-PatchdayKritische Lücke – Angriff über gekoppelte Geräte möglich",
-      "teaser": "Mehrere Sicherheitslücken gefährden Geräte mit Android 14, 15, 16 und 17. Updates schaffen Abhilfe.",
-      "url": "https://www.heise.de/news/Android-Patchday-Kritische-Luecke-Angriff-ueber-gekoppelte-Geraete-moeglich-11552616.html",
-      "image_title": "Android-Figur neben einer aufgerissenen Papierwand mit Binärcode im Hintergrund"
+      "title": "AlertMicrosoft-PatchdayAttacken auf Azure, Patch für Exchange-Lücke fehlt noch",
+      "teaser": "Microsoft schließt am Patchday mehr als 1300 Lücken. Angreifer attackieren bereits Azure, Exchange und IIS.",
+      "url": "https://www.heise.de/news/Microsoft-Patchday-Attacken-auf-Azure-Patch-fuer-Exchange-Luecke-fehlt-noch-11554223.html",
+      "image_title": "Zerrissenes Microsoft-Logo mit Binärcode im Hintergrund"
     },
     {
-      "title": "AlertSAP-Patchday: Sieben kritische Sicherheitslücken behandelt",
-      "url": "https://www.heise.de/news/SAP-Patchday-32-Sicherheitsnotizen-diverse-kritische-Luecken-11552586.html",
-      "image_title": "Das Logo der Softwarefirma SAP neben einem Warnschild mit Ausrufezeichen"
-    },
-    {
-      "title": "Zweiteiliges Webinar | 25.11. & 9.12.Zweiteiliges Webinar: Maßgeschneiderte Verteidigung mit Wazuh",
-      "url": "https://heise-conferences.de/webinar/zweiteiliges-webinar-massgeschneiderte-verteidigung-mit-wazuh-npB7gf_WP4Qvrc?wt_mc=intern.conf.security.web_wazuh-fort.security_buehne_1.teaser.teaser&LPID=40925"
+      "title": "AlertLinux-Lücke lässt lokale Apps fremde TCP-Ports kapern",
+      "url": "https://www.heise.de/news/Linux-Luecke-laesst-lokale-Apps-fremde-TCP-Ports-kapern-11554777.html",
+      "image_title": "Das Linux-Maskottchen Tux vor grünem Matrix-Hintergrund"
     },
     {
       "title": "Webinar | 21. Januar 2027Zertifizierungen und ihr Nutzen",
       "url": "https://heise-conferences.de/webinar/zertifizierungen-und-ihr-nutzen-hKP_5FYYpKbHAt?wt_mc=intern.conf.security.web_zertifizierung.security_buehne_1.teaser.teaser&LPID=40913"
     },
     {
+      "title": "Webinar | 9. Februar 2027Die Achillesferse der Microsoft-Cloud: Entra und die Tokens",
+      "url": "https://heise-conferences.de/webinar/die-achillesferse-der-microsoft-cloud-entra-und-die-tokens-jOk6wEBmiMVBNS?wt_mc=intern.conf.security.web_entra-tokens.security_buehne_1.teaser.teaser&LPID=45505"
+    },
+    {
       "title": "Aufzeichnungen im Shop verfügbarKI & Security im Webinar-Bundle",
       "url": "https://shop.heise.de/heise-security-bundle-kuenstliche-intelligenz-und-sicherheit-2026?wt_mc=intern.conf.security.web_ki-agenten.security_buehne_1.teaser.teaser"
     },
     {
-      "title": "Viele Konzernteile betroffen: So massiv war der Cyberangriff auf Ionos",
+      "title": "iX-Workshop IT-Sicherheit: Angriffstechniken verstehen und erfolgreich abwehren",
+      "teaser": "Analysieren Sie aktuelle Angriffstechniken mit und ohne KI, um die Wirksamkeit Ihrer Schutzmaßnahmen und die Verletzlichkeit Ihrer IT einzuschätzen.",
+      "url": "https://www.heise.de/news/iX-Workshop-IT-Sicherheit-Angriffstechniken-verstehen-und-erfolgreich-abwehren-11546805.html",
+      "image_title": "iX-Workshop Cybersicherheit: aktuelle Bedrohungen und ihre Abwehr"
+    },
+    {
+      "title": "AlertLinux-Lücke lässt lokale Apps fremde TCP-Ports kapern",
+      "teaser": "Ein Leck in Linux-Kerneln seit 2017 ermöglicht Apps, den Traffic anderer Prozesse zu übernehmen. Ein Patch ist verfügbar.",
+      "url": "https://www.heise.de/news/Linux-Luecke-laesst-lokale-Apps-fremde-TCP-Ports-kapern-11554777.html",
+      "image_title": "Das Linux-Maskottchen Tux vor grünem Matrix-Hintergrund"
+    },
+    {
+      "title": "Anonymisierendes Linux: Tails 7.19 warnt vor vollem persistentem Speicher",
+      "teaser": "Version 7.19 der anonymisierenden Linux-Distribution Tails bringt eine Warnung vor vollem persistentem Speicher mit.",
+      "url": "https://www.heise.de/news/Anonymisierendes-Linux-Tails-7-19-warnt-vor-vollem-persistentem-Speicher-11554451.html",
+      "image_title": "Tails-Desktop der Version 7.19 auf einem Notebook, das auf einem Holztisch steht. Auf dem Bildschirm ist ein Webbrowser geöffnet."
+    },
+    {
+      "title": "AlertPatchday: Adobe stopft 116 Sicherheitslücken in ColdFusion, Acrobat & Co.",
+      "teaser": "Adobe hat wichtige Sicherheitsupdates unter anderem für ColdFusion und Experience Manager veröffentlicht. Bislang gibt es keine Berichte zu laufenden Attacken.",
+      "url": "https://www.heise.de/news/Patchday-bei-Adobe-Schadcodeluecken-bedrohen-ColdFusion-Co-11554431.html",
+      "image_title": "Pflaster in Form des Adobe-Logos vor rotem Hintergrund mit dem Schriftzug Patchday"
+    },
+    {
+      "title": "Kommentar zu Sicherheitslücken: Bitte weniger Melodrama!",
+      "teaser": "Es reicht mit den überzogenen Webseiten und den immer gleichen Namen für Sicherheitslücken. Der Witz hat schon einen Bart, findet Sylvester Tremmel.",
+      "url": "https://www.heise.de/meinung/Kommentar-zu-Sicherheitsluecken-Bitte-weniger-Melodrama-11532670.html"
+    },
+    {
+      "title": "„Passwort“ Folge 72: Panic! at the Crypto",
+      "teaser": "Der Podcast analysiert die allgemeine Kryptopanik, die europäische Zertifikatslandschaft, die Gefahren windiger LLM-Anbieter und ein Gütesiegel für Signal.",
+      "url": "https://www.heise.de/news/Passwort-Folge-72-Panic-at-the-Crypto-11484079.html",
+      "image_title": "Logo Passwort - der heise security Podcast"
+    },
+    {
+      "title": "KI-Labore finden wohl Lücken in Verschlüsselung, Anthropic zieht nun die Bremse",
+      "teaser": "Noch ist nicht klar, welche Schwachstellen KI-Labore in Kryptografie gefunden haben. Jetzt passt Anthropic die Nutzungsregeln an, um Angriffe zu verhindern.",
+      "url": "https://www.heise.de/news/Anthropic-verbietet-Claude-gaengige-Verschluesselung-zu-knacken-11554085.html",
+      "image_title": "Ein Smartphone mit dem Schriftzug Anthropic auf dem Display liegt auf einer Tastatur."
+    },
+    {
+      "title": "UpdateViele Konzernteile betroffen: So massiv war der Cyberangriff auf Ionos",
       "teaser": "Eine Pressemitteilung ließ bereits das Ausmaß der Attacke erahnen, Stück für Stück kommen neue Details ans Licht.",
       "url": "https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-war-der-Cyberangriff-auf-Ionos-11550329.html",
       "image_title": "Washington Post: Trump bestätigt Cyberangriff gegen Russland 2018"
@@ -65,6 +106,12 @@
       "teaser": "Erweitern Sie Ihre Wireshark-Kenntnisse, indem Sie reale Netzwerkprobleme analysieren und Sicherheitsbedrohungen aufdecken.",
       "url": "https://www.heise.de/news/iX-Workshop-Wireshark-Deep-Dive-Netzwerkprobleme-gezielt-loesen-11546663.html",
       "image_title": "Online-Workshop: Windows 10 und 11 im Unternehmen absichern"
+    },
+    {
+      "title": "Linux-Kernel 5.10 und 5.15: RIP",
+      "teaser": "Die Linux-Kernel 5.10 und 5.15 haben ihr Support-Ende erreicht. Die Updates vom vergangenen Dienstag sind die letzten dafür.",
+      "url": "https://www.heise.de/news/Linux-Kernel-5-10-und-5-15-RIP-11552971.html",
+      "image_title": "Das Linux-Maskottchen Tux sitzt vor einem violetten Hintergrund"
     },
     {
       "title": "AlertSAP-Patchday: Sieben kritische Sicherheitslücken behandelt",
@@ -91,58 +138,10 @@
       "image_title": "3D-Illustration einer kleinen Stadt mit Gebäuden, Bäumen, einem Schlüssel und einem Wolken-Symbol mit Vorhängeschloss"
     },
     {
-      "title": "Datenleck bei DoorDash: 274 Millionen E-Mail-Adressen betroffen",
-      "teaser": "Bei einer Cyberattacke auf den US-Essenslieferanten DoorDash haben Unbefugte Millionen von Datensätzen erbeutet. Die Sicherheitslücke wurde geschlossen.",
-      "url": "https://www.heise.de/news/Datenleck-bei-DoorDash-274-Millionen-E-Mail-Adressen-betroffen-11552284.html",
-      "image_title": "Blick durch eine geöffnete Ladentür auf ein Regal, auf dem vier Doordash-Taschen bereitstehen"
-    },
-    {
-      "title": "KI-Security: „Die Schwachstellen sind nicht neu – neu ist die Geschwindigkeit“",
-      "teaser": "Sophos-CTO John Peterson über KI-Angriffe, Angst um unsere Daten und die neue Härte im Patch-Alltag.",
-      "url": "https://www.heise.de/hintergrund/KI-Security-Die-Schwachstellen-sind-nicht-neu-neu-ist-die-Geschwindigkeit-11552179.html",
-      "image_title": "Malware (Symbolbild)"
-    },
-    {
-      "title": "G.Skill: Downloads schleusten eine Woche lang Backdoor-Trojaner ein",
-      "teaser": "Angreifer haben die Download-Links beim RAM- und Peripherie-Hersteller G.Skill ausgetauscht. PCs sind gefährdet.",
-      "url": "https://www.heise.de/news/G-Skill-Downloads-schleusten-eine-Woche-lang-Backdoor-Trojaner-ein-11552157.html",
-      "image_title": "Arbeitsspeicher auf einem Mainboard"
-    },
-    {
-      "title": "40C3-Fahrplan online: Über 200 Vorträge vom WLAN-Treiber bis zur Stickerei",
-      "teaser": "Der CCC hat den Fahrplan für den 40C3 veröffentlicht. An vier Tagen gibt es Vorträge von KI-Kritik bis Funkhacking. Tickets gibt es nochmals am 8. Dezember.",
-      "url": "https://www.heise.de/news/40C3-Fahrplan-online-Ueber-200-Vortraege-vom-WLAN-Treiber-bis-zur-Stickerei-11551969.html",
-      "image_title": "Logo des 40C3"
-    },
-    {
-      "title": "iX-Workshop: Windows Server absichern und härten",
-      "teaser": "Lernen Sie, wie Sie Ihren Windows Server effektiv absichern und härten, Schutzmaßnahmen integrieren, Konfigurationen optimieren und Angriffsszenarien bewerten.",
-      "url": "https://www.heise.de/news/iX-Workshop-Windows-Server-absichern-und-haerten-11546647.html",
-      "image_title": "Online-Workshop: Windows 10 und 11 im Unternehmen absichern"
-    },
-    {
-      "title": "Cyberangriff: LG-Batteriesparte fährt Produktion wieder hoch",
-      "teaser": "Der südkoreanische LG-Konzern hat nach einem Cyberangriff die Akkuproduktion gestoppt. Sie läuft inzwischen langsam wieder an.",
-      "url": "https://www.heise.de/news/Cyberangriff-LG-Batteriesparte-faehrt-Produktion-wieder-hoch-11551415.html",
-      "image_title": "Nahaufnahme von elektronischen Bauteilen und Leiterplatten"
-    },
-    {
-      "title": "AlertTeamViewer: Kritische Schwachstellenkette erlaubt Codeausführung ohne Anmeldung",
-      "teaser": "Aufgrund einer kritischen Schwachstellenkette mit Höchstwertung raten die TeamViewer-Entwickler zu einem zügigen Update.",
-      "url": "https://www.heise.de/news/TeamViewer-Kritische-Schwachstellenkette-erlaubt-Codeausfuehrung-ohne-Anmeldung-11551723.html",
-      "image_title": "Ein symbolischer Updateknopf auf einer Tastatur."
-    },
-    {
-      "title": "AlertMicrosoft Exchange: Jetzt handeln! Angreifer nutzen Zero-Day-Lücke",
-      "teaser": "Microsoft meldet als Nikolausgeschenk eine kritische Spoofing-Lücke in Exchange. Angreifer attackieren sie bereits. Ein Update fehlt.",
-      "url": "https://www.heise.de/news/Microsoft-Exchange-Jetzt-handeln-Angreifer-nutzen-Zero-Day-Luecke-11551449.html",
-      "image_title": "Ein Gang zwischen Serverracks in einem Rechenzentrum"
-    },
-    {
-      "title": "AlertLücken in Azure, OpenEMR, PingIDM, TeamCity und Veeam attackiert",
-      "teaser": "Cyberangriffe auf zahlreiche Produkte laufen. Admins mit Azure, OpenEMR, PingIDM, TeamCity und Veeam müssen reagieren.",
-      "url": "https://www.heise.de/news/Luecken-in-Azure-OpenEMR-PingIDM-TeamCity-und-Veeam-attackiert-11551162.html",
-      "image_title": "Bildschirm mit Code und einem Fenster mit der Aufschrift Exploiting Vulnerability"
+      "title": "AlertAndroid-Patchday: Kritische Lücke – Angriff über gekoppelte Geräte möglich",
+      "teaser": "Mehrere Sicherheitslücken gefährden Geräte mit Android 14, 15, 16 und 17. Updates schaffen Abhilfe.",
+      "url": "https://www.heise.de/news/Android-Patchday-Kritische-Luecke-Angriff-ueber-gekoppelte-Geraete-moeglich-11552616.html",
+      "image_title": "Android-Figur neben einer aufgerissenen Papierwand mit Binärcode im Hintergrund"
     },
     {
       "title": "Workshop | 16. – 18.12.2026IT-Sicherheit: Aktuelle Angriffstechniken und ihre Abwehr",
@@ -169,8 +168,8 @@
       "url": "https://www.heise.de/news/Fritz-KI-liefert-5000-Funde-in-FritzOS-11547647.html"
     },
     {
-      "title": "NSA und BSI drängen zum Umstieg",
-      "url": "https://www.heise.de/news/NSA-warnt-vor-KI-Entdeckungen-Militaer-soll-sofort-auf-Post-Quanten-umsteigen-11547147.html"
+      "title": "Jetzt handeln! Angreifer nutzen Zero-Day-Lücke",
+      "url": "https://www.heise.de/news/Microsoft-Exchange-Jetzt-handeln-Angreifer-nutzen-Zero-Day-Luecke-11551449.html"
     },
     {
       "title": "Was hinter der aktuellen Panik steckt",
@@ -184,8 +183,8 @@
       "image_title": "heise Plus"
     },
     {
-      "title": "Maulkörbe für Smart-TVs",
-      "url": "https://www.heise.de/ratgeber/Maulkoerbe-fuer-Smart-TVs-DNS-Filter-und-Alternativen-11425633.html",
+      "title": "Wo KI ihr Gewissen hat und wie man es ausradiert",
+      "url": "https://www.heise.de/hintergrund/Abliteration-erklaert-Wo-KI-ihr-Gewissen-hat-und-wie-man-es-ausradiert-11462982.html",
       "image_url": "https://www.heise.de/icons/svg/logos/svg/heise_plus_blue.svg",
       "image_title": "heise Plus"
     },
@@ -195,12 +194,12 @@
       "image_title": "Ein weißer WLAN-Router liegt auf einer hellen Oberfläche"
     },
     {
-      "title": "Manipulierter USB-Stick führt zu Root-Rechten in Linux",
-      "url": "https://www.heise.de/news/USB2SHELL-Manipulierter-USB-Stick-fuehrt-zu-Root-Rechten-in-Linux-11545801.html"
+      "title": "NSA und BSI drängen zum Umstieg",
+      "url": "https://www.heise.de/news/NSA-warnt-vor-KI-Entdeckungen-Militaer-soll-sofort-auf-Post-Quanten-umsteigen-11547147.html"
     },
     {
-      "title": "Ausfälle und Abschaltungen bei Ionos",
-      "url": "https://www.heise.de/news/Cyberangriff-auf-Ionos-Cloud-VPS-und-andere-Dienste-gestoert-11546123.html"
+      "title": "OpenAI und Anthropic äußern sich – nebulös",
+      "url": "https://www.heise.de/news/KI-und-Kryptografie-OpenAI-und-Anthropic-aeussern-sich-nebuloes-11551086.html"
     }
   ]
 }

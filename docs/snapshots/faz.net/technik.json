@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T01:08:01",
+  "timestamp": "2026-12-09T13:50:19",
   "url": "https://www.faz.net/aktuell/technik-motor/",
   "response": {
     "status": 200
@@ -38,9 +38,16 @@
   ],
   "articles": [
     {
+      "title": "Mercedes-Benz GLA: Endlich voltjährig",
+      "teaser": "Der Mercedes GLA löst den bisherigen EQA als kompaktes Elektro-SUV ab und übernimmt die Technik vom CLA, einschließlich der 800-Volt-Architektur. Klingt gut, wären nur nicht der Preis und manch billiger Kunststoff.",
+      "url": "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/mercedes-gla-als-elektro-suv-reife-technik-aber-hoher-preis-accg-201733979.html"
+    },
+    {
       "title": "FAZ+Skitest 2026: Neu im Schnee",
       "teaser": "Wir sind Ski-Neuheiten der Saison gefahren. Es folgt keine trockene Bestenliste. Diese zehn Modelle finden wir spannend.",
-      "url": "https://www.faz.net/aktuell/technik-motor/technik/ski-test-2026-diese-zehn-neuen-modelle-finden-wir-spannend-accg-201723371.html"
+      "url": "https://www.faz.net/aktuell/technik-motor/technik/ski-test-2026-diese-zehn-neuen-modelle-finden-wir-spannend-accg-201723371.html",
+      "image_url": "https://media0.faz.net/image/w1200/8e6df6c98188/w964h542x450y677/202611/462a091a-8735-4738-8e70-6009fed4cd43/hersteller.webp",
+      "image_title": "Hersteller"
     },
     {
       "title": "Motorräder aus Fernost: Checkpoint China",
@@ -50,17 +57,17 @@
       "image_title": "Reisend: Auch Chinas Zweiräder können etwas hermachen, wie etwa die Achtzylinder-Tourer S 2000 GL von Souo."
     },
     {
-      "title": "Künstliche Intelligenz: Meta-Agenten am Start",
-      "teaser": "Die agentische KI von Meta läuft jetzt in Europa. Was Muse kann und wo es Grenzen gibt.",
-      "url": "https://www.faz.net/aktuell/technik-motor/digital/das-kann-die-agentische-ki-von-meta-accg-201752115.html",
-      "image_url": "https://media0.faz.net/image/w1200/86ee380caa00/w799h449x0y54/202612/b338b3f0-4aa4-46bd-b62a-f391c495e184/freundliche-helfer-auf-dem.webp",
-      "image_title": "Freundliche Helfer auf dem Smartphone: Das Abbild von Muse lässt sich frei wählen."
-    },
-    {
       "title": "Der F.A.Z.-Autoticker: Fahrtenschreiber",
       "teaser": "Lexus LBX als Sondermodell ++ Retro-Corvette auf Mazda-Basis ++ Mercedes GLA als Hybrid ++ Mercedes überarbeitet Kinderwagen ++ Neues Topmodell beim Citroen C4 ++ Bentley Blower in klein und elektrisch",
       "url": "https://www.faz.net/aktuell/technik-motor/auto-liveticker-neues-infotainment-fuer-porsche-faz-18137164.html",
       "image_url": "https://media0.faz.net/image/w1200/6a3620dffed8/w1600h900x0y0/202204/1.7951806/pp-1-7951806.webp"
+    },
+    {
+      "title": "Künstliche Intelligenz: Meta-Agenten am Start",
+      "teaser": "Die agentische KI von Meta läuft jetzt in Europa. Was Muse kann und wo es Grenzen gibt.",
+      "url": "https://www.faz.net/aktuell/technik-motor/digital/das-kann-die-agentische-ki-von-meta-accg-201752115.html",
+      "image_url": "https://media0.faz.net/image/w1100/86ee380caa00/w799h449x0y54/202612/b338b3f0-4aa4-46bd-b62a-f391c495e184/freundliche-helfer-auf-dem.webp",
+      "image_title": "Freundliche Helfer auf dem Smartphone: Das Abbild von Muse lässt sich frei wählen."
     },
     {
       "title": "Suzuki Ignis: Nachwuchselektriker",
@@ -75,13 +82,6 @@
       "url": "https://www.faz.net/aktuell/technik-motor/motor/fahrbericht-fiat-qubo-l-guenstiges-familienfahrzeug-accg-201713500.html",
       "image_url": "https://media0.faz.net/image/w1100/98c8f6d1d77c/w4160h2340x1310y1235/202611/7ffd5ac0-4d70-4d50-9963-757b6ef8873b/abgeliefert-mit-dem-aussehen.webp",
       "image_title": "Abgeliefert: Mit dem Aussehen des Fiat Qubo L muss man sich erst anfreunden."
-    },
-    {
-      "title": "Schlusslicht: Wo das Geld ist",
-      "teaser": "Das Geld ist nicht weg. Es haben nur andere. Eine Störung bei der Bank, Abgaben für Big-Tech-Konzerne und die neue Lust auf Erich Honecker.",
-      "url": "https://www.faz.net/aktuell/technik-motor/schlusslicht-wo-das-geld-ist-201733104.html",
-      "image_url": "https://media0.faz.net/image/w1100/09d95a3c422f/w6000h3375x0y313/202612/031ecb64-9873-4e0f-90bb-e96e51a5b2a4/erich-honecker-hatte-und-elon.webp",
-      "image_title": "Erich Honecker hatte und Elon Musk hat gut lachen."
     },
     {
       "title": "Kontozwang: App, nein danke!",
@@ -161,10 +161,17 @@
       "image_title": "Grüner wird es nicht: Der elektrische Twingo vertreibt die Alltagstristesse."
     },
     {
+      "title": "Schlusslicht: Wo das Geld ist",
+      "teaser": "Das Geld ist nicht weg. Es haben nur andere. Eine Störung bei der Bank, Abgaben für Big-Tech-Konzerne und die neue Lust auf Erich Honecker.",
+      "url": "https://www.faz.net/aktuell/technik-motor/schlusslicht-wo-das-geld-ist-201733104.html",
+      "image_url": "https://media0.faz.net/image/w920/81841c8477a1/w6000h2571x0y714/202612/031ecb64-9873-4e0f-90bb-e96e51a5b2a4/erich-honecker-hatte-und-elon.webp",
+      "image_title": "Erich Honecker hatte und Elon Musk hat gut lachen."
+    },
+    {
       "title": "FAZ+Android-Tablets: Amazon will mitspielen",
       "teaser": "Die günstigen Tablets von Amazon hatten bislang bei vielen Interessenten keine Chance: Es fehlte der Play Store von Google. Nun soll alles anders werden.",
       "url": "https://www.faz.net/aktuell/technik-motor/digital/im-test-die-neuen-amazon-tablets-mit-google-play-store-accg-201711856.html",
-      "image_url": "https://media0.faz.net/image/w920/3ea73d16e99f/w2880h1234x0y122/202611/966882aa-f51a-4ec3-bc40-e063a506f172/mit-alexa-plus-das-neue-12.webp",
+      "image_url": "https://media0.faz.net/image/w1100/4aa1c7e6329a/w2880h1620x0y0/202611/966882aa-f51a-4ec3-bc40-e063a506f172/mit-alexa-plus-das-neue-12.webp",
       "image_title": "Mit Alexa Plus: Das neue 12-Zoll-Tablet von Amazon"
     },
     {
@@ -172,13 +179,6 @@
       "teaser": "Eine Leica im neuen Kleid, Armbänder für die Apple Watch, Miniaturversionen einer Fotovorlage, eine elektrische Pistenraupe und die Harley Road King ST: Das sind unsere Neuheiten aus der Technikkiste.",
       "url": "https://www.faz.net/aktuell/technik-motor/fuenf-am-freitag-neue-leica-in-hammerschlag-optik-accg-201202891.html",
       "image_url": "https://media0.faz.net/image/w1100/43e9a956b430/w6396h3598x0y600/202611/de4eaad7-815f-4a67-b4e3-a344e5eb41a7/fpoqgnz6qd8g.webp"
-    },
-    {
-      "title": "Kultmarke: Kleben und kleben lassen",
-      "teaser": "Revell feiert seinen 75. Geburtstag. Ein Mainzer Modellbau-Club erzählt von Autolegenden, Raumschiffen und den Beatles.",
-      "url": "https://www.faz.net/aktuell/technik-motor/technik/revell-wird-75-jahre-alt-ein-modellbau-club-erzaehlt-201697929.html",
-      "image_url": "https://media0.faz.net/image/w1100/088a92659e51/w3610h2031x256y325/202611/2de60f26-ba5e-46d5-ac78-f9171d7e60b5/frisch-ausgepackt-die.webp",
-      "image_title": "Frisch ausgepackt: Die Einzelteile für den britischen Kult-Roadster MGB"
     },
     {
       "title": "Smarte Brille: Zeigt mehr, als man sieht",
