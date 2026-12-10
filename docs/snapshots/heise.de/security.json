@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T13:50:07",
+  "timestamp": "2026-12-10T04:44:53",
   "url": "https://www.heise.de/security/",
   "response": {
     "status": 200
@@ -26,13 +26,13 @@
       "image_title": "Eine Hand zeigt auf einen roten Kasten mit der Aufschrift Update."
     },
     {
-      "title": "AlertMicrosoft-PatchdayAttacken auf Azure, Patch für Exchange-Lücke fehlt noch",
-      "teaser": "Microsoft schließt am Patchday mehr als 1300 Lücken. Angreifer attackieren bereits Azure, Exchange und IIS.",
-      "url": "https://www.heise.de/news/Microsoft-Patchday-Attacken-auf-Azure-Patch-fuer-Exchange-Luecke-fehlt-noch-11554223.html",
-      "image_title": "Zerrissenes Microsoft-Logo mit Binärcode im Hintergrund"
+      "title": "AlertLinux-KernelLücke lässt lokale Apps fremde TCP-Ports kapern",
+      "teaser": "Ein Leck in Linux-Kerneln seit 2017 ermöglicht Apps, den Traffic anderer Prozesse zu übernehmen. Ein Patch ist verfügbar.",
+      "url": "https://www.heise.de/news/Linux-Luecke-laesst-lokale-Apps-fremde-TCP-Ports-kapern-11554777.html",
+      "image_title": "Das Linux-Maskottchen Tux vor grünem Matrix-Hintergrund"
     },
     {
-      "title": "AlertLinux-Lücke lässt lokale Apps fremde TCP-Ports kapern",
+      "title": "AlertLinux-KernelLücke lässt lokale Apps fremde TCP-Ports kapern",
       "url": "https://www.heise.de/news/Linux-Luecke-laesst-lokale-Apps-fremde-TCP-Ports-kapern-11554777.html",
       "image_title": "Das Linux-Maskottchen Tux vor grünem Matrix-Hintergrund"
     },
@@ -49,16 +49,22 @@
       "url": "https://shop.heise.de/heise-security-bundle-kuenstliche-intelligenz-und-sicherheit-2026?wt_mc=intern.conf.security.web_ki-agenten.security_buehne_1.teaser.teaser"
     },
     {
+      "title": "Datenschutzvorfall bei Parteitag der Grünen",
+      "teaser": "Die Grünen melden einen Vorfall bei ihrem Bundesparteitag, bei dem sich ein Delegierter Zugriff auf persönliche Daten Dritter verschafft hat.",
+      "url": "https://www.heise.de/news/Datenschutzvorfall-bei-Parteitag-der-Gruenen-11555297.html",
+      "image_title": "Versammlung der IG Metall im Jahr 2023"
+    },
+    {
+      "title": "Schilde hoch: Webserver und SSH auf (quanten-)sichere Verschlüsselung umstellen",
+      "teaser": "Nach einer NSA-Warnung sortieren Browser, CAs und Softwareprojekte 256-Bit-Kurven aus. Wir zeigen, wie Sie Nginx, Caddy, Traefik und OpenSSH absichern.",
+      "url": "https://www.heise.de/ratgeber/Schilde-hoch-Webserver-und-SSH-auf-quanten-sichere-Verschluesselung-umstellen-11551192.html",
+      "image_title": "Eine Hand tauscht ein altes, rostiges Vorhängeschloss gegen ein neues aus"
+    },
+    {
       "title": "iX-Workshop IT-Sicherheit: Angriffstechniken verstehen und erfolgreich abwehren",
       "teaser": "Analysieren Sie aktuelle Angriffstechniken mit und ohne KI, um die Wirksamkeit Ihrer Schutzmaßnahmen und die Verletzlichkeit Ihrer IT einzuschätzen.",
       "url": "https://www.heise.de/news/iX-Workshop-IT-Sicherheit-Angriffstechniken-verstehen-und-erfolgreich-abwehren-11546805.html",
       "image_title": "iX-Workshop Cybersicherheit: aktuelle Bedrohungen und ihre Abwehr"
-    },
-    {
-      "title": "AlertLinux-Lücke lässt lokale Apps fremde TCP-Ports kapern",
-      "teaser": "Ein Leck in Linux-Kerneln seit 2017 ermöglicht Apps, den Traffic anderer Prozesse zu übernehmen. Ein Patch ist verfügbar.",
-      "url": "https://www.heise.de/news/Linux-Luecke-laesst-lokale-Apps-fremde-TCP-Ports-kapern-11554777.html",
-      "image_title": "Das Linux-Maskottchen Tux vor grünem Matrix-Hintergrund"
     },
     {
       "title": "Anonymisierendes Linux: Tails 7.19 warnt vor vollem persistentem Speicher",
@@ -76,6 +82,12 @@
       "title": "Kommentar zu Sicherheitslücken: Bitte weniger Melodrama!",
       "teaser": "Es reicht mit den überzogenen Webseiten und den immer gleichen Namen für Sicherheitslücken. Der Witz hat schon einen Bart, findet Sylvester Tremmel.",
       "url": "https://www.heise.de/meinung/Kommentar-zu-Sicherheitsluecken-Bitte-weniger-Melodrama-11532670.html"
+    },
+    {
+      "title": "AlertMicrosoft-Patchday: Angriffe auf Azure, Exchange nur mit Notlösung abzusichern",
+      "teaser": "Microsoft schließt am Patchday mehr als 1300 Lücken. Angreifer attackieren bereits Azure, Exchange und IIS – für die Exchange-Lücke gibt es nur eine Notlösung.",
+      "url": "https://www.heise.de/news/Microsoft-Patchday-Attacken-auf-Azure-Patch-fuer-Exchange-Luecke-fehlt-noch-11554223.html",
+      "image_title": "Zerrissenes Microsoft-Logo mit Binärcode im Hintergrund"
     },
     {
       "title": "„Passwort“ Folge 72: Panic! at the Crypto",
@@ -132,18 +144,6 @@
       "image_title": "Bundesnachrichtendienst (Schriftzug am Gebäude)"
     },
     {
-      "title": "c’t-Workshop: Cybersicherheit für KMU",
-      "teaser": "KMU stehen vor wachsenden IT-Sicherheitsanforderungen. Der Workshop hilft, Risiken einzuschätzen und die richtigen Schritte zu planen.",
-      "url": "https://www.heise.de/news/c-t-Workshop-Cybersicherheit-fuer-KMU-11551310.html",
-      "image_title": "3D-Illustration einer kleinen Stadt mit Gebäuden, Bäumen, einem Schlüssel und einem Wolken-Symbol mit Vorhängeschloss"
-    },
-    {
-      "title": "AlertAndroid-Patchday: Kritische Lücke – Angriff über gekoppelte Geräte möglich",
-      "teaser": "Mehrere Sicherheitslücken gefährden Geräte mit Android 14, 15, 16 und 17. Updates schaffen Abhilfe.",
-      "url": "https://www.heise.de/news/Android-Patchday-Kritische-Luecke-Angriff-ueber-gekoppelte-Geraete-moeglich-11552616.html",
-      "image_title": "Android-Figur neben einer aufgerissenen Papierwand mit Binärcode im Hintergrund"
-    },
-    {
       "title": "Workshop | 16. – 18.12.2026IT-Sicherheit: Aktuelle Angriffstechniken und ihre Abwehr",
       "teaser": "Sie lernen, gefährliche Angriffstechniken zu erkennen und ihre IT mit wenig Zeit und Budget vor komplexen KI-Angriffsketten zu schützen.",
       "url": "https://heise-conferences.de/workshop/it-sicherheit-aktuelle-angriffstechniken-und-ihre-abwehr-cEMbRu1od0sGax?wt_mc=intern.conf.ix.ws_cybersicherheit.security_buehne_2.teaser.teaser"
@@ -159,9 +159,9 @@
       "url": "https://secit-heise.de/?LPID=42707&wt_mc=intern.conf.conf.konf_secit.security_buehne_2.teaser.teaser"
     },
     {
-      "title": "Ausfälle und Abschaltungen bei Ionos",
-      "url": "https://www.heise.de/news/Cyberangriff-auf-Ionos-Cloud-VPS-und-andere-Dienste-gestoert-11546123.html",
-      "image_title": "Nullen und Einsen, darunter versteckt sich die Zeichenkette ATTACK"
+      "title": "So massiv war der Cyberangriff auf Ionos",
+      "url": "https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-war-der-Cyberangriff-auf-Ionos-11550329.html",
+      "image_title": "Washington Post: Trump bestätigt Cyberangriff gegen Russland 2018"
     },
     {
       "title": "KI liefert 5000 Funde in FritzOS",
@@ -177,14 +177,14 @@
       "image_title": "Ein Laptop mit einem Schutzschild auf dem Bildschirm"
     },
     {
-      "title": "RSA-Verschlüsselung durch KI in Gefahr: Das ist dran an den Gerüchten",
-      "url": "https://www.heise.de/hintergrund/RSA-Verschluesselung-durch-KI-in-Gefahr-Das-ist-dran-an-den-Geruechten-11542314.html",
+      "title": "Webserver und SSH auf (quanten-)sichere Verschlüsselung umstellen",
+      "url": "https://www.heise.de/ratgeber/Schilde-hoch-Webserver-und-SSH-auf-quanten-sichere-Verschluesselung-umstellen-11551192.html",
       "image_url": "https://www.heise.de/icons/svg/logos/svg/heise_plus_blue.svg",
       "image_title": "heise Plus"
     },
     {
-      "title": "Wo KI ihr Gewissen hat und wie man es ausradiert",
-      "url": "https://www.heise.de/hintergrund/Abliteration-erklaert-Wo-KI-ihr-Gewissen-hat-und-wie-man-es-ausradiert-11462982.html",
+      "title": "RSA-Verschlüsselung durch KI in Gefahr: Das ist dran an den Gerüchten",
+      "url": "https://www.heise.de/hintergrund/RSA-Verschluesselung-durch-KI-in-Gefahr-Das-ist-dran-an-den-Geruechten-11542314.html",
       "image_url": "https://www.heise.de/icons/svg/logos/svg/heise_plus_blue.svg",
       "image_title": "heise Plus"
     },
