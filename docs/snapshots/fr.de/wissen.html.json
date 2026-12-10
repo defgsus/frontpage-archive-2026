@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T04:44:51",
+  "timestamp": "2026-12-10T20:23:05",
   "url": "https://www.fr.de/wissen/",
   "response": {
     "status": 200
@@ -7,8 +7,56 @@
   "scripts": [
     {
       "type": null,
-      "src": "https://www.fr.de/fdn/bootstrap/",
+      "src": "https://cdn.opencmp.net/tcf-v2/cmp-stub-latest.js",
+      "id": "open-cmp-stub",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdntrf.com/trfAdSetup.js",
+      "id": "trfAdSetup",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://tomb.lovingplant.biz/dt9/nq4p6/k56rt/9H_gZvf-10c7922e.js",
       "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/HeaderElement.astro_astro_type_script_index_0_lang.COzanALT.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/MainNavigation.astro_astro_type_script_index_0_lang.8WZUBJAm.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/HeaderDoubleGum.astro_astro_type_script_index_0_lang.D3cfIcbC.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/WebShareButton.astro_astro_type_script_index_0_lang.B9qVlBMn.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://idcdn.de/fdn/bootstrap/",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.fr.de/sso/static/login/common/js/id-userid-sso.min-9b653b3f15957b8dab1c3e9e38333796.js",
+      "id": "iduidjs-ssowidget",
       "text": null
     },
     {
@@ -24,33 +72,9 @@
       "text": null
     },
     {
-      "type": "text/javascript",
-      "src": "https://cdn.opencmp.net/tcf-v2/cmp-stub-latest.js",
-      "id": "open-cmp-stub",
-      "text": null
-    },
-    {
-      "type": "text/javascript",
-      "src": "https://cdntrf.com/trfAdSetup.js",
-      "id": "trfAdSetup",
-      "text": null
-    },
-    {
       "type": "text/plain",
-      "src": "https://www.fr.de/static/external/idbraze/id.braze.min.js?v=627",
+      "src": "https://idcdn.de/static/external/idbraze/id.braze.min.js?v=1",
       "id": "idBrazeSetup",
-      "text": null
-    },
-    {
-      "type": "text/javascript",
-      "src": "https://widgets.teads-xo.com/outbrain.js",
-      "id": null,
-      "text": null
-    },
-    {
-      "type": "text/javascript",
-      "src": "https://www.fr.de/sso/static/login/common/js/id-userid-sso.min-9b653b3f15957b8dab1c3e9e38333796.js",
-      "id": "iduidjs-ssowidget",
       "text": null
     },
     {
@@ -60,90 +84,5 @@
       "text": null
     }
   ],
-  "articles": [
-    {
-      "title": "Forschende wollen Teile des Sees fluten: Aralsee-Wüste setzt 748 Millionen Tonnen CO₂ frei",
-      "teaser": "Wissenschaftlicher Vorschlag",
-      "url": "https://www.fr.de/wissen/aralsee-wueste-forscher-wollen-teile-des-sees-fluten-94625743.html",
-      "image_url": "https://www.fr.de/bilder/2026/11/25/94625743/45007586-aralsee-spanische-forscherinnen-wollen-oekologiekatastrophe-in-klimaschutzprojekt-verwandeln-2I0sIQsOf6RG.jpg",
-      "image_title": "Forschende wollen Teile des Sees fluten: Aralsee-Wüste setzt 748 Millionen Tonnen CO₂ frei"
-    },
-    {
-      "title": "Mondrover DARON: Südkoreanisches Team entwickelt kompakten Mini-Roboter",
-      "teaser": "„Inchworm“-Gangart",
-      "url": "https://www.fr.de/wissen/mondrover-daron-suedkoreanisches-team-entwickelt-kompakten-mini-roboter-zr-94630768.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94630768/40033019-der-schatten-der-mondlandefaehre-blue-ghost-in-der-naehe-des-vulkans-mons-latreille-im-mare-crisium-einem-ueber-480-kilometer-breiten-becken-im-3OVI.jpg",
-      "image_title": "Mondrover DARON: Südkoreanisches Team entwickelt kompakten Mini-Roboter"
-    },
-    {
-      "title": "Überraschender Fund in gefrorenem Fledermaus-Gewebe: Forscher weisen mit KI neue …",
-      "teaser": "Analyse von Museumsproben",
-      "url": "https://www.fr.de/wissen/forscher-entdecken-mit-ki-neue-coronaviren-in-fledermaeusen-zr-94630914.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94630914/45188157-eine-der-fledermaeuse-in-deren-tiefgefrorenem-gewebe-wissenschaftler-jahre-spaeter-spuren-bislang-wenig-erforschter-viren-entdeckten-1L4XF1OVkGPI.jpg",
-      "image_title": "Überraschender Fund in gefrorenem Fledermaus-Gewebe: Forscher weisen mit KI neue Coronaviren nach"
-    },
-    {
-      "title": "Reiskorngroßer Roboter soll Hirntumoren erreichen, an die Chirurgen bisher kaum …",
-      "teaser": "„Dot“",
-      "url": "https://www.fr.de/wissen/franzoesische-firma-entwickelt-winzigen-roboter-fuer-hirnchirurgie-zr-94630720.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94630720/39878912-hand-eines-wissenschaftlers-zeigt-auf-einen-hirnscan-symbolfoto-1ga7.jpg",
-      "image_title": "Reiskorngroßer Roboter soll Hirntumoren erreichen, an die Chirurgen bisher kaum herankommen"
-    },
-    {
-      "title": "Nach russischem Satellitenmanöver: Bundeswehr äußert sich zu Spionagegefahr im All",
-      "teaser": "Aktion im Erdorbit",
-      "url": "https://www.fr.de/wissen/russischer-spionagesatellit-bremst-im-erdorbit-vor-eutelsat-zr-94630977.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/08/94630977/45165468-ein-satellit-umkreist-die-erde-Ga7.jpg",
-      "image_title": "Nach russischem Satellitenmanöver: Bundeswehr äußert sich zu Spionagegefahr im All"
-    },
-    {
-      "title": "Beliebtes Wintergewürz kann laut Studien den Blutzuckerspiegel senken",
-      "teaser": "Gesundheit und Ernährung",
-      "url": "https://www.fr.de/wissen/beliebtes-wintergewuerz-kann-laut-studien-den-blutzuckerspiegel-senken-zr-94630611.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/08/94630611/45186742-die-regelmaessige-kontrolle-des-blutzuckerspiegels-ist-fuer-menschen-mit-diabetes-und-praediabetes-ein-wichtiger-baustein-im-alltag-2ihYZp9Q47SG.jpg",
-      "image_title": "Beliebtes Wintergewürz kann laut Studien den Blutzuckerspiegel senken"
-    },
-    {
-      "title": "KI entdeckt möglichen Zwergplaneten im äußeren Sonnensystem",
-      "teaser": "Künstliche Intelligenz in der Astronomie",
-      "url": "https://www.fr.de/wissen/so-spektakulaer-sieht-unser-universum-durch-das-hubble-weltraumteleskop-aus-zr-94276991.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/08/94629982/45181543-grafische-darstellung-der-planeten-im-sonnensystem-illu-2I3t2sj1gya7.jpg",
-      "image_title": "KI entdeckt möglichen Zwergplaneten im äußeren Sonnensystem"
-    },
-    {
-      "title": "KI schreibt maßgeschneiderte DNA – so sollen Gentherapien präziser und sicherer …",
-      "teaser": "DNA-CRAFT",
-      "url": "https://www.fr.de/wissen/ki-schreibt-massgeschneiderte-dna-so-sollen-gentherapien-praeziser-und-sicherer-werden-zr-94628993.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/08/94628993/45167158-dna-craft-entwirft-massgeschneiderte-dna-die-gene-gezielt-in-bestimmten-zelltypen-aktivieren-soll-2pHciucecpa7.jpg",
-      "image_title": "KI schreibt maßgeschneiderte DNA – so sollen Gentherapien präziser und sicherer werden"
-    },
-    {
-      "title": "Immer wieder Blähbauch: Wann SIBO dahintersteckt",
-      "teaser": "Dünndarmfehlbesiedlung",
-      "url": "https://www.fr.de/wissen/immer-wieder-blaehbauch-wann-sibo-dahintersteckt-zr-94621230.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/03/94621230/41172691-lebensmittel-in-durchsichtigen-behaeltern-organisiert-1DYZgg1Xj8SG.jpg",
-      "image_title": "Immer wieder Blähbauch: Wann SIBO dahintersteckt"
-    },
-    {
-      "title": "Schlag für Mars-Forscher: Rekord-Sonde Odyssey abgeschaltet – droht ein …",
-      "teaser": "Raumfahrt-Mission beendet",
-      "url": "https://www.fr.de/wissen/mars-rover-raumsonden-orbiter-nasa-esa-china-indien-vae-roter-planet-erforschung-weltall-zr-91573883.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94630153/45182714-der-nasa-rover-perseverance-auf-dem-mars-archivbild-va7.jpg",
-      "image_title": "Schlag für Mars-Forscher: Rekord-Sonde Odyssey abgeschaltet – droht ein Daten-Flaschenhals?"
-    },
-    {
-      "title": "Mond „und“ Sonne scheinen Zeitpunkt des Einschlafens zu beeinflussen",
-      "teaser": "Schlafforschung",
-      "url": "https://www.fr.de/wissen/so-spektakulaer-sieht-unser-universum-durch-das-hubble-weltraumteleskop-aus-zr-94276991.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/08/94629219/45176468-symbolbild-mond-2gDZ7Kmtyla7.jpg",
-      "image_title": "Mond „und“ Sonne scheinen Zeitpunkt des Einschlafens zu beeinflussen"
-    },
-    {
-      "title": "Steinzeitmenschen transportierten Kängurus übers Meer – vermutlich als lebende …",
-      "teaser": "Über 900 Känguru-Überreste",
-      "url": "https://www.fr.de/wissen/steinzeitmenschen-transportierten-kaengurus-uebers-meer-vermutlich-als-lebende-speisekammer-zr-94629010.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/08/94629010/45167712-rotbeiniges-pademelon-thylogale-stigmatica-im-regenwald-queensland-australien-2yXSgrnkO6a7.jpg",
-      "image_title": "Steinzeitmenschen transportierten Kängurus übers Meer – vermutlich als lebende Speisekammer"
-    }
-  ]
+  "articles": []
 }

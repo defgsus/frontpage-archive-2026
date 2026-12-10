@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T04:44:52",
+  "timestamp": "2026-12-10T20:23:05",
   "url": "https://www.fr.de/panorama/",
   "response": {
     "status": 200
@@ -7,8 +7,56 @@
   "scripts": [
     {
       "type": null,
-      "src": "https://www.fr.de/fdn/bootstrap/",
+      "src": "https://cdn.opencmp.net/tcf-v2/cmp-stub-latest.js",
+      "id": "open-cmp-stub",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdntrf.com/trfAdSetup.js",
+      "id": "trfAdSetup",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://tomb.lovingplant.biz/dt9/nq4p6/k56rt/9H_gZvf-10c7922e.js",
       "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/HeaderElement.astro_astro_type_script_index_0_lang.COzanALT.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/MainNavigation.astro_astro_type_script_index_0_lang.8WZUBJAm.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/HeaderDoubleGum.astro_astro_type_script_index_0_lang.D3cfIcbC.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/WebShareButton.astro_astro_type_script_index_0_lang.B9qVlBMn.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://idcdn.de/fdn/bootstrap/",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.fr.de/sso/static/login/common/js/id-userid-sso.min-9b653b3f15957b8dab1c3e9e38333796.js",
+      "id": "iduidjs-ssowidget",
       "text": null
     },
     {
@@ -24,33 +72,9 @@
       "text": null
     },
     {
-      "type": "text/javascript",
-      "src": "https://cdn.opencmp.net/tcf-v2/cmp-stub-latest.js",
-      "id": "open-cmp-stub",
-      "text": null
-    },
-    {
-      "type": "text/javascript",
-      "src": "https://cdntrf.com/trfAdSetup.js",
-      "id": "trfAdSetup",
-      "text": null
-    },
-    {
       "type": "text/plain",
-      "src": "https://www.fr.de/static/external/idbraze/id.braze.min.js?v=627",
+      "src": "https://idcdn.de/static/external/idbraze/id.braze.min.js?v=1",
       "id": "idBrazeSetup",
-      "text": null
-    },
-    {
-      "type": "text/javascript",
-      "src": "https://widgets.teads-xo.com/outbrain.js",
-      "id": null,
-      "text": null
-    },
-    {
-      "type": "text/javascript",
-      "src": "https://www.fr.de/sso/static/login/common/js/id-userid-sso.min-9b653b3f15957b8dab1c3e9e38333796.js",
-      "id": "iduidjs-ssowidget",
       "text": null
     },
     {
@@ -60,104 +84,5 @@
       "text": null
     }
   ],
-  "articles": [
-    {
-      "title": "Neurobiologe erklärt, wie wir „in besonderem Maße“ unser Gedächtnis trainieren können",
-      "teaser": "„Nervendünger“",
-      "url": "https://www.fr.de/panorama/neurobiologe-erklaert-wie-wir-in-besonderem-masse-unser-gedaechtnis-trainieren-koennen-94630863.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94630863/43673672-wissenschaftler-haben-herausgefunden-dass-sich-die-immunzellen-des-gehirns-ab-einem-alter-von-50-jahren-in-staerker-entzuendliche-zellen-verwandeln-29RG.jpg",
-      "image_title": "Neurobiologe erklärt, wie wir „in besonderem Maße“ unser Gedächtnis trainieren können"
-    },
-    {
-      "title": "Seltene Erden „im Wert von 200 Milliarden“ freigelegt – mit globalen Folgen",
-      "teaser": "Kampf um Rohstoffe",
-      "url": "https://www.fr.de/panorama/seltene-erden-im-wert-von-200-milliarden-entdeckt-94630403.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94630403/45185724-seltene-erden-2bQas9CA1dVI.jpg",
-      "image_title": "Seltene Erden „im Wert von 200 Milliarden“ freigelegt – mit globalen Folgen"
-    },
-    {
-      "title": "Klima im November: Erde reißt erstmals die 2-Grad-Grenze – und der Super-El-Niño …",
-      "teaser": "Kolumne vom Meteorologen Dominik Jung",
-      "url": "https://www.fr.de/panorama/bedenkliches-klima-erde-reisst-im-november-erstmals-grad-grenze-zr-94631595.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94631595/45186069-die-erde-erwaermt-sich-immer-schneller-2cPI.jpg",
-      "image_title": "Klima im November: Erde reißt erstmals die 2-Grad-Grenze – und der Super-El-Niño legt 2027 erst richtig los"
-    },
-    {
-      "title": "Rapper Curse: „Meditation hat mir ein bisschen das Leben gerettet“",
-      "teaser": "Interview mit Curse",
-      "url": "https://www.fr.de/panorama/rapper-curse-meditation-hat-mir-ein-bisschen-das-leben-gerettet-94630753.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94630753/45180656-mag-curse-1MTOcv5m75a7.jpg",
-      "image_title": "Rapper Curse: „Meditation hat mir ein bisschen das Leben gerettet“"
-    },
-    {
-      "title": "Großbritannien treibt nächste Anhebung des Rentenalters voran – viel früher als …",
-      "teaser": "Senioren sollen länger arbeiten",
-      "url": "https://www.fr.de/panorama/grossbritannien-prueft-vorverlegung-der-rente-ab-68-auf-2037-zr-94630736.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/08/94630736/45177431-ein-rentner-geht-mit-einer-schaufel-an-einem-bahnhofsgleis-entlang-2cL39Dupcsa7.jpg",
-      "image_title": "Großbritannien treibt nächste Anhebung des Rentenalters voran – viel früher als geplant"
-    },
-    {
-      "title": "Siegmund-Wahl in Sachsen-Anhalt: Geschichtslehrerverband warnt vor Unterricht wie in …",
-      "teaser": "Neue Landesregierung",
-      "url": "https://www.fr.de/panorama/siegmund-wahl-in-sachsen-anhalt-geschichtslehrerverband-warnt-vor-unterricht-wie-in-russland-zr-94630733.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94630733/45177978-er-ist-jetzt-ministerpraesident-von-sachsen-anhalt-afd-politiker-ulrich-siegmund-2CiGdgkjauSG.jpg",
-      "image_title": "Siegmund-Wahl in Sachsen-Anhalt: Geschichtslehrerverband warnt vor Unterricht wie in Russland"
-    },
-    {
-      "title": "TIME kürt Bad Bunny zur „Ikone des Jahres“: Superstar plant Auszeit",
-      "teaser": "„Icon of the Year“",
-      "url": "https://www.fr.de/panorama/time-kuert-bad-bunny-zur-ikone-des-jahres-superstar-plant-auszeit-zr-94630719.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94630719/43042810-bad-bunny-schrieb-als-erster-spanischsprachiger-solo-headliner-geschichte-2DxaOfLhyHa7.jpg",
-      "image_title": "TIME kürt Bad Bunny zur „Ikone des Jahres“: Superstar plant Auszeit"
-    },
-    {
-      "title": "Arzt sah nur Stress: Monia (44) erfährt per App von Krebs – und kämpft um neues …",
-      "teaser": "Bauchspeicheldrüsenkrebs",
-      "url": "https://www.fr.de/panorama/bauchspeicheldruesenkrebs-monia-44-kaempft-um-us-wirkstoff-zr-94630401.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94630401/45184337-bauchspeicheldruesenkrebs-wird-haeufig-erst-in-einem-fortgeschrittenen-stadium-entdeckt-symbolbild-1Qa7.jpg",
-      "image_title": "Arzt sah nur Stress: Monia (44) erfährt per App von Krebs – und kämpft um neues 40.000-Euro-Medikament"
-    },
-    {
-      "title": "Nächste Wetter-Wende steht bevor – und nun gibt es sogar Chancen für weiße …",
-      "teaser": "Kolumne vom Meteorologen Dominik Jung",
-      "url": "https://www.fr.de/panorama/wetter-weisse-weihnachten-modelle-zeigen-in-gleiche-richtung-zr-94630175.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94630175/45182634-ein-auto-auf-einer-verschneiten-strasse-2rXmCB7idsSG.jpg",
-      "image_title": "Nächste Wetter-Wende steht bevor – und nun gibt es sogar Chancen für weiße Weihnachten"
-    },
-    {
-      "title": "Glättewarnung im gesamten Freistaat – wo nun starker Schneefall droht",
-      "teaser": "Alarmstufe Rot in Bayern",
-      "url": "https://www.fr.de/panorama/die-15-schoensten-bilder-vom-wintereinbruch-in-bayern-zr-94610584.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94629883/45195764-winterliche-verkehrslage-bei-schneefall-2Oa7.jpg",
-      "image_title": "Glättewarnung im gesamten Freistaat – wo nun starker Schneefall droht"
-    },
-    {
-      "title": "Video vom Pragser Wildsee entfacht Debatte: Was Urlauber hier tun, stößt vielen auf",
-      "teaser": "Südtiroler See ein Foto-Hotspot",
-      "url": "https://www.fr.de/panorama/verstossen-gegen-verbot-video-von-urlaubern-auf-pragser-wildsee-entfacht-debatte-zr-94631593.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94631593/45189127-der-pragser-wildsee-lockt-dass-sie-das-eis-eigentlich-nicht-betreten-duerfen-scheint-vielen-urlaubern-nicht-bekannt-2uQqay9jIha7.jpg",
-      "image_title": "Video vom Pragser Wildsee entfacht Debatte: Was Urlauber hier tun, stößt vielen auf"
-    },
-    {
-      "title": "Wetter-Chaos erfasst Deutschland: Erst Schnee – dann gibt es Dauerregen und …",
-      "teaser": "Eine Kolumne von Dominik Jung",
-      "url": "https://www.fr.de/panorama/wetter-chaos-erst-schnee-dann-dauerregen-und-hochwasser-gefahr-zr-94631526.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94631526/45186730-schneetreiben-in-den-mittelgebirgen-3sa7.jpg",
-      "image_title": "Wetter-Chaos erfasst Deutschland: Erst Schnee – dann gibt es Dauerregen und Hochwasser-Gefahr"
-    },
-    {
-      "title": "Unglaubliche Kälte: Hier trotzen Menschen bis zu minus 55 Grad im Schnitt",
-      "teaser": "15 frostige Extreme weltweit",
-      "url": "https://www.fr.de/panorama/kaelteste-orte-der-welt-15-orte-mit-extremen-minusgraden-zr-94618539.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/01/94618539/45090185-thermometer-vor-einer-schneelandschaft-1hQI.jpg",
-      "image_title": "Unglaubliche Kälte: Hier trotzen Menschen bis zu minus 55 Grad im Schnitt"
-    },
-    {
-      "title": "Schnee in Deutschland, Österreich und der Schweiz – so weiß ist es von den Alpen bis ins Flachland",
-      "teaser": "Wintereinbruch",
-      "url": "https://www.fr.de/panorama/wintereinbruch-schnee-in-deutschland-oesterreich-und-der-schweiz-zr-94612284.html",
-      "image_url": "https://www.fr.de/bilder/2026/11/27/94612284/45038296-winter-in-der-schweiz-grossvater-und-enkel-sind-mit-einem-schlitten-im-schnee-unterwegs-3d6n5XHGfSQI.jpg",
-      "image_title": "Schnee in Deutschland, Österreich und der Schweiz – so weiß ist es von den Alpen bis ins Flachland"
-    }
-  ]
+  "articles": []
 }

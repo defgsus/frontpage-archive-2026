@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T04:44:49",
+  "timestamp": "2026-12-10T20:23:03",
   "url": "https://www.fr.de/meinung/",
   "response": {
     "status": 200
@@ -7,8 +7,56 @@
   "scripts": [
     {
       "type": null,
-      "src": "https://www.fr.de/fdn/bootstrap/",
+      "src": "https://cdn.opencmp.net/tcf-v2/cmp-stub-latest.js",
+      "id": "open-cmp-stub",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdntrf.com/trfAdSetup.js",
+      "id": "trfAdSetup",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://tomb.lovingplant.biz/dt9/nq4p6/k56rt/9H_gZvf-10c7922e.js",
       "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/HeaderElement.astro_astro_type_script_index_0_lang.COzanALT.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/MainNavigation.astro_astro_type_script_index_0_lang.8WZUBJAm.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/HeaderDoubleGum.astro_astro_type_script_index_0_lang.D3cfIcbC.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/WebShareButton.astro_astro_type_script_index_0_lang.B9qVlBMn.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://idcdn.de/fdn/bootstrap/",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.fr.de/sso/static/login/common/js/id-userid-sso.min-9b653b3f15957b8dab1c3e9e38333796.js",
+      "id": "iduidjs-ssowidget",
       "text": null
     },
     {
@@ -24,33 +72,9 @@
       "text": null
     },
     {
-      "type": "text/javascript",
-      "src": "https://cdn.opencmp.net/tcf-v2/cmp-stub-latest.js",
-      "id": "open-cmp-stub",
-      "text": null
-    },
-    {
-      "type": "text/javascript",
-      "src": "https://cdntrf.com/trfAdSetup.js",
-      "id": "trfAdSetup",
-      "text": null
-    },
-    {
       "type": "text/plain",
-      "src": "https://www.fr.de/static/external/idbraze/id.braze.min.js?v=627",
+      "src": "https://idcdn.de/static/external/idbraze/id.braze.min.js?v=1",
       "id": "idBrazeSetup",
-      "text": null
-    },
-    {
-      "type": "text/javascript",
-      "src": "https://widgets.teads-xo.com/outbrain.js",
-      "id": null,
-      "text": null
-    },
-    {
-      "type": "text/javascript",
-      "src": "https://www.fr.de/sso/static/login/common/js/id-userid-sso.min-9b653b3f15957b8dab1c3e9e38333796.js",
-      "id": "iduidjs-ssowidget",
       "text": null
     },
     {
@@ -60,227 +84,5 @@
       "text": null
     }
   ],
-  "articles": [
-    {
-      "title": "Hitlerjungen in der Staatskanzlei",
-      "teaser": "Kolumne",
-      "url": "https://www.fr.de/meinung/kolumnen/chef-der-staatskanzlei-war-laut-mdr-fuehrungsfigur-einer-verbotenen-neonazi-jugendorganisation-94631177.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94631177/45189267-archiv-26-02-2020-thueringen-apolda-friedrich-merz-ehemaliger-vorsitzender-der-cdu-csu-fraktion-im-bundestag-und-mike-mohring-damaliger-1lWTv6i04SSG.jpg",
-      "image_title": "Hitlerjungen in der Staatskanzlei"
-    },
-    {
-      "title": "„Wir müssen reden“ – aber glaubt noch jemand daran, dass es hilft?",
-      "teaser": "Sprache und Spektakel",
-      "url": "https://www.fr.de/meinung/kolumnen/wir-muessen-reden-aber-glaubt-noch-jemand-daran-dass-es-hilft-94629761.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/08/94629761/45170025-im-bild-eine-staumauer-mit-rot-leuchtenden-brueckenteilen-steinchen-ins-wasser-oder-rote-linien-wahren-ein-wort-gibt-das-andere-und-neben-dem-gesagten-2ktCD5FonbVI.jpg",
-      "image_title": "„Wir müssen reden“ – aber glaubt noch jemand daran, dass es hilft?"
-    },
-    {
-      "title": "Weniger Kinder, weniger Geld: Schwarz-Rot kürzt bei frühkindlicher Bildung statt mehr Qualität zu ermöglichen",
-      "teaser": "Frühkindliche Bildung",
-      "url": "https://www.fr.de/meinung/kommentare/weniger-kinder-weniger-geld-schwarz-rot-kuerzt-bei-fruehkindlicher-bildung-94629420.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/08/94629420/45179155-archiv-04-12-2026-nordrhein-westfalen-bonn-bundesfamilienministerin-karin-prien-cdu-beantwortet-beim-kinder-und-jugendgipfel-im-plenarsaal-des-alten-25n1EbZZ1aVI.jpg",
-      "image_title": "Weniger Kinder, weniger Geld: Schwarz-Rot kürzt bei frühkindlicher Bildung statt mehr Qualität zu ermöglichen"
-    },
-    {
-      "title": "Siegmund wird Ministerpräsident: Feueralarm für die Demokratie",
-      "teaser": "Wahl in Sachsen-Anhalt",
-      "url": "https://www.fr.de/meinung/kommentare/afd-mann-siegmund-wird-ministerpraesident-ein-einschnitt-fuer-die-demokratie-94628998.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/08/94628998/45175587-newly-elected-saxony-anhalt-state-premier-ulrich-siegmund-of-the-far-right-alternative-for-germany-afd-party-is-congratulated-by-the-co-leaders-of-the-3WQI.jpg",
-      "image_title": "Siegmund wird Ministerpräsident: Feueralarm für die Demokratie"
-    },
-    {
-      "title": "Syrien droht zu scheitern – und Europa schaut weg",
-      "teaser": "FR-Leitartikel",
-      "url": "https://www.fr.de/meinung/kommentare/syrien-droht-zu-scheitern-und-europa-schaut-weg-94627313.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/07/94627313/45161033-eine-luftaufnahme-des-dorfes-atmeh-in-dem-sich-das-groesste-lager-fuer-syrische-vertriebene-nahe-der-syrisch-tuerkischen-grenze-befindet-die-bewohner-2uQIjHSgb8QI.jpg",
-      "image_title": "Syrien droht zu scheitern – und Europa schaut weg"
-    },
-    {
-      "title": "Kolumne Franka",
-      "url": "https://www.fr.de/meinung/kolumnen/kolumne-franka-94628423.html"
-    },
-    {
-      "title": "Grüne öffnen sich zur Mitte – doch die Führungsfrage bleibt ihre Achillesferse",
-      "teaser": "Kommentar",
-      "url": "https://www.fr.de/meinung/kommentare/gruene-oeffnen-sich-zur-mitte-doch-die-fuehrungsfrage-bleibt-ihre-achillesferse-94625297.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/06/94625297/45144578-06-12-2026-berlin-delegiere-halten-bei-der-schlussabstimmung-zur-ki-debatte-beim-bundesparteitag-der-bundesdelegiertenkonferenz-von-buendnis-90-die-2fa7.jpg",
-      "image_title": "Grüne öffnen sich zur Mitte – doch die Führungsfrage bleibt ihre Achillesferse"
-    },
-    {
-      "title": "Sexkauf-Verbot als einfache Lösung? Das Nordische Modell zur Prostitution ist …",
-      "teaser": "Verbotenes verschwindet nicht",
-      "url": "https://www.fr.de/meinung/kommentare/in-der-prostitutionspolitik-braucht-es-keine-kehrtwende-aber-das-geltende-gesetz-sollte-nachgebessert-werden-der-fr-leitartikel-94625273.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/06/94625273/45053022-die-rot-beleuchtete-hausfassade-weisst-auf-koerpernahe-dienstleistungen-hin-das-bahnhofsviertel-gilt-auch-als-problemviertel-es-hat-diesen-ruf-38bb6pTDnNSG.jpg",
-      "image_title": "Sexkauf-Verbot als einfache Lösung? Das Nordische Modell zur Prostitution ist keineswegs ein Erfolg"
-    },
-    {
-      "title": "Mercedes investiert sieben Milliarden – doch die Beschäftigten zahlen den Preis",
-      "teaser": "Kommentar",
-      "url": "https://www.fr.de/meinung/kommentare/mercedes-investiert-milliarden-doch-die-beschaeftigten-zahlen-den-preis-94625238.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/06/94625238/45143042-archiv-30-04-2026-baden-wuerttemberg-sindelfingen-karosserien-fuer-mercedes-benz-fahrzeuge-der-luxusklasse-werden-im-werk-sindelfingen-in-der-factory-23VI.jpg",
-      "image_title": "Mercedes investiert sieben Milliarden – doch die Beschäftigten zahlen den Preis"
-    },
-    {
-      "title": "Im Landtag von Magdeburg droht eine Katastrophe für die Demokratie – CDU und BSW in der Verantwortung",
-      "teaser": "Wahl in Sachsen-Anhalt",
-      "url": "https://www.fr.de/meinung/kommentare/ministerpraesidentenwahl-in-sachsen-anhalt-afd-kandidat-koennte-siegen-94623603.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/04/94623603/45109808-ulrich-siegmund-afd-und-sven-schulze-cdu-sitzen-im-plenarsaal-des-landtags-von-sachsen-anhalt-2QafVT3rTSVI.jpg",
-      "image_title": "Im Landtag von Magdeburg droht eine Katastrophe für die Demokratie – CDU und BSW in der Verantwortung"
-    },
-    {
-      "title": "Spanien vor dem Rechtsruck: Europas letzter Gegenpol verliert an Gewicht",
-      "teaser": "FR-Leitartikel",
-      "url": "https://www.fr.de/meinung/kommentare/nicht-nur-spaniens-migrationspolitik-war-wenigstens-teilweise-ein-lichtblick-fuer-europa-der-fr-leitartikel-94622819.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/04/94622819/45105408-dpatopbilder-02-12-2026-spanien-barcelona-arbeiter-entfernen-ein-riesiges-plakat-mit-dem-konterfei-des-spanischen-ministerpraesidenten-sanchez-von-der-2pVI.jpg",
-      "image_title": "Spanien vor dem Rechtsruck: Europas letzter Gegenpol verliert an Gewicht"
-    },
-    {
-      "title": "Ramm-Satelliten und Weltraumkrieg: Warum die Bundeswehr jetzt reagieren muss",
-      "teaser": "Bundeswehr im All",
-      "url": "https://www.fr.de/meinung/kommentare/ramm-satelliten-und-weltraumkrieg-warum-die-bundeswehr-jetzt-reagieren-muss-94621238.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/03/94621238/45114533-boris-pistorius-spd-auf-dem-bdi-weltraumkongress-2o0exeR30rVI.jpg",
-      "image_title": "Ramm-Satelliten und Weltraumkrieg: Warum die Bundeswehr jetzt reagieren muss"
-    },
-    {
-      "title": "EZB-Präsident de Cos erbt Frankreich als größten Problemfall der Eurozone",
-      "teaser": "Lagarde-Nachfolger",
-      "url": "https://www.fr.de/meinung/kommentare/ezb-praesident-de-cos-erbt-frankreich-als-groessten-problemfall-der-eurozone-94620178.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/03/94620178/44730881-pablo-hernandez-de-cos-2BfAanvTDFVI.jpg",
-      "image_title": "EZB-Präsident de Cos erbt Frankreich als größten Problemfall der Eurozone"
-    },
-    {
-      "title": "US-Senat: Warum Mehrheitsführer Schumer nur ein Übergangskandidat ist",
-      "teaser": "Kommentar",
-      "url": "https://www.fr.de/meinung/kommentare/schumer-tritt-nach-kampfabstimmung-gemeinsam-mit-rivalen-van-hollen-auf-94618911.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/02/94618911/45098425-chuck-schumer-geht-seinen-weg-2okrW4whapVI.jpg",
-      "image_title": "US-Senat: Warum Mehrheitsführer Schumer nur ein Übergangskandidat ist"
-    },
-    {
-      "title": "Wir müssen den Kampf um Jobs nach Berlin tragen",
-      "teaser": "Gastbeitrag",
-      "url": "https://www.fr.de/meinung/gastbeitraege/bosch-schliesst-werk-in-waiblingen-linken-chef-holt-560-betroffene-in-den-bundestag-94618471.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/02/94618471/45093600-luigi-pantisano-ist-mitglied-des-deutschen-bundestages-und-co-vorsitzender-der-partei-die-linke-1VI.jpg",
-      "image_title": "Wir müssen den Kampf um Jobs nach Berlin tragen"
-    },
-    {
-      "title": "Regierungskontakte zu den Taliban stärken deren Legitimität",
-      "teaser": "Taliban in Deutschland",
-      "url": "https://www.fr.de/meinung/gastbeitraege/taliban-nutzen-berliner-abschiebekontakte-als-beweis-ihrer-legitimitaet-94617302.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/01/94617302/43457899-abschiebung-per-flugzeug-2uQIjHSg9TVI.jpg",
-      "image_title": "Regierungskontakte zu den Taliban stärken deren Legitimität"
-    },
-    {
-      "title": "Völkermord an den Rohingya: Das Ende der Untätigkeit",
-      "teaser": "Gastbeitrag",
-      "url": "https://www.fr.de/meinung/gastbeitraege/igh-spricht-myanmar-schuldig-erstmals-verurteilt-nach-voelkermordkonvention-94613357.html",
-      "image_url": "https://www.fr.de/bilder/2026/11/29/94613357/45049858-topshot-rohingya-refugees-wait-for-the-arrival-of-un-general-assembly-president-khalilur-rahman-in-at-camp-in-bangladesh-cox-bazar-on-november-20-2026-VVI.jpg",
-      "image_title": "Völkermord an den Rohingya: Das Ende der Untätigkeit"
-    },
-    {
-      "title": "Ein ziemlich dunkler Freitag: Das steckt hinter der Aktienkurs-Talfahrt",
-      "teaser": "Nvidia-Aktie im Taumel",
-      "url": "https://www.fr.de/meinung/gastbeitraege/ein-ziemlich-dunkler-freitag-das-steckt-hinter-der-aktienkurs-talfahrt-94605937.html",
-      "image_url": "https://www.fr.de/bilder/2026/11/24/94605937/44992794-menschen-arbeiten-auf-dem-parkett-der-new-yorker-boerse-zu-dpa-us-boersen-auf-talfahrt-3kwgKpqW3hVI.jpg",
-      "image_title": "Ein ziemlich dunkler Freitag: Das steckt hinter der Aktienkurs-Talfahrt"
-    },
-    {
-      "title": "AfD kapert den Beutelsbacher Konsens – und Lehrkräfte zahlen den Preis",
-      "teaser": "Gastbeitrag",
-      "url": "https://www.fr.de/meinung/gastbeitraege/afd-kapert-den-beutelsbacher-konsens-und-lehrkraefte-zahlen-den-preis-94599603.html",
-      "image_url": "https://www.fr.de/bilder/2026/11/20/94599603/44869190-demonstranten-mit-banner-bildung-braucht-demokratie-braucht-bildung-waehrend-einer-protestaktion-unter-dem-motto-bildung-braucht-demokratie-braucht-3sVI.jpg",
-      "image_title": "AfD kapert den Beutelsbacher Konsens – und Lehrkräfte zahlen den Preis"
-    },
-    {
-      "title": "KI im Kinderzimmer: Warum Schutz allein nicht reicht",
-      "teaser": "KI und Kinderrechte",
-      "url": "https://www.fr.de/meinung/gastbeitraege/ki-im-kinderzimmer-warum-schutz-allein-nicht-reicht-94598805.html",
-      "image_url": "https://www.fr.de/bilder/2026/11/19/94598805/44936819-handy-in-der-schule-2FVI.jpg",
-      "image_title": "KI im Kinderzimmer: Warum Schutz allein nicht reicht"
-    },
-    {
-      "title": "Nett zu sein bedarf es wenig",
-      "teaser": "Freundlichkeit im Alltag",
-      "url": "https://www.fr.de/meinung/kolumnen/aber-es-macht-so-viel-mit-menschen-einander-freundlich-zu-begegnen-die-fr-kolumne-94625265.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/06/94625265/45139254-stern-der-chemnitzer-initiative-stern-2Alp1gZ8iQVI.jpg",
-      "image_title": "Nett zu sein bedarf es wenig"
-    },
-    {
-      "title": "KI und die Sprache der Tiere: Ein Ruf, der Leben retten kann",
-      "teaser": "Kolumne",
-      "url": "https://www.fr.de/meinung/kolumnen/mit-tieren-sprechen-ist-ein-alter-traum-des-menschen-ki-bietet-da-moeglichkeiten-die-fr-kolumne-94622837.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/04/94622837/45113964-themenfotos-frankfurter-flughafen-2WVI.jpg",
-      "image_title": "KI und die Sprache der Tiere: Ein Ruf, der Leben retten kann"
-    },
-    {
-      "title": "Russische Attacken auf Botschaften in Kiew: Alle Mittel ausschöpfen",
-      "teaser": "FR-Leitartikel",
-      "url": "https://www.fr.de/meinung/kolumnen/es-reicht-nicht-wenn-die-europaeer-russische-attacken-auf-botschaften-in-kiew-verurteilen-der-fr-leitartikel-94621587.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/03/94621587/45118656-unmittelbar-vor-der-deutschen-botschaft-stuerzte-eine-russische-drohne-ab-eine-russische-drohne-ist-waehrend-eines-angriffs-auf-die-ukrainische-2uQIjHSgbKVI.jpg",
-      "image_title": "Russische Attacken auf Botschaften in Kiew: Alle Mittel ausschöpfen"
-    },
-    {
-      "title": "Eine Minute weniger duschen für sechs Stunden mehr Freiheit pro Jahr – warum noch warten?",
-      "teaser": "Kolumne",
-      "url": "https://www.fr.de/meinung/kolumnen/warum-unter-unseren-moeglichkeiten-bleiben-nur-weil-andere-sich-an-ihren-besitz-klammern-die-fr-kolumne-94620823.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/03/94620823/45110396-duschkopf-mit-wasserstrahl-moderne-duschbrause-mit-wasserstrahl-vor-blauem-hintergrund-vVI.jpg",
-      "image_title": "Eine Minute weniger duschen für sechs Stunden mehr Freiheit pro Jahr – warum noch warten?"
-    },
-    {
-      "title": "Lassen Sie mich ran, ich bin Arzt!",
-      "teaser": "Satire auf Kosten der Medizin",
-      "url": "https://www.fr.de/meinung/kolumnen/in-hausaerztlichen-praxen-schlummert-potenzial-das-zum-wohle-aller-schleunigst-gehoben-werden-sollte-die-fr-kolumne-94619181.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/02/94619181/45093036-schwabmuenchen-bavaria-germany-march-17-2024-doctor-office-closed-for-vacation-notice-on-glass-entrance-door-2biwG7UoagVI.jpg",
-      "image_title": "Lassen Sie mich ran, ich bin Arzt!"
-    },
-    {
-      "title": "Das sogenannte neue Vietnam",
-      "teaser": "Gaza-Vietnam-Vergleich",
-      "url": "https://www.fr.de/meinung/kolumnen/gaza-ist-das-neue-vietnam-der-satz-stammt-von-einem-antisemiten-94617916.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/01/94617916/45072387-eine-mauer-in-turin-italien-oktober-2025-VVI.jpg",
-      "image_title": "Das sogenannte neue Vietnam"
-    },
-    {
-      "title": "Abschieben ist die falsche Antwort auf Obdachlosigkeit",
-      "teaser": "Kommentar",
-      "url": "https://www.fr.de/meinung/kommentare/hamburger-innensenator-will-obdachlose-abschieben-ein-kommentar-94619344.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/02/94619344/45102445-archiv-14-01-2025-hessen-frankfurt-main-ein-mitarbeiter-des-kaeltebusses-naehert-sich-dem-obdachlosen-tessema-der-sich-unter-mehreren-lagen-decken-auf-45a7.jpg",
-      "image_title": "Abschieben ist die falsche Antwort auf Obdachlosigkeit"
-    },
-    {
-      "title": "Die Nato darf gegen Russland nicht nur reagieren",
-      "teaser": "Hybrider Krieg",
-      "url": "https://www.fr.de/meinung/kommentare/nato-soll-bei-drohnenangriffen-zurueckschlagen-aber-wie-weit-darf-sie-gehen-94617912.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/01/94617912/45089854-baiba-braze-reihe-aussenministerin-von-lettland-marco-rubio-aussenminister-der-vereinigten-staaten-von-amerika-begruessen-sich-neben-alexandra-1nPHDHafK0a7.jpg",
-      "image_title": "Die Nato darf gegen Russland nicht nur reagieren"
-    },
-    {
-      "title": "Negatives Narrativ",
-      "teaser": "Kommentar",
-      "url": "https://www.fr.de/meinung/kommentare/polizeigewerkschaft-fordert-medien-auf-idiotentreff-totzuschweigen-94617771.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/01/94617771/41477927-stefan-behr-1RSG.jpg",
-      "image_title": "Negatives Narrativ"
-    },
-    {
-      "title": "Siegmund wird Ministerpräsident: Feueralarm für die Demokratie",
-      "teaser": "AfD in Sachsen-Anhalt",
-      "url": "https://www.fr.de/meinung/kommentare/siegmund-wird-ministerpraesident-ein-einschnitt-fuer-die-demokratie-94628878.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/08/94628878/45174374-08-12-2026-sachsen-anhalt-magdeburg-die-afd-bundessprecher-alice-weidel-und-tino-chrupalla-gratulieren-ulrich-siegmund-afd-neu-gewaehlter-1fa7.jpg",
-      "image_title": "Siegmund wird Ministerpräsident: Feueralarm für die Demokratie"
-    },
-    {
-      "title": "Die SPD hat einiges herausgeholt – aber reicht das für 80 Prozent Ökostrom bis 2030?",
-      "teaser": "Leitartikel zu Klimapolitik",
-      "url": "https://www.fr.de/meinung/kommentare/spd-lockert-reiche-bremsen-reicht-das-fuer-80-prozent-oekostrom-bis-2030-94617735.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/01/94617735/44873250-archiv-zum-themendienst-bericht-von-uwe-roth-vom-14-mai-2018-im-schnitt-wird-rund-ein-drittel-des-stroms-der-photovoltaikanlage-auf-dem-hausdach-auch-2w1H8OBViVa7.jpg",
-      "image_title": "Die SPD hat einiges herausgeholt – aber reicht das für 80 Prozent Ökostrom bis 2030?"
-    },
-    {
-      "title": "Es fehlen Visionen: Ford-Aus in Köln ist eine Warnung an VW",
-      "teaser": "Kommentar",
-      "url": "https://www.fr.de/meinung/kommentare/ford-vw-volkswagen-auto-produktion-in-koeln-ein-300-jobs-fallen-weg-94617442.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/01/94617442/45088159-koelner-ford-werke-1jD692MrRya7.jpg",
-      "image_title": "Es fehlen Visionen: Ford-Aus in Köln ist eine Warnung an VW"
-    }
-  ]
+  "articles": []
 }

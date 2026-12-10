@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T04:44:51",
+  "timestamp": "2026-12-10T20:23:04",
   "url": "https://www.fr.de/frankfurt/",
   "response": {
     "status": 200
@@ -7,8 +7,56 @@
   "scripts": [
     {
       "type": null,
-      "src": "https://www.fr.de/fdn/bootstrap/",
+      "src": "https://cdn.opencmp.net/tcf-v2/cmp-stub-latest.js",
+      "id": "open-cmp-stub",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdntrf.com/trfAdSetup.js",
+      "id": "trfAdSetup",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://tomb.lovingplant.biz/dt9/nq4p6/k56rt/9H_gZvf-10c7922e.js",
       "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/HeaderElement.astro_astro_type_script_index_0_lang.COzanALT.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/MainNavigation.astro_astro_type_script_index_0_lang.8WZUBJAm.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/HeaderDoubleGum.astro_astro_type_script_index_0_lang.D3cfIcbC.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/WebShareButton.astro_astro_type_script_index_0_lang.B9qVlBMn.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://idcdn.de/fdn/bootstrap/",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.fr.de/sso/static/login/common/js/id-userid-sso.min-9b653b3f15957b8dab1c3e9e38333796.js",
+      "id": "iduidjs-ssowidget",
       "text": null
     },
     {
@@ -24,33 +72,9 @@
       "text": null
     },
     {
-      "type": "text/javascript",
-      "src": "https://cdn.opencmp.net/tcf-v2/cmp-stub-latest.js",
-      "id": "open-cmp-stub",
-      "text": null
-    },
-    {
-      "type": "text/javascript",
-      "src": "https://cdntrf.com/trfAdSetup.js",
-      "id": "trfAdSetup",
-      "text": null
-    },
-    {
       "type": "text/plain",
-      "src": "https://www.fr.de/static/external/idbraze/id.braze.min.js?v=627",
+      "src": "https://idcdn.de/static/external/idbraze/id.braze.min.js?v=1",
       "id": "idBrazeSetup",
-      "text": null
-    },
-    {
-      "type": "text/javascript",
-      "src": "https://widgets.teads-xo.com/outbrain.js",
-      "id": null,
-      "text": null
-    },
-    {
-      "type": "text/javascript",
-      "src": "https://www.fr.de/sso/static/login/common/js/id-userid-sso.min-9b653b3f15957b8dab1c3e9e38333796.js",
-      "id": "iduidjs-ssowidget",
       "text": null
     },
     {
@@ -60,173 +84,5 @@
       "text": null
     }
   ],
-  "articles": [
-    {
-      "title": "Die meistgelesenen Nachrichten des Tages aus unserer Region",
-      "teaser": "Tagesüberblick",
-      "url": "https://www.fr.de/frankfurt/meistgelesene-nachrichten-des-tages-aus-frankfurt-und-region-94631130.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94631130/45193163-der-taegliche-ueberblick-das-wichtigste-aus-frankfurt-und-der-region-3eRG.jpg",
-      "image_title": "Die meistgelesenen Nachrichten des Tages aus unserer Region"
-    },
-    {
-      "title": "Frankfurts Schulden wachsen bis 2030 auf 6,3 Milliarden Euro",
-      "teaser": "Frankfurter Haushalt",
-      "url": "https://www.fr.de/frankfurt/frankfurts-schulden-wachsen-bis-2030-auf-milliarden-euro-94629182.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/08/94629182/44756876-frankfurt-05-11-2026-baustelle-fuer-den-u5-tunnel-17-meter-unter-dem-gueterplatz-entsteht-die-station-gueterplatz-tunnelstrecke-richtung-platz-der-18VI.jpg",
-      "image_title": "Frankfurts Schulden wachsen bis 2030 auf 6,3 Milliarden Euro"
-    },
-    {
-      "title": "Messerangriff in Frankfurt: Mehrere Verletzte nach Streit an der Galluswarte",
-      "teaser": "Trinkhalle",
-      "url": "https://www.fr.de/frankfurt/messerstecherei-in-frankfurt-einsatz-bildern-polizei-galluswarte-zr-94630197.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94630202/45183775-in-der-nacht-zu-mittwoch-ist-es-an-der-frankfurter-galluswarte-zu-einem-messerangriff-gekommen-3hPI.jpg",
-      "image_title": "Messerangriff in Frankfurt: Mehrere Verletzte nach Streit an der Galluswarte"
-    },
-    {
-      "title": "200 Pakete am Tag: Frankfurter Postler arbeitet bis zu 10 Stunden durch",
-      "teaser": "Paketzusteller im Westend",
-      "url": "https://www.fr.de/frankfurt/westend-ort904351/200-pakete-am-tag-frankfurter-postler-arbeitet-bis-zu-10-stunden-durch-94631426.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94631426/45184484-erol-yilmaz-ist-seit-rund-30-jahren-paketzusteller-in-frankfurt-1iUNNj59ncVI.jpg",
-      "image_title": "200 Pakete am Tag: Frankfurter Postler arbeitet bis zu 10 Stunden durch"
-    },
-    {
-      "title": "Streik an Goethe-Uni geht weiter",
-      "teaser": "Kürzungspläne",
-      "url": "https://www.fr.de/frankfurt/streik-an-goethe-uni-geht-weiter-94631316.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94631316/45191108-laut-gegen-die-kuerzungen-demo-von-gew-ver-di-no-cuts-im-anschluss-an-die-personalversammlung-der-mitarbeitenden-der-goethe-uni-vor-dem-casino-campus-2lSyuFXjykVI.jpg",
-      "image_title": "Streik an Goethe-Uni geht weiter"
-    },
-    {
-      "title": "Römerbriefe: Es weihnachtet schon sehr",
-      "teaser": "Römerbriefe",
-      "url": "https://www.fr.de/meinung/kolumnen/kolumne-roemerbriefe-frankfurt-sti1519160/roemerbriefe-es-weihnachtet-schon-sehr-94631268.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94631268/45193261-der-frankfurter-weihnachtsbaum-2026-fVI.jpg",
-      "image_title": "Römerbriefe: Es weihnachtet schon sehr"
-    },
-    {
-      "title": "Es ist kompliziert",
-      "teaser": "Löwesenf",
-      "url": "https://www.fr.de/politik/landtagswahl-hessen-ere855992/es-ist-kompliziert-94623481.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/04/94623481/45131561-30-11-2026-hessen-wiesbaden-300-soldaten-der-bundeswehr-beteiligen-sich-mit-fackeln-am-grossen-zapfenstreich-anlaesslich-des-80-jaehrigen-bestehens-1jtgnM1A1vVI.jpg",
-      "image_title": "Es ist kompliziert"
-    },
-    {
-      "title": "Römerbriefe: Die nächsten Türchen",
-      "teaser": "Römerbriefe",
-      "url": "https://www.fr.de/politik/spd-org26325/roemerbriefe-die-naechsten-tuerchen-94619650.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/02/94619650/45104088-einen-adventskalender-mit-schokolade-moegen-viele-zu-dpa-adventskalender-warum-sind-manche-so-schnell-ausverkauft-2YtI16zbQSVI.jpg",
-      "image_title": "Römerbriefe: Die nächsten Türchen"
-    },
-    {
-      "title": "Besser spät als nie",
-      "teaser": "Löwensenf",
-      "url": "https://www.fr.de/rhein-main/landespolitik/besser-spaet-als-nie-94612319.html",
-      "image_url": "https://www.fr.de/bilder/2026/11/27/94612319/44921410-delegationsreise-des-hessischen-landtags-nach-israel-22lk8BL3xtVI.jpg",
-      "image_title": "Besser spät als nie"
-    },
-    {
-      "title": "Pit Knorr noch einmal an der Nadel",
-      "teaser": "Neue Frankfurter Schule",
-      "url": "https://www.fr.de/frankfurt/pit-knorr-tritt-mit-87-noch-einmal-auf-vermutlich-zum-allerletzten-mal-94631243.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94631243/45191278-fuer-kul-pressefruehstueck-mit-pit-knorr-am-dezember-2026-11-00-uhr-in-der-lounge-des-caricatura-museum-frankfurt-anlass-ist-der-letzte-auftritt-pit-2RAxhc4Ugta7.jpg",
-      "image_title": "Pit Knorr noch einmal an der Nadel"
-    },
-    {
-      "title": "Frankfurter Kitas: Nur 44 von 802 beteiligen sich an Elternwahl",
-      "teaser": "Kita-Eltern in Frankfurt",
-      "url": "https://www.fr.de/frankfurt/nur-44-von-802-kitas-waehlten-mit-frankfurter-stadtelternvertretung-kaempft-um-gehoer-94631126.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94631126/45187873-vorstandswechsel-auf-dem-bild-von-links-nach-rechts-frau-ann-cathrin-flick-frau-vanessa-schmidt-frau-annika-blanke-dezernentin-sylvia-weber-herr-2weRMSekQva7.jpg",
-      "image_title": "Frankfurter Kitas: Nur 44 von 802 beteiligen sich an Elternwahl"
-    },
-    {
-      "title": "Lieferverzögerung bei T-Wagen: Zweite Citadis-Bahn kommt vor Weihnachten",
-      "teaser": "Straßenbahn Frankfurt",
-      "url": "https://www.fr.de/frankfurt/lieferverzoegerung-bei-wagen-zweite-citadis-bahn-kommt-vor-weihnachten-94630887.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94630887/39761646-ein-wagen-auf-dem-weg-durch-frankfurt-3buFZxpsTiSG.jpg",
-      "image_title": "Lieferverzögerung bei T-Wagen: Zweite Citadis-Bahn kommt vor Weihnachten"
-    },
-    {
-      "title": "Direktverbindung zum Flughafen Frankfurt: Neue Buslinie bringt Erleichterung für …",
-      "teaser": "ÖPNV",
-      "url": "https://www.fr.de/frankfurt/frankfurt-frankfurt-neue-buslinie-52-faehrt-direkt-zum-terminal-94629142.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/08/94629142/45171425-ein-linienbus-im-frankfurter-stadtverkehr-symbolbild-3Na7.jpg",
-      "image_title": "Direktverbindung zum Flughafen Frankfurt: Neue Buslinie bringt Erleichterung für Pendler"
-    },
-    {
-      "title": "Weihnachtsflieger müssen aufpassen: Auf diese Geschenk-Fallen achtet der Zoll",
-      "teaser": "Reisen ab Frankfurt",
-      "url": "https://www.fr.de/frankfurt/blick-ins-neue-terminal-futuristischer-neubau-am-flughafen-frankfurt-in-bildern-zr-94273567.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/08/94629593/45169795-bereich-fuer-anmeldepflichtige-waren-beim-zoll-am-flughafen-frankfurt-archivfoto-7a7.jpg",
-      "image_title": "Weihnachtsflieger müssen aufpassen: Auf diese Geschenk-Fallen achtet der Zoll"
-    },
-    {
-      "title": "Sport verlängert Krebspatienten das Leben – doch keine Kasse zahlt dafür",
-      "teaser": "Gesundheit",
-      "url": "https://www.fr.de/frankfurt/sport-verlaengert-krebspatienten-das-leben-doch-keine-kasse-zahlt-dafuer-94629670.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/08/94629670/44794016-frankfurt-04-11-2026-krankenhaus-nordwest-sport-und-dessen-bedeutung-in-der-krebstherapie-patientin-claudia-hannes-li-und-dr-med-katharina-graf-2HSG.jpg",
-      "image_title": "Sport verlängert Krebspatienten das Leben – doch keine Kasse zahlt dafür"
-    },
-    {
-      "title": "Hilfskräfte streiken: An der Goethe-Uni bleibt vieles liegen",
-      "teaser": "Hochschulproteste",
-      "url": "https://www.fr.de/frankfurt/westend-ort904351/150-streikende-kippen-leere-flaschen-vor-die-goethe-uni-frankfurt-94629653.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/08/94629653/45176328-foto-tagessatzfrankfurt-die-hochschulgewerkschaft-unter-bau-ruft-die-studentischen-beschaeftigten-der-goethe-universitaet-frankfurt-zu-warnstreik-auf-3za7.jpg",
-      "image_title": "Hilfskräfte streiken: An der Goethe-Uni bleibt vieles liegen"
-    },
-    {
-      "title": "Goethe-Uni Frankfurt streikt",
-      "teaser": "Hochschulproteste",
-      "url": "https://www.fr.de/frankfurt/goethe-uni-frankfurt-streikt-ein-viertel-des-mittelbaus-soll-stelle-verlieren-94629599.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/08/94629599/45176264-foto-tagessatzfrankfurt-die-hochschulgewerkschaft-unter-bau-ruft-die-studentischen-beschaeftigten-der-goethe-universitaet-frankfurt-zu-warnstreik-auf-3za7.jpg",
-      "image_title": "Goethe-Uni Frankfurt streikt"
-    },
-    {
-      "title": "Körperlich und seelisch verletzt: Betroffene weint im Frankfurter Ausschuss",
-      "teaser": "Gewalt in der Halloweennacht",
-      "url": "https://www.fr.de/frankfurt/koerperlich-und-seelisch-verletzt-betroffene-weint-im-frankfurter-ausschuss-94629580.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/08/94629580/45179893-frankfurt-01-11-2026-gen-demo-in-frankfurt-teil-goethestrasse-wird-mit-fensterschutz-sicher-gemacht-gegen-gewalt-und-vandalismus-bleichstrasse-Sa7.jpg",
-      "image_title": "Körperlich und seelisch verletzt: Betroffene weint im Frankfurter Ausschuss"
-    },
-    {
-      "title": "Explosion und Feuer in Frankfurter Wohnhaus – die Fotos des Einsatzes",
-      "url": "https://www.fr.de/frankfurt/explosion-und-feuer-in-frankfurter-wohnhaus-die-fotos-des-einsatzes-zr-94625804.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/07/94625804/45148693-in-einem-mehrfamilienhaus-in-frankfurt-goldstein-hat-es-am-sonntagmittag-im-keller-gebrannt-2Ca7.jpg",
-      "image_title": "Explosion und Feuer in Frankfurter Wohnhaus – die Fotos des Einsatzes"
-    },
-    {
-      "title": "Schwerer Unfall an Tramshaltestelle in Frankfurt – Person schwerstverletzt",
-      "teaser": "Fotostrecke",
-      "url": "https://www.fr.de/frankfurt/schwerer-unfall-an-tramshaltestelle-in-frankfurt-person-schwerstverletzt-zr-94615824.html",
-      "image_url": "https://www.fr.de/bilder/2026/11/30/94615824/45074066-an-der-haltestelle-ostendstrasse-ist-eine-person-von-einer-strassenbahn-erfasst-und-eingeklemmt-worden-die-person-konnte-von-der-feuerwehr-schnell-1ua7.jpg",
-      "image_title": "Schwerer Unfall an Tramshaltestelle in Frankfurt – Person schwerstverletzt"
-    },
-    {
-      "title": "Supermond leuchtet hell über Frankfurt – die besten Fotos aus der Nacht",
-      "teaser": "Himmelsphänomen",
-      "url": "https://www.fr.de/frankfurt/supermond-leuchtet-hell-ueber-frankfurt-die-besten-fotos-aus-der-nacht-zr-94606741.html",
-      "image_url": "https://www.fr.de/bilder/2026/11/25/94606741/44998618-der-november-vollmond-auch-bekannt-als-trauermond-nebelmond-oder-bibermond-erreichte-am-dienstag-um-1553-uhr-ueber-frankfurt-seine-volle-phase-2va7.jpg",
-      "image_title": "Supermond leuchtet hell über Frankfurt – die besten Fotos aus der Nacht"
-    },
-    {
-      "title": "Frankfurter Uniklinik baut für 18 Millionen Euro neues Virologie-Labor",
-      "teaser": "Neubau in Frankfurt",
-      "url": "https://www.fr.de/frankfurt/frankfurter-uniklinik-baut-fuer-18-millionen-euro-neues-virologie-labor-94629536.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/08/94629536/45158647-foto-tagessatzfrankfurt-neues-gebaeude-fuer-virenforschung-der-goethe-uni-spatenstich-mit-wissenschaftsminister-gremmels-sandhofstrasse-neben-haus-69-1wVI.jpg",
-      "image_title": "Frankfurter Uniklinik baut für 18 Millionen Euro neues Virologie-Labor"
-    },
-    {
-      "title": "Die meistgelesenen Nachrichten des Tages aus unserer Region",
-      "teaser": "Frankfurt & Region",
-      "url": "https://www.fr.de/frankfurt/meistgelesene-nachrichten-des-tages-aus-frankfurt-amp-hessen-94629280.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/08/94629280/45178091-der-taegliche-ueberblick-das-wichtigste-aus-frankfurt-und-der-region-1ZVI.jpg",
-      "image_title": "Die meistgelesenen Nachrichten des Tages aus unserer Region"
-    },
-    {
-      "title": "93 Prozent dafür: Volt setzt auf Dezernentin O'Sullivan",
-      "teaser": "Frankfurt",
-      "url": "https://www.fr.de/frankfurt/93-prozent-dafuer-volt-will-dezernentin-sullivan-wiederwaehlen-94629270.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/08/94629270/41884950-foto-tagessatzfrankfurt-kommunalwahl-2026-wahlabend-im-roemer-eileen-sullivan-voltfoto-aufgenommen-am-15-03-2026foto-rolf-oeser-2pVI.jpg",
-      "image_title": "93 Prozent dafür: Volt setzt auf Dezernentin O'Sullivan"
-    }
-  ]
+  "articles": []
 }

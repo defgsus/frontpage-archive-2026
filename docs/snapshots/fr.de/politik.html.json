@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T04:44:48",
+  "timestamp": "2026-12-10T20:23:03",
   "url": "https://www.fr.de/politik/",
   "response": {
     "status": 200
@@ -7,8 +7,56 @@
   "scripts": [
     {
       "type": null,
-      "src": "https://www.fr.de/fdn/bootstrap/",
+      "src": "https://cdn.opencmp.net/tcf-v2/cmp-stub-latest.js",
+      "id": "open-cmp-stub",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://cdntrf.com/trfAdSetup.js",
+      "id": "trfAdSetup",
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://tomb.lovingplant.biz/dt9/nq4p6/k56rt/9H_gZvf-10c7922e.js",
       "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/HeaderElement.astro_astro_type_script_index_0_lang.COzanALT.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/MainNavigation.astro_astro_type_script_index_0_lang.8WZUBJAm.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/HeaderDoubleGum.astro_astro_type_script_index_0_lang.D3cfIcbC.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": "module",
+      "src": "https://www.fr.de/y3static/WebShareButton.astro_astro_type_script_index_0_lang.B9qVlBMn.js",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://idcdn.de/fdn/bootstrap/",
+      "id": null,
+      "text": null
+    },
+    {
+      "type": null,
+      "src": "https://www.fr.de/sso/static/login/common/js/id-userid-sso.min-9b653b3f15957b8dab1c3e9e38333796.js",
+      "id": "iduidjs-ssowidget",
       "text": null
     },
     {
@@ -24,33 +72,9 @@
       "text": null
     },
     {
-      "type": "text/javascript",
-      "src": "https://cdn.opencmp.net/tcf-v2/cmp-stub-latest.js",
-      "id": "open-cmp-stub",
-      "text": null
-    },
-    {
-      "type": "text/javascript",
-      "src": "https://cdntrf.com/trfAdSetup.js",
-      "id": "trfAdSetup",
-      "text": null
-    },
-    {
       "type": "text/plain",
-      "src": "https://www.fr.de/static/external/idbraze/id.braze.min.js?v=627",
+      "src": "https://idcdn.de/static/external/idbraze/id.braze.min.js?v=1",
       "id": "idBrazeSetup",
-      "text": null
-    },
-    {
-      "type": "text/javascript",
-      "src": "https://widgets.teads-xo.com/outbrain.js",
-      "id": null,
-      "text": null
-    },
-    {
-      "type": "text/javascript",
-      "src": "https://www.fr.de/sso/static/login/common/js/id-userid-sso.min-9b653b3f15957b8dab1c3e9e38333796.js",
-      "id": "iduidjs-ssowidget",
       "text": null
     },
     {
@@ -60,104 +84,5 @@
       "text": null
     }
   ],
-  "articles": [
-    {
-      "title": "Putins Propaganda-Show zum Jahresende: Alle Infos zum Jahresrückblick aus Moskau",
-      "teaser": "„Direkter Draht“",
-      "url": "https://www.fr.de/politik/wladimir-putin-russland-praesident-politische-karriere-machthaber-bilder-fotostrecke-zr-91664759.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94631666/45190754-russlands-praesident-wladimir-putin-bei-einer-veranstaltung-in-moskau-wenige-tage-vor-dem-grossen-jahresrueckblick-mit-dem-kreml-chef-3BMWA9KcPLRG.jpg",
-      "image_title": "Putins Propaganda-Show zum Jahresende: Alle Infos zum Jahresrückblick aus Moskau"
-    },
-    {
-      "title": "Kriegsdienstverweigerung: Fast fünfmal so viele Anträge – 750 nehmen ihn zurück",
-      "teaser": "Bundeswehr",
-      "url": "https://www.fr.de/politik/kriegsdienstverweigerung-2026-rekord-nach-neuem-wehrdienst-zr-94631605.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94631605/45187438-rekrutinnen-und-rekruten-des-wachbataillons-der-bundeswehr-legen-ihren-diensteid-und-das-treuebekenntnis-vor-dem-abgeordnetenhaus-von-berlin-ab-1fVI.jpg",
-      "image_title": "Kriegsdienstverweigerung: Fast fünfmal so viele Anträge – 750 nehmen ihn zurück"
-    },
-    {
-      "title": "„Das wird die Strategie sein“: Experte warnt vor ersten AfD-Plänen in Sachsen-Anhalt …",
-      "teaser": "Frankfurter-Rundschau-Interview",
-      "url": "https://www.fr.de/politik/propagandamodus-experte-warnt-was-die-afd-in-sachsen-anhalt-jetzt-vorhat-zr-94631559.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94631559/45195658-ulrich-siegmund-ist-ministerpraesident-von-sachsen-anhalt-7PI.jpg",
-      "image_title": "„Das wird die Strategie sein“: Experte warnt vor ersten AfD-Plänen in Sachsen-Anhalt – und sieht Merz-Problem"
-    },
-    {
-      "title": "„Missbraucht den Holocaust“: AfD-Chef Chrupalla attackiert Michel Friedman",
-      "teaser": "Nach Siegmund-Wahl",
-      "url": "https://www.fr.de/politik/nach-siegmund-wahl-chrupalla-afd-geht-michel-friedman-an-94631483.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94631483/45194750-links-michel-friedman-publizist-und-philosoph-aufgenommen-vor-beginn-eines-dpa-interviews-rechts-tino-chrupalla-bundesvorsitzender-und-2ieduo1YIda7.jpg",
-      "image_title": "„Missbraucht den Holocaust“: AfD-Chef Chrupalla attackiert Michel Friedman"
-    },
-    {
-      "title": "Politologe über CDU: „Da sind persönliche Animositäten im Spiel“",
-      "teaser": "Streit in der CDU",
-      "url": "https://www.fr.de/politik/politologe-merz-machtwort-in-sachsen-anhalt-waere-realitaetsfremd-94631343.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94631343/45185834-eine-frau-haelt-ein-schild-mit-der-aufschrift-adenauer-wuerde-sich-schaemen-waehrend-einer-protestaktion-gegen-die-wahl-von-afd-spitzenkandidat-2uQIjHSg9oa7.jpg",
-      "image_title": "Politologe über CDU: „Da sind persönliche Animositäten im Spiel“"
-    },
-    {
-      "title": "Der Film „Das Gewicht der Welt“ zeigt, was Klimaforscher radikalisiert",
-      "teaser": "Medienkolumne Polopolis",
-      "url": "https://www.fr.de/politik/das-gewicht-der-welt-wenn-klimaforscher-aufhoeren-in-die-zukunft-zu-blicken-94631302.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94631302/44839066-florian-heinzen-ziob-regisseur-des-films-das-gewicht-der-welt-bei-der-preisverleihung-in-paris-44mE8z8LkfSG.jpg",
-      "image_title": "Der Film „Das Gewicht der Welt“ zeigt, was Klimaforscher radikalisiert"
-    },
-    {
-      "title": "Don Camillo und Peppone: Mehr als liebenswerte Streithähne",
-      "teaser": "Medienkolumne Polopolis",
-      "url": "https://www.fr.de/politik/don-camillo-und-peppone-zeigen-das-wahre-nachkriegsitalien-94631297.html",
-      "image_url": "https://www.fr.de/bilder/2026/08/28/94631297/43882213-italiens-harmonische-streithaehne-1Ra7.jpg",
-      "image_title": "Don Camillo und Peppone: Mehr als liebenswerte Streithähne"
-    },
-    {
-      "title": "Umstrittene Reform: Drei Monate kürzeres Referendariat und 20 Millionen Euro gespart",
-      "teaser": "Lehrerausbildung in Hessen",
-      "url": "https://www.fr.de/politik/hessen-kuerzt-referendariat-um-drei-monate-und-spart-fast-20-millionen-euro-94631015.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94631015/44315544-grundschule-19foX6tv1wa7.jpg",
-      "image_title": "Umstrittene Reform: Drei Monate kürzeres Referendariat und 20 Millionen Euro gespart"
-    },
-    {
-      "title": "Protest, Tumult und Ordnungsrufe: Aufgeheizte Regierungsbefragung nach AfD-Sieg",
-      "teaser": "Chaotische Regierungsbefragung",
-      "url": "https://www.fr.de/politik/merz-im-bundestag-fragen-zur-cdu-brandmauer-nach-afd-wahl-94630730.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94630730/45190571-kanzler-friedrich-merz-bei-der-regierungsbefragung-im-bundestag-2tbMnxXtSGSG.jpg",
-      "image_title": "Protest, Tumult und Ordnungsrufe: Aufgeheizte Regierungsbefragung nach AfD-Sieg"
-    },
-    {
-      "title": "Trotz Reiche-Kritik: Koalition nimmt Anpassungen am Energiepaket vor",
-      "teaser": "Kompromiss im Bundestag",
-      "url": "https://www.fr.de/politik/einigung-zur-eeg-reform-was-sich-bei-solar-und-wind-aendert-zr-94631628.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94631628/44820174-ministerin-reiche-25a7.jpg",
-      "image_title": "Trotz Reiche-Kritik: Koalition nimmt Anpassungen am Energiepaket vor"
-    },
-    {
-      "title": "KI außer Kontrolle? Höchste Zeit, gegen die Tech-Milliardäre auf die Barrikaden zu …",
-      "teaser": "Videokolumne „USA ungefiltert“",
-      "url": "https://www.fr.de/politik/ki-ausser-kontrolle-hoechste-zeit-gegen-die-tech-milliardaere-auf-die-barrikaden-zu-gehen-zr-94631612.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94631612/45190895-kolumnistin-sandra-navidi-neben-einem-foto-von-teilnehmern-einer-demo-gegen-ki-auswuechse-1Pa7.jpg",
-      "image_title": "KI außer Kontrolle? Höchste Zeit, gegen die Tech-Milliardäre auf die Barrikaden zu gehen"
-    },
-    {
-      "title": "„Wann werden unsere Jungs nicht mehr sterben?“: Viele Russen wollen von Putin …",
-      "teaser": "Vor TV-Fragerunde",
-      "url": "https://www.fr.de/politik/vor-tv-fragerunde-mit-putin-viele-russen-interessiert-vor-allem-ein-thema-zr-94630836.html",
-      "image_url": "https://www.fr.de/bilder/2026/12/09/94630836/45187692-vor-tv-fragerunde-mit-putin-viele-russen-interessiert-vor-allem-ein-thema-3na7.jpg",
-      "image_title": "„Wann werden unsere Jungs nicht mehr sterben?“: Viele Russen wollen von Putin Kriegsende wissen"
-    },
-    {
-      "title": "Werner-Holzer-Preis 2026 – die Bilder von der Preisverleihung",
-      "teaser": "Abend im Frankfurter Römer",
-      "url": "https://www.fr.de/politik/werner-holzer-preis-2026-die-bilder-von-der-preisverleihung-zr-94589951.html",
-      "image_url": "https://www.fr.de/bilder/2026/11/13/94589951/44864678-philipp-holzer-jennifer-wilton-michel-friedman-christian-seifert-und-thomas-kaspar-vor-dem-signet-des-werner-holzer-preises-2mQI.jpg",
-      "image_title": "Werner-Holzer-Preis 2026 – die Bilder von der Preisverleihung"
-    },
-    {
-      "title": "Donald Trumps Kabinett: Liste voller skandalöser Überraschungen",
-      "teaser": "Wer übernimmt welches Amt?",
-      "url": "https://www.fr.de/politik/trump-team-kabinett-weisses-haus-posten-familie-prominente-minister-donald-zr-93407596.html",
-      "image_url": "https://www.fr.de/bilder/2024/11/12/93407596/37483352-trump-kabinett-MQI.jpg",
-      "image_title": "Donald Trumps Kabinett: Liste voller skandalöser Überraschungen"
-    }
-  ]
+  "articles": []
 }
