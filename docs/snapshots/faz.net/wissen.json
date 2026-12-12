@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T10:41:20",
+  "timestamp": "2026-12-12T03:48:51",
   "url": "https://www.faz.net/aktuell/wissen/",
   "response": {
     "status": 200
@@ -38,9 +38,16 @@
   ],
   "articles": [
     {
+      "title": "Feinstaub und Stickoxide: Wie Deutschland bei der Luftreinheit zaudert",
+      "teaser": "Um die Gesundheit zu schützen, gelten in der EU von 2030 an neue Grenzwerte für Luftschadstoffe. Deutschland hätte sie am 11. Dezember beschließen müssen – und hat diese Frist verstreichen lassen.",
+      "url": "https://www.faz.net/aktuell/wissen/erde-klima/neue-grenzwerte-fuer-luftschadstoffe-deutschland-hinkt-hinterher-accg-201760270.html"
+    },
+    {
       "title": "FAZ+Seltene Erden: Schätze aus alten High-Tech-Magneten",
       "teaser": "Kein elektronisches Gerät, keine Windkraftanlage funktioniert heute ohne Seltene Erden. Fast alle diese Rohstoffe kommen aus China. Neue Recyclingverfahren könnten diese Abhängigkeit verringern.",
-      "url": "https://www.faz.net/aktuell/wissen/physik-mehr/magnete-mit-seltenen-erden-neue-recyclingverfahren-accg-201721438.html"
+      "url": "https://www.faz.net/aktuell/wissen/physik-mehr/magnete-mit-seltenen-erden-neue-recyclingverfahren-accg-201721438.html",
+      "image_url": "https://media0.faz.net/image/w1200/f03da2e66e86/w3000h1687x0y313/201012/431.0.52746479/ein-arbeiter-entnimmt-einer.webp",
+      "image_title": "Ein Arbeiter entnimmt einer alten Festplatte die magnetischen Teile."
     },
     {
       "title": "FAZ+Krebs: Warum Früherkennung nicht ausreicht",
@@ -59,7 +66,7 @@
       "title": "Mission zum Merkur: BepiColombo ist erfolgreich in zwei Sonden getrennt worden",
       "teaser": "Der europäische und japanische Teil der Merkurmission BepiColombo haben sich voneinander getrennt. Die beiden Orbiter werden nun den kleinsten und am wenigsten erforschen Planeten des Sonnensystems in verschiedenen Umlaufbahnen erkunden.",
       "url": "https://www.faz.net/aktuell/wissen/weltraum/bepicolombo-esa-und-jaxa-feiern-erfolgreiche-trennung-der-merkur-sonden-201763250.html",
-      "image_url": "https://media0.faz.net/image/w1200/8eed71e01987/w3840h2160x0y0/202612/8aed98d6-5740-4b87-8ba5-12ed078264e0/ganz-in-weiss-kuenstlerische.webp",
+      "image_url": "https://media0.faz.net/image/w1100/8eed71e01987/w3840h2160x0y0/202612/8aed98d6-5740-4b87-8ba5-12ed078264e0/ganz-in-weiss-kuenstlerische.webp",
       "image_title": "Ganz in Weiß: künstlerische Darstellung von BepiColombo vor dem Merkur"
     },
     {
@@ -75,13 +82,6 @@
       "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/maennergesundheit-vielfach-privilegiert-und-trotzdem-frueher-tot-accg-201677497.html",
       "image_url": "https://media0.faz.net/image/w1100/8e77d2aa0211/w5036h2833x0y0/202612/274e525e-9853-4fc5-ba5c-7f83aecc33cf/auch-starke-maenner-sollten.webp",
       "image_title": "Auch starke Männer sollten sich um ihre Gesundheit kümmern."
-    },
-    {
-      "title": "Verhaltensforschung: Tauben warnen sich mit einem Blick vor Gefahren",
-      "teaser": "Wie warnen Tiere einander vor Gefahren? Bei Tauben reicht schon ein Blick, zeigt eine neue Studie. Sogar während sie fressen sind die Vögel so gut geschützt.",
-      "url": "https://www.faz.net/aktuell/wissen/leben-gene/wie-tauben-sich-mit-einem-blick-vor-raubvoegeln-warnen-201758450.html",
-      "image_url": "https://media0.faz.net/image/w1100/8254d86af10d/w4000h2250x0y209/202507/43601.0.1148143070/taubenschlag-in-floersheim.webp",
-      "image_title": "Taubenschlag in Flörsheim."
     },
     {
       "title": "Wissenschaftliche Paper: Kopf runter, die Intelligenzwelle rollt",
@@ -154,6 +154,13 @@
       "image_title": "Ulf von Rauchhaupt"
     },
     {
+      "title": "Verhaltensforschung: Tauben warnen sich mit einem Blick vor Gefahren",
+      "teaser": "Wie warnen Tiere einander vor Gefahren? Bei Tauben reicht schon ein Blick, zeigt eine neue Studie. Sogar während sie fressen sind die Vögel so gut geschützt.",
+      "url": "https://www.faz.net/aktuell/wissen/leben-gene/wie-tauben-sich-mit-einem-blick-vor-raubvoegeln-warnen-201758450.html",
+      "image_url": "https://media0.faz.net/image/w880/8254d86af10d/w4000h2250x0y209/202507/43601.0.1148143070/taubenschlag-in-floersheim.webp",
+      "image_title": "Taubenschlag in Flörsheim."
+    },
+    {
       "title": "Ethikbericht: Neue Regeln für Embryonenforschung?",
       "teaser": "Im Vereinigten Königreich ist Forschung an Embryonen bis zu zwei Wochen nach der Befruchtung möglich. Ein hochkarätiges Ethikgremium spricht sich nun für eine Ausweitung auf 30 Tage aus.",
       "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/embryonenforschung-nuffield-council-empfiehlt-ausweitung-der-embryonenforschung-auf-30-tage-201756511.html",
@@ -161,16 +168,9 @@
       "image_title": "Menschlicher Embryo im sogenannten Morula-Stadium"
     },
     {
-      "title": "Studie: Klimawandel verlängert Trockenstress in deutschen Wäldern um 18 Tage",
-      "teaser": "Der Klimawandel verstärkt den Trockenstress in deutschen Wäldern. Eine Analyse aus dem Dürrejahr 2018 zeigt: Der Zeitraum verlängert sich, in dem den Bäumen in trockenen Jahren das Wasser fehlt.",
-      "url": "https://www.faz.net/aktuell/wissen/leben-gene/18-tage-mehr-trockenstress-fuer-deutsche-waelder-durch-klimawandel-accg-201758948.html",
-      "image_url": "https://media0.faz.net/image/w880/75717d68f73f/w3000h1687x0y312/202010/43601.0.277202508/abgestorbene-fichten-die.webp",
-      "image_title": "Abgestorbene Fichten: Die Fläche abgestorbener oder schwer geschädigter Waldstücke nimmt mit jeder Dürre zu."
-    },
-    {
       "title": "FAZ+Psychologie-Kolumne: Wie erkennt man eine dissoziale Persönlichkeitsstörung?",
       "teaser": "Bis zu zwei Prozent der Menschen haben eine dissoziale Persönlichkeitsstörung. Woran man sie erkennt – und was man machen sollte, wenn man mit ihnen zu tun hat.",
-      "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/wie-erkennt-man-eine-dissoziale-persoenlichkeitsstoerung-accg-201751196.html",
+      "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/dissoziale-persoenlichkeitsstoerung-woran-man-sie-erkennt-und-was-zu-tun-ist-accg-201751196.html",
       "image_url": "https://media0.faz.net/image/w1200/0b969b2eec02/w3068h1726x0y0/202612/e7cd080a-30e2-4753-a7ae-8ee5e35300fd/schauspieler-kevin-spacey-als.webp",
       "image_title": "Schauspieler Kevin Spacey als US-Präsident Frank Underwood in der US-Serie \"House of Cards\"."
     },
@@ -198,7 +198,7 @@
     {
       "title": "FAZ+Psychologie-Kolumne: Wie erkennt man eine dissoziale Persönlichkeitsstörung?",
       "teaser": "Bis zu zwei Prozent der Menschen haben eine dissoziale Persönlichkeitsstörung. Woran man sie erkennt – und was man machen sollte, wenn man mit ihnen zu tun hat.",
-      "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/wie-erkennt-man-eine-dissoziale-persoenlichkeitsstoerung-accg-201751196.html",
+      "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/dissoziale-persoenlichkeitsstoerung-woran-man-sie-erkennt-und-was-zu-tun-ist-accg-201751196.html",
       "image_url": "https://media0.faz.net/image/w920/38063c980cd6/w3068h1314x0y337/202612/e7cd080a-30e2-4753-a7ae-8ee5e35300fd/schauspieler-kevin-spacey-als.webp",
       "image_title": "Schauspieler Kevin Spacey als US-Präsident Frank Underwood in der US-Serie \"House of Cards\"."
     },
@@ -259,10 +259,17 @@
       "image_title": "Das Weltraumkommando der Bundeswehr im nordrhein-westfälischen Uedem strebt defensive und offensive Fähigkeiten an."
     },
     {
+      "title": "Studie: Klimawandel verlängert Trockenstress in deutschen Wäldern um 18 Tage",
+      "teaser": "Der Klimawandel verstärkt den Trockenstress in deutschen Wäldern. Eine Analyse aus dem Dürrejahr 2018 zeigt: Der Zeitraum verlängert sich, in dem den Bäumen in trockenen Jahren das Wasser fehlt.",
+      "url": "https://www.faz.net/aktuell/wissen/leben-gene/18-tage-mehr-trockenstress-fuer-deutsche-waelder-durch-klimawandel-accg-201758948.html",
+      "image_url": "https://media0.faz.net/image/w920/1f42e1276ea9/w3000h1285x0y279/202010/43601.0.277202508/abgestorbene-fichten-die.webp",
+      "image_title": "Abgestorbene Fichten: Die Fläche abgestorbener oder schwer geschädigter Waldstücke nimmt mit jeder Dürre zu."
+    },
+    {
       "title": "Vogeljagd: Das Leid der Waldschnepfe",
       "teaser": "In Deutschland werden jedes Jahr mehr als eine Million Wildvögel geschossen. Artenschützer beklagen, dass sie das an den Rand der Auslöschung treibt. Jäger halten dagegen.",
       "url": "https://www.faz.net/aktuell/wissen/leben-gene/vogeljagd-in-deutschland-ueber-eine-million-wildvoegel-pro-jahr-erlegt-201702454.html",
-      "image_url": "https://media0.faz.net/image/w920/8e1dfc19bf76/w5760h2468x0y686/202611/3078b29b-68f8-46e2-af17-7d0825441970/waldschnepfen-sind-wegen-ihres.webp",
+      "image_url": "https://media0.faz.net/image/w1100/33a133cddc59/w5760h3240x0y300/202611/3078b29b-68f8-46e2-af17-7d0825441970/waldschnepfen-sind-wegen-ihres.webp",
       "image_title": "Waldschnepfen sind wegen ihres Gefieders und Geschmacks beliebt."
     },
     {
@@ -271,13 +278,6 @@
       "url": "https://www.faz.net/aktuell/wissen/leben-gene/wie-entstand-menschliche-sprache-fledermaeuse-geben-hinweise-201709583.html",
       "image_url": "https://media0.faz.net/image/w1100/ead5b15c224b/w4336h2439x0y407/202611/f1017e22-1962-4d9a-84b3-3b2bcab7f0d6/babbelnde.webp",
       "image_title": "Babbelnde Sackflügelfledermaus"
-    },
-    {
-      "title": "Ökologie: Wie geht’s den Spatzen?",
-      "teaser": "Spatzen leben gerne mit Menschen zusammen. Glenn-Peter Sætre erforscht seit zwanzig Jahren, wie es zu dieser ungewöhnlichen Liaison gekommen ist. Und erklärt, warum sie sich in London, Amsterdam und Berlin nicht mehr wohlfühlen.",
-      "url": "https://www.faz.net/aktuell/wissen/leben-gene/spatzen-werden-die-voegel-wirklich-seltener-201599139.html",
-      "image_url": "https://media0.faz.net/image/w1100/305daf4e6810/w6290h3538x0y298/202609/43601.0.2559311094/spatzen-sind-bestens-an-das.webp",
-      "image_title": "Spatzen sind bestens an das Leben im Café angepasst."
     },
     {
       "title": "Recycling: Wo sind all die Batterien geblieben?",
