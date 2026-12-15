@@ -1,10 +1,16 @@
 {
-  "timestamp": "2026-12-14T14:59:18",
+  "timestamp": "2026-12-15T11:49:16",
   "url": "https://www.bild.de/politik/ausland/politik-ausland/home-15683414.bild.html",
   "response": {
     "status": 200
   },
   "scripts": [
+    {
+      "type": null,
+      "src": "https://www.bild.de/tracklet.js",
+      "id": null,
+      "text": null
+    },
     {
       "type": null,
       "src": "https://jnt.bild.de/wwcoiz.js",
@@ -37,46 +43,102 @@
     },
     {
       "type": "module",
-      "src": "https://a.bildstatic.de/assets/index-CDZ4vGTv.js",
+      "src": "https://a.bildstatic.de/assets/index-Et1weJH3.js",
       "id": null,
       "text": null
     }
   ],
   "articles": [
     {
+      "title": "Date-Night beim G20-Gipfel: Elon Musk bringt seine Ex zu Trumps Dinner mit",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/date-night-beim-g20-gipfel-elon-musk-bringt-seine-ex-zu-trumps-dinner-mit-6b2112f40a225cf940a825aa",
+      "image_url": "https://images.bild.de/6b2112f40a225cf940a825aa/fc9c7563f680cabf65f372697e28af27-square,f9606d91?w=656",
+      "image_title": "Date-Night beim G20-Gipfel: Elon Musk bringt seine Ex zu Trumps Dinner mit"
+    },
+    {
+      "title": "Kommentar: Stolzer Moment für Merz und Europa",
+      "url": "https://www.bild.de/politik/meinung-kommentare-kolumnen/g20-gipfel-in-miami-stolzer-moment-merz-und-europa-sagen-putin-die-meinung-6b20faf9f68742fe093efc52",
+      "image_url": "https://images.bild.de/6b20faf9f68742fe093efc52/ce526f08f02e9a0d1dd9663608cd1298,5b23097e?w=320",
+      "image_title": "G20-Gipfel in Miami: Stolzer Moment! Merz und Europa sagen Putin die Meinung"
+    },
+    {
+      "title": "Nach Auftritt bei G20: Trump adelt Merz für starke Rede gegen Putin",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/nach-auftritt-bei-g20-donald-trump-lobt-rede-von-kanzler-merz-als-die-staerkste-6b20dc37f68742fe093ef94f",
+      "image_url": "https://images.bild.de/6b20dc37f68742fe093ef950/2c512f79520f3f4059f40edd6d609f29,41e4d28b?w=320",
+      "image_title": "Nach Auftritt bei G20: Donald Trump lobt Rede von Kanzler Merz als die stärkste!"
+    },
+    {
+      "title": "51 Tote auf Atom-Baustelle: Unheimliche Todesserie in Putins Auslands-AKW",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/russland-raetsel-um-51-tote-auf-putins-akw-baustelle-in-bangladesch-6b2004500a225cf940a8159a",
+      "image_url": "https://images.bild.de/6b2004500a225cf940a8159a/43df923b68826b4f437875778ecca078,af5f8660?w=320",
+      "image_title": "Russland: Rätsel um 51 Tote auf Putins AKW-Baustelle in Bangladesch"
+    },
+    {
+      "title": "Trump lädt zu Gala-Dinner und Familienfoto: MACHT mal Platz!",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/g20-weltpolitiker-und-tech-elite-zum-dinner-in-mar-a-lago-6b205bc0f68742fe093ef505",
+      "image_url": "https://images.bild.de/6b205bc0f68742fe093ef506/1f9641e96eb9b5042140695c0cd65b14,5b4f034f?w=320",
+      "image_title": "G20: Weltpolitiker und Tech-Elite zum Dinner in Mar-a-Lago"
+    },
+    {
+      "title": "Welt-Elite wohnt in seinem Resort: Gipfelt sich Trump die Taschen voll?",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/g20-in-den-usa-gipfelt-sich-trump-die-taschen-voll-6b2017ddf2ae1d5916e09814",
+      "image_url": "https://images.bild.de/6b2017ddf2ae1d5916e09814/d16f7033016c0fb7e8656f73a5a7be25,167223c3?w=656",
+      "image_title": "G20 in den USA: Gipfelt sich Trump die Taschen voll?"
+    },
+    {
+      "title": "G20: Merz rechnet mit Putin ab: „Er hört nicht zu, er erfindet immer neue Kriegsgründe“",
+      "teaser": "Friedrich Merz (CDU) übt scharfe Kritik an Kreml-Despot Wladimir Putin.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/g20-friedrich-merz-rechnet-mit-zugeschaltetem-putin-ab-6b2035c80a225cf940a819f0",
+      "image_url": "https://images.bild.de/6b2035c80a225cf940a819f0/479903d078752840f4ac3d457fa704fb,5eb0260b?w=320",
+      "image_title": "G20: Friedrich Merz rechnet mit zugeschaltetem Putin ab"
+    },
+    {
+      "title": "Allein unter Frauen: Wer ist der Hahn im G20-Korb?",
+      "teaser": "Heiko von der Leyen fällt beim Gipfel als einziger Mann unter den Partnern auf.",
+      "url": "https://www.bild.de/politik/ausland-und-internationales/g20-wer-ist-der-hahn-im-korb-beim-gipfel-6b202d00f2ae1d5916e099d6",
+      "image_url": "https://images.bild.de/6b202d00f2ae1d5916e099d6/705ba854360184e2c1b1c2e9ac83b56a,c720d9e0?w=320",
+      "image_title": "G20: Wer ist der „Hahn im Korb“ beim Gipfel?"
+    },
+    {
       "title": "G20-Gipfel in Miami: Über Nacht in Trumps Luxushotel? Nein, danke!",
+      "teaser": "Staatschefs tagen in Trumps Luxusresort – die Präsidentensuite kostet 10.456 Dollar.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/trump-resort-g20-wird-golden-6b1f9c608b14dffe6f152828",
-      "image_url": "https://images.bild.de/6b1f9c608b14dffe6f152828/4b0f1ca0daf5337924bee54dbfb07898,dade1b07?w=656",
+      "image_url": "https://images.bild.de/6b1f9c608b14dffe6f152828/89eec1f8bfd558f8c16d31a066e8bbc8,e694a9e8?w=320",
       "image_title": "G20-Gipfel in Miami: Über Nacht in Trumps Luxushotel? Diese Staatschefs lehnen ab"
     },
     {
       "title": "Debatte um Extrem-Sanktion: Keine EU-Touristen-Visa mehr für Russen!",
+      "teaser": "Brüssel streitet wegen hybrider Angriffe über schärfere Einreiseregeln.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/eu-visa-fuer-russen-brunner-will-sicherheitsrisiken-aussperren-6b1fb57b0a225cf940a8098d",
-      "image_url": "https://images.bild.de/6b1fb57b0a225cf940a8098d/f72c59ceff5545f29a7e94e045a7b1ef-miniSquare,d03119cf?w=320",
+      "image_url": "https://images.bild.de/6b1fb57b0a225cf940a8098d/f72c59ceff5545f29a7e94e045a7b1ef-landscape,d03119cf?w=320",
       "image_title": "EU-Visa für Russen: Brunner will Sicherheitsrisiken aussperren"
     },
     {
-      "title": "Schlappe für Netanjahu: Israel prüft Versäumnisse vor Hamas-Massaker",
+      "title": "Netanjahu lehnte Aufarbeitung jahrelang ab: Israel prüft Versäumnisse vor Hamas-Massaker",
+      "teaser": "Israels Regierung billigt Kommission zu Sicherheitsversäumnissen vom 7. Oktober.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/israel-beschliesst-aufarbeitung-partei-von-netanjahu-kritisiert-untersuchung-des-terrors-6b1fb9a1f2ae1d5916e089fd",
-      "image_url": "https://images.bild.de/6b1fb9a1f2ae1d5916e089fd/e4dbb2df418add3bad114f383a290799,8e36e115?w=320",
+      "image_url": "https://images.bild.de/6b1fb9a1f2ae1d5916e089fd/81b61ef926cbe9a92bea942046cff4e7-landscape,82805234?w=320",
       "image_title": "Israel prüft Versäumnisse vor Hamas-Massaker – Schlappe für Netanjahu"
     },
     {
-      "title": "„SS-Großvater war stolz“: Polens Außenminister wütet gegen Weidel",
+      "title": "„Ihr SS-Großvater war wohl stolz“: Polens Außenminister wütet gegen Weidel",
+      "teaser": "Sikorski attackiert die AfD-Chefin und thematisiert Bombenangriffe und ihren Großvater.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/alice-weidel-empoert-polen-mit-aussage-zu-ns-zeit-aussenminister-fordert-entschuldigung-6b1f8a4a8324fcf23b743b76",
-      "image_url": "https://images.bild.de/6b1f8a4a8324fcf23b743b76/c2491acfaf4ce45f4d7efd8fd354dcc8,603a96d3?w=320",
+      "image_url": "https://images.bild.de/6b1f8a4a8324fcf23b743b76/ff00f0b089e4d275e12b016057e9ceb9,6bf125b4?w=320",
       "image_title": "Alice Weidel empört Polen mit Aussage zu NS-Zeit: Außenminister fordert Entschuldigung"
     },
     {
       "title": "G20-Gipfel in Miami: Trump will Respekt für Putin und verärgert Europa",
+      "teaser": "Selenskyj bleibt beim G20-Gipfel außen vor, während Moskau zugeschaltet wird.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/trump-fordert-beim-g20-gipfel-respekt-fuer-putin-und-veraergert-europa-6b1f8d1b8324fcf23b743b9f",
-      "image_url": "https://images.bild.de/6b1f8d1b8324fcf23b743b9f/3d9d64b20541258640693d285f3e8729,2ae2d972?w=320",
+      "image_url": "https://images.bild.de/6b1f8d1b8324fcf23b743b9f/efd0dfe503e95ed283449d7b6a8326ca-landscape,e49b802c?w=320",
       "image_title": "Trump fordert beim G20-Gipfel Respekt für Putin und verärgert Europa"
     },
     {
       "title": "„Überall würde Frieden herrschen“: Ivanka Trump lehnt Jobangebot von Papa Donald ab",
+      "teaser": "Die Präsidententochter lehnt den Posten bei den Vereinten Nationen ab.",
       "url": "https://www.bild.de/politik/ausland-und-internationales/klatsche-fuer-papa-donald-ivanka-trump-sagt-nein-zu-job-bei-den-un-6b1f81288324fcf23b743b00",
-      "image_url": "https://images.bild.de/6b1f81288324fcf23b743b00/a5035de0f4933fd3a3efa525b9a81f34,b739428c?w=656",
+      "image_url": "https://images.bild.de/6b1f81288324fcf23b743b00/3b378cdac0e57faf494943c20ba8ce27-landscape,885f0708?w=320",
       "image_title": "Klatsche für Papa Donald: Ivanka Trump sagt Nein zu Job bei den UN"
     },
     {
@@ -155,62 +217,6 @@
       "url": "https://www.bild.de/politik/ausland-und-internationales/gruen-vor-neid-klage-philips-will-gillette-rasieren-6b1cf4677e2574c3fae431cc",
       "image_url": "https://images.bild.de/6b1cf4677e2574c3fae431cc/2820a24fea6e3e3175f773279b6d2c24-landscape,3a6f26d3?w=320",
       "image_title": "Es geht um eine Farbe: Klage! Philips will Gillette rasieren"
-    },
-    {
-      "title": "21 Tage im Sonnenstaat: Trump plant Mega-MAGA-Urlaub",
-      "teaser": "Der US-Präsident bleibt 23 Tage in Florida und erledigt dort Regierungsgeschäfte.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/21-tage-im-sonnenstaat-trump-plant-mega-maga-urlaub-6b1acb79cb5b5040a94f488b",
-      "image_url": "https://images.bild.de/6b1acb79cb5b5040a94f488b/3e1553d75bc63aeafd4bec698f35a019-landscape,238d2490?w=320",
-      "image_title": "21 Tage im Sonnenstaat: Trump plant Mega-MAGA-Urlaub"
-    },
-    {
-      "title": "Entwickler im Visier: Drogen, Sex, China! USA wollen KI-Nerds durchleuchten",
-      "teaser": "Sicherheitsprüfungen könnten viele Entwickler von Staatsgeheimnissen fernhalten.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/ki-geheimnisse-der-usa-drogen-und-sex-als-karriere-killer-6b1c126bc7eb3296e00eaa21",
-      "image_url": "https://images.bild.de/6b1c126bc7eb3296e00eaa21/70b65acb2702f9be588c8fc67b89bf28-landscape,8a6dc28b?w=320",
-      "image_title": "KI-Geheimnisse der USA: Drogen und Sex als Karriere-Killer?"
-    },
-    {
-      "title": "Wegen neuer Israel-Regierung: Ölpreise purzeln! Hoffnung für deutsche Autofahrer",
-      "teaser": "Sinkende Ölpreise könnten Benzin in Deutschland um bis zu sieben Cent verbilligen.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/wegen-israel-regierung-hoffnung-fuer-deutsche-autofahrer-6b1c184968370b80b0982323",
-      "image_url": "https://images.bild.de/6b1c184968370b80b0982323/0648caf95ff9e6c5e227f62319d078af-landscape,f04f2a49?w=320",
-      "image_title": "Wegen Israel-Regierung: Hoffnung für deutsche Autofahrer"
-    },
-    {
-      "title": "Castro & Co. sollen in die Türkei: Exil oder Invasion! Trump-Ultimatum an Kubas Führung",
-      "teaser": "Medienbericht: Washington bot mehreren Spitzenfunktionären die Ausreise in die Türkei an.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/castro-co-sollen-in-die-tuerkei-exil-oder-invasion-trump-stellt-kubas-fuehrung-vor-die-wahl-6b1bf7d6c7eb3296e00ea6e2",
-      "image_url": "https://images.bild.de/6b1bf7d6c7eb3296e00ea6e2/882b12f2b2c7051eb9d80326ba2773b0,c2c1fc12?w=320",
-      "image_title": "Castro & Co. sollen in die Türkei: Exil oder Invasion! Trump-Ultimatum an Kubas Führung"
-    },
-    {
-      "title": "Gadi Eisenkot: Das macht der Israel-Premier anders als Netanjahu",
-      "teaser": "Gadi Eisenkot löst Netanjahu ab und verspricht eine Untersuchung zum Hamas-Massaker.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/gadi-eisenkot-beendet-die-aera-netanjahu-israels-neuer-premier-heiler-und-hardliner-6b1b2f09a6f82d022da1b179",
-      "image_url": "https://images.bild.de/6b1b2f09a6f82d022da1b179/33e2e9a63b711aa82e3ca308dda01ade-landscape,5365fcf1?w=320",
-      "image_title": "Gadi Eisenkot beendet die Ära Netanjahu: Israels neuer Premier – Heiler und Hardliner"
-    },
-    {
-      "title": "Keine dritte Amtszeit!: Von der Leyen kündigt Rückzug als EU-Chefin an",
-      "teaser": "Ursula von der Leyen will 2029 nicht erneut für das Amt der EU-Chefin kandidieren.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/keine-dritte-amtszeit-von-der-leyen-kuendigt-rueckzug-als-eu-chefin-an-6b1b009aab5ac9bfce4cd1e7",
-      "image_url": "https://images.bild.de/6b1b009aab5ac9bfce4cd1e7/abad2ab5993d51029cf5f71da9258b18-landscape,de35cc95?w=320",
-      "image_title": "Keine dritte Amtszeit!: Von der Leyen kündigt Rückzug als EU-Chefin an"
-    },
-    {
-      "title": "Arbeit an Atomraketen: Diese sechs Männer starben bei Putins Atomunfall",
-      "teaser": "Nach einer Explosion im Nuklearzentrum Sarow sind die Namen der Opfer bekannt.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/explosion-in-putins-atomwaffenfabrik-das-sind-die-sechs-toten-6b1ae4a7cb5b5040a94f4b24",
-      "image_url": "https://images.bild.de/6b1ae4a7cb5b5040a94f4b24/ede24efc6d92fc2d9ee9ff4f6490b926,2d74cbf8?w=320",
-      "image_title": "Explosion in Putins Atomwaffenfabrik: Das sind die sechs Toten"
-    },
-    {
-      "title": "Sie nannte ihn „Diktator“: Wegen Hochverrats! Selenskyj jagt Ex-Sprecherin",
-      "teaser": "Die Ukraine sucht Ex-Regierungssprecherin Julija Mendel wegen mutmaßlichen Verrats.",
-      "url": "https://www.bild.de/politik/ausland-und-internationales/wegen-hochverrats-selenskyj-jagt-seine-ex-sprecherin-6b1aa5081a5bf36a2c77f1d1",
-      "image_url": "https://images.bild.de/6b1aa5081a5bf36a2c77f1d1/b08c15986adc15bcf74fc0e83951881d,b5a2a78c?w=320",
-      "image_title": "Wegen Hochverrats! Selenskyj jagt seine Ex-Sprecherin"
     },
     {
       "title": "Spekulationen um den US-Präsidenten: Der neue Trump-Tick",

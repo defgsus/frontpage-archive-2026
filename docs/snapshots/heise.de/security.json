@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-14T14:58:58",
+  "timestamp": "2026-12-15T11:49:05",
   "url": "https://www.heise.de/security/",
   "response": {
     "status": 200
@@ -20,19 +20,19 @@
   ],
   "articles": [
     {
-      "title": "AlertPatchdayLücken in Citrix NetScaler und SecurAccess gestopft",
-      "teaser": "Citrix begeht seinen Patchday und stopft Sicherheitslücken in mehreren Produkten. Einige ermöglichen Codeeinschleusung.",
-      "url": "https://www.heise.de/news/Citrix-stopft-Sicherheitsluecken-in-NetScaler-und-SecurAccess-11559480.html",
-      "image_title": "Eine Lupe mit einem Warnsymbol auf blauem Hintergrund"
+      "title": "SupportMicrosoft verpennt Support-Ende und deinstalliert MS365-App-Updates",
+      "teaser": "Aus Versehen hat Microsoft Updates für MS365-Apps auf nicht mehr unterstütztem Windows verteilt. Nun deinstalliert Microsoft sie.",
+      "url": "https://www.heise.de/news/Microsoft-verpennt-Support-Ende-und-deinstalliert-MS365-App-Updates-11560791.html",
+      "image_title": "Eine Lupe vergrößert das Logo von Microsoft 365 auf einem Bildschirm."
     },
     {
-      "title": "Sicherheitsupdates mit ProblemenUngeplantes Windows-Update und Update-Probleme",
-      "teaser": "Microsoft verteilt ein weiteres ungeplantes Windows-Update. Die Patchday-Updates können zudem Probleme machen.",
-      "url": "https://www.heise.de/news/Ungeplantes-Windows-Update-und-Update-Probleme-11558454.html",
-      "image_title": "Windows-Update-Einstellungen auf einem Bildschirm mit dem Hinweis zum Neustart."
+      "title": "UEFI-ZwangMicrosoft wirft Legacy-BIOS-Unterstützung über Bord",
+      "teaser": "Künftige Windows-Versionen unterstützen kein Legacy-BIOS mehr. Grund ist die fehlende Secure-Boot-Unterstützung. UEFI wird Pflicht.",
+      "url": "https://www.heise.de/news/Microsoft-wirft-Legacy-BIOS-Unterstuetzung-ueber-Bord-11560829.html",
+      "image_title": "Ein blauer Bildschirm mit einem schwarzen Matrix-Muster in Form eines Windows-Logos"
     },
     {
-      "title": "AlertWebserver Apache und nginx: Updates stopfen Sicherheitslecks",
+      "title": "AlertWebserver Apache und nginxUpdates stopfen Sicherheitslecks",
       "url": "https://www.heise.de/news/Webserver-Apache-und-nginx-Updates-stopfen-Sicherheitslecks-11559982.html",
       "image_title": "Das Logo des Apache HTTP Server Projects vor einem Hintergrund mit grünen Zeichen"
     },
@@ -47,6 +47,36 @@
     {
       "title": "Aufzeichnungen im Shop verfügbarKI & Security im Webinar-Bundle",
       "url": "https://shop.heise.de/heise-security-bundle-kuenstliche-intelligenz-und-sicherheit-2026?wt_mc=intern.conf.security.web_ki-agenten.security_buehne_1.teaser.teaser"
+    },
+    {
+      "title": "Angreifer fälschten über 100 Marken durch Exchange-Online-Spoofing-Lücke",
+      "teaser": "Seit Oktober lief eine Phishing-Kampagne, die mehr als 100 Marken gefälscht hat. Das gelang durch eine Exchange-Online-Schwachstelle.",
+      "url": "https://www.heise.de/news/Angreifer-faelschten-ueber-100-Marken-durch-Exchange-Online-Spoofing-Luecke-11561019.html",
+      "image_title": "Hände tippen auf einer Laptop-Tastatur, darüber ist ein blaues Grafikfenster mit E-Mail-Symbolen eingeblendet."
+    },
+    {
+      "title": "FreeBSD 15.2: 10 GBit/s mit Realtek – ohne Zusatzpaket",
+      "teaser": "FreeBSD 15.2 bringt einen neuen Realtek-Treiber und verbessert SR-IOV. Wine und Proton können Threads nun direkt im Kernel synchronisieren.",
+      "url": "https://www.heise.de/news/FreeBSD-15-2-ist-da-11560817.html",
+      "image_title": "Der Schriftzug FreeBSD zwischen Ziffern"
+    },
+    {
+      "title": "Microsoft-Lücke: Angreifer dringen bei Atomforschern und NASA ein",
+      "teaser": "Die NemesIIS-Lücke in ASP.NET-Anwendungen war für Massenangriffe wie geschaffen, meinen IT-Sicherheitsfirmen. Ziel waren auch dutzende US-Behörden.",
+      "url": "https://www.heise.de/news/Microsoft-Luecke-Angreifer-dringen-bei-Atomforschern-und-NASA-ein-11560763.html",
+      "image_title": "Amerikanische Flagge mit Falten und hellem Lichteinfall"
+    },
+    {
+      "title": "300 Server offline: Schlag gegen Ransomwarebande Akira",
+      "teaser": "3 Jahre Vorbereitung, koordinierte Zugriffe in 13 Ländern: Behörden beschlagnahmen Hunderte Server und Millionen in Kryptowährung der Ransomwarebande Akira.",
+      "url": "https://www.heise.de/news/300-Server-offline-Schlag-gegen-Ransomwarebande-Akira-11560735.html",
+      "image_title": "Viel Bargeld, ausgebreitet auf einem Tisch. Darüber liegen Aufnäher verschiedener Polizeibehörden."
+    },
+    {
+      "title": "Rhysida-Hack: ITDZ kritisiert Crowdstrike-Einsatz der Senatskanzlei",
+      "teaser": "Monate nach dem Angriff von Rhysida auf die Berliner Verwaltungs-IT wird weiter über Ausmaß und Krisenmanagement gestritten.",
+      "url": "https://www.heise.de/news/Rhysida-Angriff-Berlin-streitet-vier-Monate-danach-weiter-11560535.html",
+      "image_title": "Mehrere Serverracks in einem Rechenzentrum"
     },
     {
       "title": "iX-Workshop: Nach dem Einbruch – Digital Forensics & Incident Response",
@@ -70,6 +100,12 @@
       "title": "Microsoft-Cloud: Tokens in Entra ID absichern",
       "teaser": "Tokens sind die Achillesferse von Entra. Dieses Webinar zeigt, wie Angreifer sie missbrauchen. Sie lernen, wie Sie das verhindern und Ihre Cloud absichern.",
       "url": "https://www.heise.de/news/heise-security-Webinar-Die-Tokens-der-Microsoft-Cloud-sichern-11557664.html"
+    },
+    {
+      "title": "AlertTeils kritische Lücken in Citrix NetScaler und SecurAccess gestopft",
+      "teaser": "Citrix hat seinen ersten Patchday begangen und stopft diverse Sicherheitslücken in mehreren Produkten. Einige ermöglichen Codeeinschleusung.",
+      "url": "https://www.heise.de/news/Citrix-stopft-Sicherheitsluecken-in-NetScaler-und-SecurAccess-11559480.html",
+      "image_title": "Eine Lupe mit einem Warnsymbol auf blauem Hintergrund"
     },
     {
       "title": "EVE Online: Unbekannte greifen mit internem Token Kontodaten ab",
@@ -107,41 +143,6 @@
       "image_title": "iX-Workshop: Linux-Server härten"
     },
     {
-      "title": "Kundendaten von Ryanair und anderen Airlines entwendet",
-      "teaser": "Über den Dienstleister Apexx konnten Unbekannte Daten von über 500.000 Personen bei zwei Airlines abgreifen.",
-      "url": "https://www.heise.de/news/Datenabfluss-bei-Zahlungsdienstleister-von-Ryanair-11558540.html",
-      "image_title": "Eine Absperrung im Wartebereich eines Flughafens trägt eine Ryanair-Aufschrift."
-    },
-    {
-      "title": "Cyberangriffe in Griechenland: Millionen Bürger sollen Passwörter ändern",
-      "teaser": "Nach Attacken auf griechische Ministerien und E-Government-Systeme warnt Athen vor Phishing-Fallen. Das ganze Ausmaß des Sicherheitsvorfalls ist völlig unklar.",
-      "url": "https://www.heise.de/news/Cyberangriffe-in-Griechenland-Millionen-Buerger-sollen-Passwoerter-aendern-11558340.html",
-      "image_title": "Ein rotes Ausrufezeichen in einem Dreieck vor verpixeltem Hintergrund"
-    },
-    {
-      "title": "Terraform- und Vault-Nutzer: Was nach dem HashiCorp-Einbruch zu tun ist",
-      "teaser": "Bei HashiCorp sind sensible Daten abgeflossen. Laut Hersteller gibt es keinen Hinweis auf kompromittierte Softwarepakete. HCP Terraform ging vom Netz.",
-      "url": "https://www.heise.de/news/HashiCorp-Angreifer-kapern-Bot-Accounts-und-greifen-GitHub-Repositories-an-11558108.html",
-      "image_title": "Das Logo von HashiCorp mit dem Zusatz an IBM Company auf einer blauen Leinwand."
-    },
-    {
-      "title": "Google knackt Bitcoin in 21 Sekunden – auf dem Papier",
-      "teaser": "Vernetzte Quantencomputer könnten die Kryptografie hinter Bitcoin in 21 Sekunden knacken, so ein Forschungsmanuskript. Doch die nötige Hardware gibt es nicht.",
-      "url": "https://www.heise.de/news/Google-knackt-Bitcoin-in-21-Sekunden-auf-dem-Papier-11557804.html",
-      "image_title": "Eine brennende Bitcoin-Münze vor einem blauen und roten Hintergrund"
-    },
-    {
-      "title": "AlertSamba-Sicherheitsupdate stopft gravierende Sicherheitslücken",
-      "teaser": "Das Samba-Entwicklerteam hat Updates für die quelloffene SMB-Software veröffentlicht. Admins sollten sie zügig anwenden.",
-      "url": "https://www.heise.de/news/Sicherheitsreleases-Samba-Updates-stopfen-kritische-Sicherheitsluecke-11557639.html",
-      "image_title": "Das Wort SAMBA vor einem Hintergrund aus grünem Code"
-    },
-    {
-      "title": "Jetzt schon buchen und sparen: Die heise security Tour 2027 – Wissen schützt!",
-      "teaser": "Die Termine der heise security Tour 2027 stehen bereits fest – wer jetzt schon ein Präsenz-Ticket bucht, spart 100 Euro.",
-      "url": "https://www.heise.de/news/Jetzt-schon-buchen-und-sparen-Die-heise-security-Tour-2027-Wissen-schuetzt-11554921.html"
-    },
-    {
       "title": "Workshop | 14. – 15.01.2027Sichere Softwareentwicklung: Threat Modeling, Risiken, Schwachstellen",
       "teaser": "Im Workshop lernen Entwickler, Web-Sicherheitsrisiken aus Angreifersicht zu erkennen und mit Bedrohungsmodellierung den Entwicklungsprozess abzusichern.",
       "url": "https://heise-conferences.de/workshop/sichere-softwareentwicklung-threat-modeling-risiken-bewerten-schwachstellen-vermeiden-7KYolTWdowXOWD?wt_mc=intern.conf.ix.ws_sicheresoftwareentwicklung.security_buehne_2.teaser.teaser"
@@ -162,13 +163,13 @@
       "url": "https://secit-heise.de/?LPID=42707&wt_mc=intern.conf.conf.konf_secit.security_buehne_2.teaser.teaser"
     },
     {
-      "title": "So massiv war der Cyberangriff auf Ionos",
-      "url": "https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-war-der-Cyberangriff-auf-Ionos-11550329.html",
-      "image_title": "Washington Post: Trump bestätigt Cyberangriff gegen Russland 2018"
+      "title": "Ungeplantes Windows-Update und Update-Probleme",
+      "url": "https://www.heise.de/news/Ungeplantes-Windows-Update-und-Update-Probleme-11558454.html",
+      "image_title": "Windows-Update-Einstellungen auf einem Bildschirm mit dem Hinweis zum Neustart."
     },
     {
-      "title": "Ungeplantes Windows-Update und Update-Probleme",
-      "url": "https://www.heise.de/news/Ungeplantes-Windows-Update-und-Update-Probleme-11558454.html"
+      "title": "So massiv war der Cyberangriff auf Ionos",
+      "url": "https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-war-der-Cyberangriff-auf-Ionos-11550329.html"
     },
     {
       "title": "Admins müssen hochriskante Lücken in Microsoft IIS patchen",
@@ -201,8 +202,10 @@
       "url": "https://www.heise.de/news/Ungeplantes-Windows-Update-und-Update-Probleme-11558454.html"
     },
     {
-      "title": "So massiv war der Cyberangriff auf Ionos",
-      "url": "https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-war-der-Cyberangriff-auf-Ionos-11550329.html"
+      "title": "Webserver und SSH auf sichere Verschlüsselung umstellen",
+      "url": "https://www.heise.de/ratgeber/Schilde-hoch-Webserver-und-SSH-auf-quanten-sichere-Verschluesselung-umstellen-11551192.html",
+      "image_url": "https://www.heise.de/icons/svg/logos/svg/heise_plus_blue.svg",
+      "image_title": "heise Plus"
     }
   ]
 }

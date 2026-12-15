@@ -1,10 +1,16 @@
 {
-  "timestamp": "2026-12-14T14:59:13",
+  "timestamp": "2026-12-15T11:49:14",
   "url": "https://www.bild.de/news/ausland/news-ausland/home-15681774.bild.html",
   "response": {
     "status": 200
   },
   "scripts": [
+    {
+      "type": null,
+      "src": "https://www.bild.de/tracklet.js",
+      "id": null,
+      "text": null
+    },
     {
       "type": null,
       "src": "https://jnt.bild.de/wwcoiz.js",
@@ -37,46 +43,102 @@
     },
     {
       "type": "module",
-      "src": "https://a.bildstatic.de/assets/index-CFhlEDzB.js",
+      "src": "https://a.bildstatic.de/assets/index-Et1weJH3.js",
       "id": null,
       "text": null
     }
   ],
   "articles": [
     {
+      "title": "„Meine Frau ist traumatisiert“: Killers-Star zeigt Schock-Videos vom Einbruch",
+      "url": "https://www.bild.de/unterhaltung/musik/meine-frau-ist-traumatisiert-killers-star-dave-keuning-zeigt-schock-videos-vom-einbruch-6b20d66af68742fe093ef8cb",
+      "image_url": "https://images.bild.de/6b20d66af68742fe093ef8cb/0a452cd2b5d6d76e33a39db01f0136af,614a8df9?w=656",
+      "image_title": "„Meine Frau ist traumatisiert“: Killers-Star Dave Keuning zeigt Schock-Videos vom Einbruch"
+    },
+    {
+      "title": "56 Jahre nach Mord: Toter ohne Kopf! Ehefrau (86) gerät ins Visier",
+      "url": "https://www.bild.de/news/ausland/toter-ohne-kopf-nach-56-jahren-geraet-ehefrau-86-ins-visier-6b2039d20a225cf940a81a29",
+      "image_url": "https://images.bild.de/6b2039d20a225cf940a81a29/d596d5fdaac88fe8325559c7dbfdc31d-miniSquare,e1107d31?w=320",
+      "image_title": "Toter ohne Kopf! Nach 56 Jahren gerät Ehefrau (86) ins Visier"
+    },
+    {
+      "title": "Großeinsatz am Rollfeld: Flugzeuge krachen auf JFK-Airport zusammen",
+      "url": "https://www.bild.de/news/ausland/zwei-flieger-krachen-auf-jfk-airport-zusammen-retter-im-grosseinsatz-6b20ed19f68742fe093eface",
+      "image_url": "https://images.bild.de/6b20ed19f68742fe093eface/90de16db36579ad24a4fb937cd024f5e,28a1f952?w=320",
+      "image_title": "Zwei Flieger krachen auf JFK-Airport zusammen: Retter im Großeinsatz"
+    },
+    {
+      "title": "Kinostars mit Kids bei Weltpremiere: Die Mini-Superhelden der „Avengers“-Stars",
+      "url": "https://www.bild.de/unterhaltung/film-kino/weltpremiere-von-doomsday-in-los-angeles-die-super-kids-der-avengers-superhelden-6b20f72bf68742fe093efbc9",
+      "image_url": "https://images.bild.de/6b20f72bf68742fe093efbca/097a8dc3ca8f3980209b073bbf793e37,c6f46f2b?w=320",
+      "image_title": "Weltpremiere von „Doomsday“ in Los Angeles: Die Super-Kids der „Avengers“-Superhelden"
+    },
+    {
+      "title": "Erschütternde Mails aus dem Gefängnis: Ohne Urteil! Deutsche seit 891 Tagen im Zypern-Knast",
+      "url": "https://www.bild.de/regional/bayern/ohne-urteil-deutsche-seit-885-tagen-auf-zypern-in-u-haft-6b16a3aa04572873b6dd5bb4",
+      "image_url": "https://images.bild.de/6b16a3aa04572873b6dd5bb5/606449bd4b659b7f8be29dada13d98aa,70ffa9d7?w=320",
+      "image_title": "Ohne Urteil! Deutsche seit 891 Tagen auf Zypern in U-Haft"
+    },
+    {
+      "title": "Kurz vor Besuch bei Leo XIV. in Rom: Diebe klauen Priestern Gewänder vor Papst-Audienz",
+      "url": "https://www.bild.de/news/ausland/rom-diebe-klauen-priestern-gewaender-fuer-papst-audienz-6b200f7c0a225cf940a816ec",
+      "image_url": "https://images.bild.de/6b200f7c0a225cf940a816ec/0b5ea6bca81eab987acbba7b6b269660,c4f8e8ff?w=656",
+      "image_title": "Rom: Diebe klauen Priestern Gewänder für Papst-Audienz"
+    },
+    {
+      "title": "Millionenwerte und keiner will sie haben: Der Friedhof der schicken E-Autos",
+      "teaser": "Rund um den Globus gammeln Tausende neue Autos auf Parkplätzen vor sich hin.",
+      "url": "https://www.bild.de/news/ausland/millionenwerte-tausende-neuwagen-verrotten-auf-autofriedhoefen-6b1eadcb474072c725050e91",
+      "image_url": "https://images.bild.de/6b1eadcb474072c725050e91/bc5e020a10b839a503aaa6c5721f0984-landscape,a40586d5?w=320",
+      "image_title": "E-Autos: Tausende Neuwagen verrotten auf Autofriedhöfen"
+    },
+    {
+      "title": "Kälte in Südschweden: 1750 Euro Stromrechnung! Paar schließt Pension",
+      "teaser": "Südschwedisches Paar lebt wegen hoher Energiekosten bei 17 Grad.",
+      "url": "https://www.bild.de/news/ausland/schweden-paar-schliesst-pension-wegen-stromrechnung-ueber-1750-euro-6b2020e2f2ae1d5916e09903",
+      "image_url": "https://images.bild.de/6b2020e2f2ae1d5916e09903/219345c873ebe0c5873620f6f0def5db-landscape,8a73c9a5?w=320",
+      "image_title": "Schweden: Paar schließt Pension wegen Stromrechnung über 1750 Euro"
+    },
+    {
       "title": "Heute noch genießbar?: Forscher entdecken 750 Jahre altes Brot",
+      "teaser": "Ureinwohner vergruben die Brotlaibe in der Erde. Sie haben sich über Jahrhunderte gehalten.",
       "url": "https://www.bild.de/news/ausland/forscher-entdecken-750-jahre-altes-brot-heute-noch-geniessbar-6b1fc479f2ae1d5916e08bd5",
-      "image_url": "https://images.bild.de/6b1fc479f2ae1d5916e08bd5/1a6abc38e0fe466cd6ed5dd35ba12bda,fd794e3b?w=656",
+      "image_url": "https://images.bild.de/6b1fc479f2ae1d5916e08bd5/a104e4ac5b6cc3fbb002c329382449dc,14e66bfd?w=320",
       "image_title": "Forscher entdecken 750 Jahre altes Brot – heute noch genießbar?"
     },
     {
       "title": "Ein Jahr nach dem Terror: Bondi Beach wieder in Tränen",
+      "teaser": "Australien gedenkt der 15 Toten des Terroranschlags am Bondi Beach.",
       "url": "https://www.bild.de/news/ausland/ein-jahr-nach-dem-terror-anschlag-bondi-beach-wieder-in-traenen-6b1fdb27f68742fe093ee80e",
-      "image_url": "https://images.bild.de/6b1fdb27f68742fe093ee80e/d08ecc0c210988e546679aa75768055a,edda6e1a?w=320",
+      "image_url": "https://images.bild.de/6b1fdb27f68742fe093ee80e/5cee88c51d1a5d3e0da5e8bd48d28f12-landscape,b349a3b5?w=320",
       "image_title": "Ein Jahr nach dem Terror-Anschlag: Bondi Beach wieder in Tränen"
     },
     {
-      "title": "Für mehr als 25 Mio. Dollar: Steve McQueens Film-Porsche wird wieder versteigert",
+      "title": "Er soll mehr als 25 Mio. Dollar bringen: Steve McQueens Film-Porsche wird wieder versteigert",
+      "teaser": "Er ist blau-orange, trägt die Startnummer 20 und ist eine echte Legende auf vier Rädern.",
       "url": "https://www.bild.de/news/ausland/er-soll-mehr-als-25-millionen-dollar-bringen-steve-mcqueens-film-porsche-wird-wieder-versteigert-6b156fcd054a9871c77f450e",
-      "image_url": "https://images.bild.de/6b156fcd054a9871c77f450e/77549bdaacd65cce1ee9ec73aebad530,be085b34?w=320",
-      "image_title": "Für mehr als 25 Mio. Dollar: Steve McQueens Film-Porsche wird wieder versteigert"
+      "image_url": "https://images.bild.de/6b156fcd054a9871c77f450e/203ff4343b8a64d2fbe6e7d062089657,43fbff4?w=320",
+      "image_title": "Er soll mehr als 25 Mio. Dollar bringen: Steve McQueens Film-Porsche wird wieder versteigert"
     },
     {
       "title": "14 Tote und 1800 Verletzte in Serbien: Todes-Explosion schleuderte mich aus dem Bett",
+      "teaser": "Nach Detonationen in Serbien starben 14 Menschen, 1800 wurden verletzt.",
       "url": "https://www.bild.de/news/ausland/unglueck-in-serbien-todes-explosion-schleuderte-mich-aus-dem-bett-6b1ee0a38324fcf23b7434e8",
-      "image_url": "https://images.bild.de/6b1ee0a38324fcf23b7434e8/622c089120da9022613201e7ce97564a-miniSquare,6ce811e8?w=320",
+      "image_url": "https://images.bild.de/6b1ee0a38324fcf23b7434e8/622c089120da9022613201e7ce97564a-landscape,6ce811e8?w=320",
       "image_title": "Unglück in Serbien: Todes-Explosion schleuderte mich aus dem Bett"
     },
     {
-      "title": "Hilfe für Kinder im Krieg: Wenn die Sirenen heulen, bietet der kalte Keller Schutz",
+      "title": "Hilfe für Kinder im Ukraine-Krieg: Wenn die Sirenen heulen, bietet der kalte Keller Schutz",
+      "teaser": "Generatoren sollen ukrainische Kindern den Kriegsalltag erleichtern.",
       "url": "https://www.bild.de/news/ein-herz-fuer-kinder/ein-herz-fuer-kinder-generatoren-sollen-kindern-im-krieg-waerme-und-licht-spenden-6b0419e7172877701c06fab8",
-      "image_url": "https://images.bild.de/6b0419e7172877701c06fab8/980299fbe8b74278db756a684a5706f6,5c30b11f?w=320",
+      "image_url": "https://images.bild.de/6b0419e7172877701c06fab8/23af9e9a6bd8c92c0c88970c17bbfb4f,952c7762?w=320",
       "image_title": "Ein Herz für Kinder: Generatoren sollen Kindern im Krieg Wärme und Licht spenden"
     },
     {
-      "title": "Wintersportler verunglückt: 2 Deutsche sterben in den Alpen",
+      "title": "Samnaun: Zwei Deutsche sterben in den Alpen",
+      "teaser": "In Samnaun kam ein Wintersportler ums Leben, ein weiterer wurde verletzt.",
       "url": "https://www.bild.de/news/ausland/unglueck-in-der-schweiz-deutscher-28-wird-von-lawine-erfasst-und-stirbt-6b1e89fcd86eb1fbaaa18e5c",
-      "image_url": "https://images.bild.de/6b1e89fcd86eb1fbaaa18e5c/da4d500b20b05d05b0c3c502340764c7,cb428c56?w=656",
+      "image_url": "https://images.bild.de/6b1e89fcd86eb1fbaaa18e5c/6544c3f638f9c999e447a0ac5719812f,d6f91b37?w=320",
       "image_title": "Unglück in der Schweiz: Deutscher (28) wird von Lawine erfasst und stirbt"
     },
     {
@@ -157,78 +219,22 @@
       "image_title": "Einstimmig beschlossen: Frankreich schafft Sex-Pflicht in der Ehe ab"
     },
     {
-      "title": "Die Kulttasche hat Geburtstag: Nach 30 Jahren! Neue Tüten bei IKEA",
-      "teaser": "Die blaue Kulttasche besteht nun zu 90 Prozent aus recyceltem Kunststoff.",
-      "url": "https://www.bild.de/regional/hessen/die-kulttasche-hat-geburtstag-nach-30-jahren-neue-tueten-bei-ikea-6b1d04d58f56426ff6a19305",
-      "image_url": "https://images.bild.de/6b1d04d58f56426ff6a19305/22f8c2947b30de58655a4b7a5107dc57-landscape,642deab7?w=320",
-      "image_title": "Die Kulttasche hat Geburtstag: Nach 30 Jahren! Neue Tüten bei IKEA"
+      "title": "Razzia in der Türkei: Geheimes Bordell hinter Bücherregal entdeckt",
+      "url": "https://www.bild.de/news/ausland/razzia-in-der-tuerkei-geheimes-bordell-hinter-buecherregal-entdeckt-6b21204d21942aee3d534ea7",
+      "image_url": "https://images.bild.de/6b21204d21942aee3d534ea7/6bb856d9400e5a9a9cfe19ef2b3ceea2,36a3e0b4?w=320",
+      "image_title": "Razzia in der Türkei: Geheimes Bordell hinter Bücherregal entdeckt"
     },
     {
-      "title": "Angriff auf islamisches Zentrum in USA: Zwei Tote! Täter streamte Attacke",
-      "teaser": "In Milwaukee starben zwei Menschen, darunter der mutmaßliche Schütze.",
-      "url": "https://www.bild.de/news/ausland/zwei-tote-angriff-auf-islamisches-zentrum-in-den-usa-mutmassliches-tat-video-im-netz-6b1c636fc7eb3296e00eb2b3",
-      "image_url": "https://images.bild.de/6b1c636fc7eb3296e00eb2b3/f3eb432c0c497b323202175d56973792,33181fe7?w=320",
-      "image_title": "Zwei Tote! Angriff auf islamisches Zentrum in den USA – mutmaßliches Tat-Video im Netz"
+      "title": "Schreckmoment in Buenos Aires: Kunstflieger stürzt bei Flugshow ab",
+      "url": "https://www.bild.de/news/dramatischer-schreckmoment-kunstflieger-stuerzt-bei-flugshow-ab-6b200455f68742fe093eeeba",
+      "image_url": "https://images.bild.de/6b200455f68742fe093eeeba/3af4c8a96e28e0fe1866c434b9df6d81,643cba8d?w=320",
+      "image_title": "Dramatischer Schreckmoment: Kunstflieger stürzt bei Flugshow ab"
     },
     {
-      "title": "Ethel Caterham überlebte sogar ihre Kinder: Ältester Mensch der Welt mit 117 Jahren gestorben",
-      "teaser": "Ethel Caterham, der bislang älteste Mensch der Welt, ist tot.",
-      "url": "https://www.bild.de/news/ausland/ethel-caterham-ueberlebte-ihre-kinder-aeltester-mensch-der-welt-ist-tot-6b1c6ccdc7eb3296e00eb356",
-      "image_url": "https://images.bild.de/6b1c6ccdc7eb3296e00eb356/c17716f12dad5c7f7a9569b92fd181f6,ca2e24f2?w=320",
-      "image_title": "Ethel Caterham überlebte ihre Kinder: Ältester Mensch der Welt ist tot"
-    },
-    {
-      "title": "Er wurde nur ein Jahr alt: Einsamer Kuschelaffe „Punch“ ist tot",
-      "teaser": "Weltweit bekannter Makak starb nach kurzer Behandlung in einer Tierklinik.",
-      "url": "https://www.bild.de/news/ausland/er-wurde-nur-ein-jahr-alt-einsamer-kuschelaffe-punch-ueberraschend-gestorben-6b1bbf87dada07c247d81593",
-      "image_url": "https://images.bild.de/6b1bbf87dada07c247d81593/2d68785027a067064f4413bd9e61eab2,c580527c?w=320",
-      "image_title": "Er wurde nur ein Jahr alt: Einsamer Kuschelaffe „Punch“ ist tot"
-    },
-    {
-      "title": "Mehr als 40 Angriffe auf Menschen: Festnahme! Eule in Uhu-Haft",
-      "teaser": "Ein Streifenkauz soll in Brookline mehr als 40 Menschen attackiert haben.",
-      "url": "https://www.bild.de/news/ausland/mehr-als-40-angriffe-auf-menschen-festnahme-eule-in-uhu-haft-6b0537cd5842ff528b9e6945",
-      "image_url": "https://images.bild.de/6b0537cd5842ff528b9e6945/b21525b4eef893f6b913dd9b3e663c86-landscape,bcf27db1?w=320",
-      "image_title": "Mehr als 40 Angriffe auf Menschen: Festnahme! Eule in Uhu-Haft"
-    },
-    {
-      "title": "Vor US-Sufer-Hotspot: 5 Meter groß, 1000 Kilo schwer! Monster-Hai entdeckt",
-      "teaser": "Der ausgewachsene Hai wurde von den Forschern auf den Namen „Magnus“ getauft.",
-      "url": "https://www.bild.de/news/ausland/vor-us-surfer-hotspot-fast-5-meter-gross-1000-kilo-schwer-monster-hai-entdeckt-6b1a4d0106dc7895683bafe9",
-      "image_url": "https://images.bild.de/6b1a4d0106dc7895683bafe9/48690dac99948e1a3300f639d14397c3,36617d31?w=320",
-      "image_title": "Vor US-Surfer-Hotspot: Fast 5 Meter groß, 1000 Kilo schwer! Monster-Hai entdeckt"
-    },
-    {
-      "title": "Sie war elf Tage verschwunden: Deutsche Backpackerin (29) wieder da",
-      "teaser": "Die vermisste Frau wurde in Australien wohlbehalten gefunden.",
-      "url": "https://www.bild.de/news/ausland/deutsche-backpackerin-29-in-australien-vermisst-6b1b8a87ab5ac9bfce4cd59e",
-      "image_url": "https://images.bild.de/6b1b8a87ab5ac9bfce4cd59e/a5da173dd73372f678333b614d8196a6,1ad02dd0?w=320",
-      "image_title": "Deutsche Backpackerin (29) wieder da"
-    },
-    {
-      "title": "Millionenfund auf Autobahn in Österreich: Deutscher mit 22 Kilo Kokain gestoppt",
-      "teaser": "Was hatte der Mann aus Deutschland mit den Drogen wohl vor?",
-      "url": "https://www.bild.de/news/ausland/millionenfund-auf-autobahn-in-oesterreich-deutscher-mit-22-kilo-kokain-gestoppt-6b1ac20cd2b3fb4def184189",
-      "image_url": "https://images.bild.de/6b1ac20cd2b3fb4def184189/5e56836d5fd3d19886a5a5aeb21414ad,a9041663?w=320",
-      "image_title": "Millionenfund auf Autobahn in Österreich: Deutscher mit 22 Kilo Kokain gestoppt"
-    },
-    {
-      "title": "Inferno in Thailand: Chemiefabrik steht lichterloh in Flammen",
-      "url": "https://www.bild.de/news/thailand-grossbrand-in-chemiefabrik-explosionen-gemeldet-6b1fe554f2ae1d5916e09160",
-      "image_url": "https://images.bild.de/6b1fe554f2ae1d5916e09160/b29bfb076a1497a5725b534c0d2ece0c-miniSquare,bbd46f66?w=320",
-      "image_title": "Thailand: Großbrand in Chemiefabrik – Explosionen gemeldet"
-    },
-    {
-      "title": "Zwei Menschen in Indien getötet: Hier schnappen sie den Killer-Tiger!",
-      "url": "https://www.bild.de/news/entlaufener-tiger-nach-tagelanger-suche-eingefangen-6b1fde723ac23b09761a4602",
-      "image_url": "https://images.bild.de/6b1fde723ac23b09761a4602/d9538fef8261f7e7b10a19d57a11a2f0,63e61792?w=320",
-      "image_title": "Entlaufener Tiger nach tagelanger Suche eingefangen"
-    },
-    {
-      "title": "Spekulationen um den US-Präsidenten: Der neue Trump-Tick",
-      "url": "https://www.bild.de/news/donald-trump-was-steckt-hinter-seinem-schenkelklopfen-6b1fc57bf2ae1d5916e08c0b",
-      "image_url": "https://images.bild.de/6b1fc57bf2ae1d5916e08c0b/6238b6025b8ef541c264ec92175f9d7c,3fd18743?w=320",
-      "image_title": "Donald Trump: Was steckt hinter seinem Schenkelklopfen?"
+      "title": "Weltpremiere in Madrid: 6 Monate alte Julieta bekommt neue Lunge",
+      "url": "https://www.bild.de/news/ausland/weltpremiere-in-madrid-6-monate-alte-julieta-bekommt-neue-lunge-6b21161d0a225cf940a82619",
+      "image_url": "https://images.bild.de/6b21161d0a225cf940a82619/8945fb1c13d57ba61258efc9a64e2a9a,6bb48cd3?w=320",
+      "image_title": "Weltpremiere in Madrid: 6 Monate alte Julieta bekommt neue Lunge"
     }
   ]
 }
