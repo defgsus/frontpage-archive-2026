@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T16:24:16",
+  "timestamp": "2026-12-16T23:16:18",
   "url": "https://www.heise.de/security/",
   "response": {
     "status": 200
@@ -20,16 +20,16 @@
   ],
   "articles": [
     {
+      "title": "KryptografieVerbreitung und Risiken von ECC mit 256 Bit",
+      "teaser": "Das Vertrauen in die enorm verbreitete elliptische Kurve P-256 und vergleichbare Kryptosysteme schwindet rasant – eine Bestandsaufnahme.",
+      "url": "https://www.heise.de/news/Verbreitung-und-Risiken-von-ECC-mit-256-Bit-11556180.html",
+      "image_title": "Eine Kette mit einem durchtrennten roten Glied vor dunklem Hintergrund"
+    },
+    {
       "title": "Malware KeenaduBSI zeigt Hinweis auf Schadsoftware auf Geräten",
       "teaser": "Das BSI warnt auf Geräten, die mit der Malware Keenadu infiziert sind, mit einem Pop-up vor der Infektion. Der BfDI stimmt zu.",
       "url": "https://www.heise.de/news/BSI-zeigt-Hinweis-auf-Schadsoftware-auf-betroffenen-Geraeten-11562778.html",
       "image_title": "Warnhinweis des Bundesamts für Sicherheit in der Informationstechnik (BSI) zu Schadsoftware."
-    },
-    {
-      "title": "AlertDurch „NemesIIS“-LückeWurm verbreitet sich auf anfälligen IIS-Servern",
-      "teaser": "Die IT-Sicherheitsforscher von Eset haben einen Wurm entdeckt, der die „NemesIIS“ genannte Sicherheitslücke in IIS-Servern ausnutzt.",
-      "url": "https://www.heise.de/news/NemesIIS-Wurm-befaellt-anfaellige-IIS-Server-11562528.html",
-      "image_title": "Ein Finger tippt auf das Warnsymbol eines berührungsempfindlichen Bildschirms"
     },
     {
       "title": "AlertOracle verteilt 305 Softwareflicken am Dezember-Patchday",
@@ -53,7 +53,12 @@
       "url": "https://shop.heise.de/heise-security-bundle-kuenstliche-intelligenz-und-sicherheit-2026?wt_mc=intern.conf.security.web_ki-agenten.security_buehne_1.teaser.teaser"
     },
     {
-      "title": "KI soll iPhone-Code allein aus Tippbewegungen erraten",
+      "title": "Deutschlands Innenminister möchten IT-Sicherheitsforscher nicht mehr einsperren",
+      "teaser": "Sogar die Innenministerkonferenz drängt, das Computerstrafrecht zu reformieren. Eine Klausel soll ethische Hacker vor Strafverfolgung schützen.",
+      "url": "https://www.heise.de/news/Hackerparagraph-Innenminister-wollen-Straffreiheit-fuer-IT-Sicherheitsforscher-11563738.html"
+    },
+    {
+      "title": "Code-Diebstahl per Webcam: KI-Modell löst Diskussionen aus",
       "teaser": "Im Netz kursiert ein Video, in dem iPhone-Codes anhand von Tipp-Handbewegungen ermittelt werden. Ganz so einfach ist es jedoch nicht.",
       "url": "https://www.heise.de/news/KI-soll-iPhone-Code-allein-aus-Tippbewegungen-erraten-11563561.html",
       "image_title": "Ein Smartphone mit Tastatursperre auf einem Holztisch neben Kaffeetasse und Tastatur"
@@ -100,6 +105,12 @@
       "image_title": "Eine Hand drückt auf einen großen Knopf mit der Aufschrift Update."
     },
     {
+      "title": "Alert„NemesIIS“: Wurm verbreitet sich auf anfälligen IIS-Servern",
+      "teaser": "Die IT-Sicherheitsforscher von Eset haben einen Wurm entdeckt, der die „NemesIIS“ genannte Sicherheitslücke in IIS-Servern ausnutzt.",
+      "url": "https://www.heise.de/news/NemesIIS-Wurm-befaellt-anfaellige-IIS-Server-11562528.html",
+      "image_title": "Ein Finger tippt auf das Warnsymbol eines berührungsempfindlichen Bildschirms"
+    },
+    {
       "title": "AlertAngriffe auf Lücken in OnlyOffice, NetScaler und vCenter",
       "teaser": "Aktuell laufen Attacken auf Sicherheitslücken in OnlyOffice, NetScaler und VMware vCenter. Admins sollten rasch handeln.",
       "url": "https://www.heise.de/news/Angriffe-auf-Luecken-in-OnlyOffice-NetScaler-und-vCenter-11562407.html",
@@ -134,18 +145,6 @@
       "teaser": "Künftige Windows-Versionen unterstützen kein Legacy-BIOS mehr. Grund ist die fehlende Secure-Boot-Unterstützung. UEFI wird Pflicht.",
       "url": "https://www.heise.de/news/Microsoft-wirft-Legacy-BIOS-Unterstuetzung-ueber-Bord-11560829.html",
       "image_title": "Ein blauer Bildschirm mit einem schwarzen Matrix-Muster in Form eines Windows-Logos"
-    },
-    {
-      "title": "FreeBSD 15.2: 10 GBit/s mit Realtek – ohne Zusatzpaket",
-      "teaser": "FreeBSD 15.2 bringt einen neuen Realtek-Treiber und verbessert SR-IOV. Wine und Proton können Threads nun direkt im Kernel synchronisieren.",
-      "url": "https://www.heise.de/news/FreeBSD-15-2-ist-da-11560817.html",
-      "image_title": "Der Schriftzug FreeBSD zwischen Ziffern"
-    },
-    {
-      "title": "Microsoft verpennt Support-Ende und deinstalliert MS365-App-Updates",
-      "teaser": "Aus Versehen hat Microsoft Updates für MS365-Apps auf nicht mehr unterstütztem Windows verteilt. Nun deinstalliert Microsoft sie.",
-      "url": "https://www.heise.de/news/Microsoft-verpennt-Support-Ende-und-deinstalliert-MS365-App-Updates-11560791.html",
-      "image_title": "Eine Lupe vergrößert das Logo von Microsoft 365 auf einem Bildschirm."
     },
     {
       "title": "Workshop | 14. – 15.01.2027Sichere Softwareentwicklung: Threat Modeling, Risiken, Schwachstellen",
