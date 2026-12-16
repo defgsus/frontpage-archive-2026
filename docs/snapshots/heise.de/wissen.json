@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T11:49:03",
+  "timestamp": "2026-12-16T05:18:29",
   "url": "https://www.heise.de/newsticker/wissen/",
   "response": {
     "status": 200
@@ -20,10 +20,43 @@
   ],
   "articles": [
     {
+      "title": "Vernetzte Medizingeräte: Warum der Standard SDC im Klinikalltag kaum ankommt",
+      "teaser": "An Klinikbetten hängen Geräte vieler Hersteller, die kaum miteinander sprechen. Der Standard SDC soll das ändern – doch der Weg in den Klinikalltag ist lang.",
+      "url": "https://www.heise.de/hintergrund/Vernetzte-Medizingeraete-Warum-der-Standard-SDC-im-Klinikalltag-kaum-ankommt-11537802.html",
+      "image_title": "Personen an Computer und weiteren mobilen Endgeräten auf der Intensivstation. Dort ist ein Bett mit Schläuchen."
+    },
+    {
+      "title": "BetterSPICE: Schaltungssimulator lässt Mikrocontroller-Code live mitlaufen",
+      "teaser": "BetterSPICE simuliert Schaltungen live beim Zeichnen und integriert Mikrocontroller. Im Browser oder als Desktop-App, kostenlos.",
+      "url": "https://www.heise.de/news/BetterSPICE-Schaltungssimulator-laesst-Mikrocontroller-Code-live-mitlaufen-11561824.html",
+      "image_title": "Benutzeroberfläche des Elektronik-Schaltungssimulators BetterSpice mit einer Schaltung aus Mikrocontroller und Echtzeituhr."
+    },
+    {
+      "title": "Radlader fährt auf zwei Rädern: Wie KI einem Baufahrzeug Tricks beibringt",
+      "teaser": "Forscher der ETH Zürich haben einem Radlader beigebracht, selbstständig auf zwei Rädern zu fahren. Das war mithilfe von Reinforcement Learning möglich.",
+      "url": "https://www.heise.de/news/Radlader-faehrt-auf-zwei-Reifen-Wie-KI-einem-Baufahrzeug-Tricks-beibringt-11561644.html",
+      "image_title": "Ein in der Mitte geteiltes Bild: Auf beiden Bildhälften sind Radlader zu sehen, die auf ihren zwei Vorderrädern stehen. Die Bilder unterscheiden sich in der Positionierung der Fahrzeuge."
+    },
+    {
       "title": "Selbstheilende Polymere ermöglichen flexible Gitterstrukturen im 3D-Druck",
       "teaser": "3D-gedruckte Objekte weisen herkömmlicherweise spezifische Eigenschaften auf. Wie können sie nachträglich verändert werden?",
       "url": "https://www.heise.de/news/Selbstheilende-Polymere-ermoeglichen-flexible-Gitterstrukturen-im-3D-Druck-11560873.html",
       "image_title": "3D-Struktur aus selbstheilendem Material."
+    },
+    {
+      "title": "HintergrundWarum Quantencomputer die Wissenschaft stärker beeinflussen werden als KI",
+      "url": "https://www.heise.de/hintergrund/Quantenforscher-Mikhail-Lukin-ueber-die-Zukunft-von-Quantencomputing-und-KI-11534391.html",
+      "image_title": "Ein Mann steht lächelnd vor einem violetten Hintergrund"
+    },
+    {
+      "title": "HintergrundErdwärme oder Luftwärme: Welche Wärmepumpe langfristig günstiger ist",
+      "url": "https://www.heise.de/hintergrund/Erdwaerme-oder-Luftwaerme-Welche-Waermepumpe-langfristig-guenstiger-ist-11547567.html",
+      "image_title": "Bohrfahrzeug für Geothermie"
+    },
+    {
+      "title": "HintergrundAtombombe im All: Welche Kettenreaktion eine Explosion auslösen würde",
+      "url": "https://www.heise.de/hintergrund/Atombombe-im-All-Welche-Kettenreaktion-eine-Explosion-ausloesen-wuerde-11547603.html",
+      "image_title": "Eine digitale Weltkugel mit Netzstrukturen und Satellitenbahnen im Weltraum."
     },
     {
       "title": "KI-Update kompakt: GPT-6.3 Astra, Nano Banana 3, Claude Duet, Telekom",
@@ -42,21 +75,6 @@
       "teaser": "Vogelgrippe verursacht in Geflügelfarmen hohe Verluste. Ein neuer Biosensor soll Influenza-A-Viren binnen fünf Minuten erkennen – trotz Staub und Schmutz.",
       "url": "https://www.heise.de/news/Vogelgrippe-Biosensor-soll-Influenza-A-Viren-in-Gefluegelfarmen-erkennen-11558971.html",
       "image_title": "Kopf eines Hahns."
-    },
-    {
-      "title": "HintergrundWarum Quantencomputer die Wissenschaft stärker beeinflussen werden als KI",
-      "url": "https://www.heise.de/hintergrund/Quantenforscher-Mikhail-Lukin-ueber-die-Zukunft-von-Quantencomputing-und-KI-11534391.html",
-      "image_title": "Ein Mann steht lächelnd vor einem violetten Hintergrund"
-    },
-    {
-      "title": "HintergrundErdwärme oder Luftwärme: Welche Wärmepumpe langfristig günstiger ist",
-      "url": "https://www.heise.de/hintergrund/Erdwaerme-oder-Luftwaerme-Welche-Waermepumpe-langfristig-guenstiger-ist-11547567.html",
-      "image_title": "Bohrfahrzeug für Geothermie"
-    },
-    {
-      "title": "HintergrundAtombombe im All: Welche Kettenreaktion eine Explosion auslösen würde",
-      "url": "https://www.heise.de/hintergrund/Atombombe-im-All-Welche-Kettenreaktion-eine-Explosion-ausloesen-wuerde-11547603.html",
-      "image_title": "Eine digitale Weltkugel mit Netzstrukturen und Satellitenbahnen im Weltraum."
     },
     {
       "title": "Reaktionsschnell ins All: Bund vergibt Aufträge für vier Schutz-Satelliten",
@@ -130,32 +148,19 @@
       "image_title": "Die Merkursichel vor dunklem Nachthimmel"
     },
     {
-      "title": "Pro Bahn kritisiert Hyperloop-Pläne der Bundesregierung",
-      "teaser": "Die Bundesregierung will eine Hyperloop-Teststrecke bauen lassen. Pro Bahn kritisiert die Finanzierung des Projekts aus dem Sondervermögen Infrastruktur.",
-      "url": "https://www.heise.de/news/Pro-Bahn-kritisiert-Hyperloop-Plaene-der-Bundesregierung-11556319.html",
-      "image_title": "Hyperloop-Teststrecke bei Groningen in den Niederlanden"
-    },
-    {
-      "title": "Asteroidensonde Hera auf viereckiger Umlaufbahn und jetzt allein abgebogen",
-      "teaser": "Hera umrundet ihre Asteroiden Didymos und Dimorphos aktuell auf einer viereckigen Bahn. Dabei ist sie nun erstmals ganz selbstständig um 90 Grad abgebogen.",
-      "url": "https://www.heise.de/news/Asteroidensonde-Hera-auf-viereckiger-Umlaufbahn-und-jetzt-allein-abgebogen-11555726.html",
-      "image_title": "Eine Raumsonde fliegt im Weltall über der Oberfläche eines Asteroiden"
-    },
-    {
-      "title": "Chinesisches Kernfusions-Startup stellt neuen Plasmarekord auf",
-      "teaser": "Das chinesische Startup Energy Singularity hat Plasma über mehr als drei Stunden stabil erhalten. Für eine Fusion reichte die Temperatur jedoch nicht aus.",
-      "url": "https://www.heise.de/news/Chinesisches-Kernfusions-Startup-stellt-neuen-Plasmarekord-auf-11555904.html",
-      "image_title": "Blick in den Fusionsreaktor"
-    },
-    {
       "title": "NewsUngeplantes Windows-Update und Update-Probleme",
       "url": "https://www.heise.de/news/Ungeplantes-Windows-Update-und-Update-Probleme-11558454.html",
       "image_title": "Windows-Update-Einstellungen auf einem Bildschirm mit dem Hinweis zum Neustart."
     },
     {
-      "title": "NewsEx-Microsoft-Entwickler verrät: Darum gibt es Solitär und Co. in Windows",
-      "url": "https://www.heise.de/news/Ex-Microsoft-Entwickler-verraet-Darum-gibt-es-Solitaer-und-Co-in-Windows-11557822.html",
-      "image_title": "Ein verlorenes Minesweeper-Spiel auf einem Monitor mit offengelegten Minen und dem traurigen Smiley."
+      "title": "NewsWero startet an der Ladenkasse: Praxistest bei Edeka",
+      "url": "https://www.heise.de/news/Wero-ohne-viel-Aufhebens-im-Supermarkt-gestartet-11559608.html",
+      "image_title": "Wero-App auf einem Smartphone"
+    },
+    {
+      "title": "NewsiOS 27.3: Diese Neuerungen gibt es jetzt für iPhone & Co.",
+      "url": "https://www.heise.de/news/iOS-27-3-Release-Das-ist-neu-auf-iPhones-Macs-und-iPads-11560493.html",
+      "image_title": "IPhone über Mac"
     },
     {
       "title": "NewsUS-Verteidigungsgesetz könnte Cloud-Scans erzwingen",
@@ -163,9 +168,8 @@
       "image_title": "Digitale Darstellung der US-Flagge"
     },
     {
-      "title": "NewsRohöl im Überfluss, Diesel knapp: Was die IEA für 2027 erwartet",
-      "url": "https://www.heise.de/news/IEA-senkt-Prognose-fuer-Oelueberschuss-2027-um-mehr-als-ein-Drittel-11558128.html",
-      "image_title": "Raffinerie"
+      "title": "TestsTheA1200 im Test: Wie viel Amiga im neuen, großen Amiga steckt",
+      "url": "https://www.heise.de/tests/TheA1200-im-Test-Wie-viel-Amiga-im-neuen-grossen-Amiga-steckt-10359354.html"
     },
     {
       "title": "RatgeberSchilde hoch: Webserver und SSH auf (quanten-)sichere Verschlüsselung umstellen",
@@ -178,12 +182,9 @@
       "image_title": "BMW i3 und Mercedes-Benz C-Klasse"
     },
     {
-      "title": "TestsTheA1200 im Test: Wie viel Amiga im neuen, großen Amiga steckt",
-      "url": "https://www.heise.de/tests/TheA1200-im-Test-Wie-viel-Amiga-im-neuen-grossen-Amiga-steckt-10359354.html"
-    },
-    {
-      "title": "RatgeberDefekte Wallbox: Wie Sie einen go-eCharger reparieren",
-      "url": "https://www.heise.de/ratgeber/Defekte-Wallbox-Wie-Sie-einen-go-eCharger-reparieren-11509202.html"
+      "title": "TestsGeländewagen Geely Project K011: Defender-Gegner kommt nach Europa",
+      "url": "https://www.heise.de/tests/Gelaendewagen-Geely-Project-K011-Defender-Gegner-kommt-nach-Europa-11559770.html",
+      "image_title": "Geely Project KO11"
     }
   ]
 }
