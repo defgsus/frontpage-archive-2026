@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T03:42:27",
+  "timestamp": "2026-12-17T10:39:16",
   "url": "https://www.welt.de/vermischtes/",
   "response": {
     "status": 200
@@ -7,7 +7,7 @@
   "scripts": [
     {
       "type": null,
-      "src": "https://affinity-track.prod.tech.as-nmt.de/v1/sdk/welt.js",
+      "src": "https://www.welt.de/tracklet.js",
       "id": null,
       "text": null
     },
@@ -19,15 +19,43 @@
     },
     {
       "type": "module",
-      "src": "https://www.welt.de/assets/bff-section/scripts/section.module.BSsyVJNt.js",
+      "src": "https://www.welt.de/assets/bff-section/scripts/section.module.DckpKvT_.js",
       "id": null,
       "text": null
     }
   ],
   "articles": [
     {
+      "title": "Lehrerin klebt Sechsjährigen den Mund zu – Gericht verhängt Geldstrafe",
+      "teaser": "Mit Klebeband hat eine Lehrerin in Schweden Grundschülern den Mund verschlossen, als es sehr laut in der Klasse war. Ein Berufungsgericht hob einen früheren Freispruch auf.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b238b95551c32674851e7a4/c66d94a3d163d75706e1780cacd12263-master/ci23x11-w200/dpa-com-20090101-260205-935-1129466-jpg",
+      "image_title": "ARCHIV - 10.09.2025, Baden-Württemberg, Eßlingen: Stühle und eine Tafel sind in einem Schulraum eines Gymnasiums zu sehen. (zu dpa: «CDU kritisiert Kretschmann für «Lehrerbashing»») Foto: Marijan Murat/dpa +++ dpa-Bildfunk +++"
+    },
+    {
+      "title": "Überlebender des Hamas-Massakers gewinnt knapp 4,5 Millionen Euro im Lotto",
+      "teaser": "Ein junger Mann, der das Hamas-Massaker auf dem Nova-Festival überlebt hat, ist Lottomillionär. Sein Leben ändern will er trotz der Millionen nicht.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b238e012864999b0c269b81/b708560cc8622bd0181740a89702ddec-master/ci23x11-w200/2026-12-14t120335z-1292911542-rc2m7pa2sknq-rtrmadp-3-israel-eisenkot-october-7-inquiry-jpg",
+      "image_title": "Gedenkstätte für die Opfer auf dem Gelände des Nova-Festivals in Südisrael"
+    },
+    {
+      "title": "Schmelzender Gletscher – Peruaner verklagen deutschen Energiekonzern RWE",
+      "teaser": "Nach dem Präzedenzfall eines peruanischen Bauern droht RWE eine weitere Klimaklage: Vier Bewohner einer Andenstadt fordern Geld für Schutzmaßnahmen gegen eine mögliche Flutwelle.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b23819a812270460f36bb20/4d7ac5f999e68b346159cd750130e998-master/ci23x11-w200/1797480686106-afp-e2qz79g-jpg",
+      "image_title": "Die Bewohner befürchten, dass der See Palcacocha wegen einer Gletscherschmelze überlaufen und eine Flutwelle auslösen könnte"
+    },
+    {
+      "title": "Polizei findet Nvidia-Chips im Wert von 200 Millionen Dollar in gestohlenem Lkw",
+      "teaser": "Die begehrten KI-Chips von Nvidia sind ins Visier Krimineller geraten: In Kalifornien hat die Polizei eine gestohlene Lieferung im Millionenwert entdeckt.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b237dee2f70ce7336a30d38/f4f8917fd962bc08510adb74377e794a-master/ci23x11-w200/apdpa-2a38945d50414651a40e686c8d7fe4e5-jpg",
+      "image_title": "This photo provided by the Fontana Police Department shows stolen Nvidia computing chips after they were found in a tractor-trailer near Los Angeles, Wednesday, Dec. 9, 2026. (Fontana Police Department via AP)"
+    },
+    {
       "title": "„Wir müssen um die Fakten kämpfen“, sagt Annalena Baerbock nach der Siegmund-Wahl",
-      "teaser": "Der Aufstieg der US-Rechten sollte eine Warnung für den Umgang mit der AfD in Sachsen-Anhalt sein, sagt Ex-Außenministerin Baerbock. Demokraten müssten Menschen aus abgeschotteten Meinungsblasen zurückholen.",
+      "teaser": "Die Entwicklungen in den USA sollten eine Warnung für den Umgang mit der AfD in Sachsen-Anhalt sein, sagt Ex-Außenministerin Baerbock. Den Auftritt von Kanzler Merz beim G-20-Gipfel lobt sie.",
       "url": "https://www.welt.de/vermischtes/",
       "image_url": "https://images.welt.de/6b23321713d9c2a4b2c3eb7d/224bff5aa58e8ecd887b21ec7af871d0/ci23x11-w200/maischberger984-110-jpg",
       "image_title": "Annalena Baerbock (Grüne) bei „Maischberger“",
@@ -48,32 +76,11 @@
       "image_title": "Angelika Niebler von der EVP-Fraktion spricht im Plenarsaal des Europäischen Parlaments"
     },
     {
-      "title": "Tausende Frauen melden Blutungen und Zyklusstörungen nach Tränengaseinsätzen",
-      "teaser": "Starke Blutungen, Krämpfe und Zyklusstörungen: Eine Initiative in Frankreich hat Tausende Frauen und Mädchen zu ihren Erfahrungen mit Tränengas befragt. Die Angaben werfen Fragen nach möglichen gesundheitlichen Risiken auf.",
-      "url": "https://www.welt.de/vermischtes/",
-      "image_url": "https://images.welt.de/6b225c7f9d5e4c6ef35aa48f/fcc3984d6576f2c3bb5d5b6c7fc2a9ae-master/ci23x11-w200/dpa-com-261103-99-157109-jpg",
-      "image_title": "Die französische Polizei setzte allein am 17. Oktober rund 22.000 Tränengasgranaten ein"
-    },
-    {
-      "title": "Auf Beamten zugerast – Polizei erschießt Autofahrer",
-      "teaser": "„Unvermittelt“ und „frontal“ sei der Fahrer eines Audis am Dienstagabend in Richtung der Polizeibeamten gerast. Die stoppten den Mann und das Fahrzeug daraufhin mit mehreren Schüssen.",
-      "url": "https://www.welt.de/vermischtes/",
-      "image_url": "https://images.welt.de/6b2256f3f68742fe093f16ee/1c305a1b7ec78db9b37dac3e3adc9683/ci23x11-w200/dpa-com-261216-99-595229-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden"
-    },
-    {
-      "title": "„Das ist jetzt wieder ein Niveau, das uns nicht weiterführt“, entgegnet Wagenknecht dem CDU-Mann",
-      "teaser": "Heftige Wortgefechte, gegenseitige Vorwürfe und kaum Annäherung: Bei Markus Lanz verteidigt Sahra Wagenknecht ihren Kurs gegenüber der AfD und stellt erneut die Demokratie in Deutschland infrage.",
-      "url": "https://www.welt.de/vermischtes/",
-      "image_url": "https://images.welt.de/6b224053f68742fe093f14cd/a5796e0eeec1c5b19a92bf2c99ff24b9/ci23x11-w200/95564-139-2-jpg",
-      "image_title": "Moderator Markus Lanz (v.l.), BSW-Politikerin Sahra Wagenknecht und der CDU-Bundestagsabgeordnete Tilman Kuban"
-    },
-    {
-      "title": "Autofahrer überfährt Zweijährigen mit Transporter – Kleinkind stirbt noch am Unfallort",
-      "teaser": "Ein Rückwärtsmanöver auf einer Einfahrt endet tödlich: Ein zweijähriger Junge stirbt noch am Unfallort. Einem Bericht zufolge soll es sich bei dem Fahrer um den Großvater handeln.",
-      "url": "https://www.welt.de/vermischtes/",
-      "image_url": "https://images.welt.de/6b2237722390cebdff15f617/5a2e25362c311ea0c2a03bfd327adc65-master/ci23x11-w200/dpa-com-261215-936-176225-jpg",
-      "image_title": "Polizeibeamte haben den Straßenabschnitt Hamburg-Billstedt am Dienstag gesperrt"
+      "title": "Leverkusener Weihnachtsmarkt setzt auf KI-Musik – und verzichtet auf Weihnachtsklassiker",
+      "url": "https://www.welt.de/vermischtes/video6b23716513d9c2a4b2c3ed64/hohe-gema-kosten-leverkusener-weihnachtsmarkt-setzt-auf-ki-musik-und-verzichtet-auf-weihnachtsklassiker.html",
+      "image_url": "https://images.welt.de/6b23716513d9c2a4b2c3ed64/4f64daf30dcc3b5e70b219739d649889/ci16x9-w200/dpa-com-261209-936-170604-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "author": "44 Sek"
     },
     {
       "title": "Polizei erschießt Autofahrer nach mutmaßlicher Amokfahrt",
@@ -104,11 +111,32 @@
       "author": "27 Sek"
     },
     {
-      "title": "Zahl der Toten nach Erdbeben steigt – Rettungskräfte suchen nach Überlebenden",
-      "url": "https://www.welt.de/vermischtes/video6b1f7ae28b14dffe6f1525de/china-zahl-der-toten-nach-erdbeben-steigt-rettungskraefte-suchen-nach-ueberlebenden.html",
-      "image_url": "https://images.welt.de/6b1f7ae28b14dffe6f1525de/9c6f898bebb721b9d7a3632e1b3e4921/ci16x9-w200/dpa-com-261214-99-571494-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "author": "26 Sek"
+      "title": "Tausende Frauen melden Blutungen und Zyklusstörungen nach Tränengaseinsätzen",
+      "teaser": "Starke Blutungen, Krämpfe und Zyklusstörungen: Eine Initiative in Frankreich hat Tausende Frauen und Mädchen zu ihren Erfahrungen mit Tränengas befragt. Die Angaben werfen Fragen nach möglichen gesundheitlichen Risiken auf.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b225c7f9d5e4c6ef35aa48f/fcc3984d6576f2c3bb5d5b6c7fc2a9ae-master/ci23x11-w200/dpa-com-261103-99-157109-jpg",
+      "image_title": "Die französische Polizei setzte allein am 17. Oktober rund 22.000 Tränengasgranaten ein"
+    },
+    {
+      "title": "Auf Beamten zugerast – Polizei erschießt Autofahrer",
+      "teaser": "„Unvermittelt“ und „frontal“ sei der Fahrer eines Audis am Dienstagabend in Richtung der Polizeibeamten gerast. Die stoppten den Mann und das Fahrzeug daraufhin mit mehreren Schüssen.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b2256f3f68742fe093f16ee/1c305a1b7ec78db9b37dac3e3adc9683/ci23x11-w200/dpa-com-261216-99-595229-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden"
+    },
+    {
+      "title": "„Das ist jetzt wieder ein Niveau, das uns nicht weiterführt“, entgegnet Wagenknecht dem CDU-Mann",
+      "teaser": "Heftige Wortgefechte, gegenseitige Vorwürfe und kaum Annäherung: Bei Markus Lanz verteidigt Sahra Wagenknecht ihren Kurs gegenüber der AfD und stellt erneut die Demokratie in Deutschland infrage.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b224053f68742fe093f14cd/a5796e0eeec1c5b19a92bf2c99ff24b9/ci23x11-w200/95564-139-2-jpg",
+      "image_title": "Moderator Markus Lanz (v.l.), BSW-Politikerin Sahra Wagenknecht und der CDU-Bundestagsabgeordnete Tilman Kuban"
+    },
+    {
+      "title": "Autofahrer überfährt Zweijährigen mit Transporter – Kleinkind stirbt noch am Unfallort",
+      "teaser": "Ein Rückwärtsmanöver auf einer Einfahrt endet tödlich: Ein zweijähriger Junge stirbt noch am Unfallort. Einem Bericht zufolge soll es sich bei dem Fahrer um den Großvater handeln.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b2237722390cebdff15f617/5a2e25362c311ea0c2a03bfd327adc65-master/ci23x11-w200/dpa-com-261215-936-176225-jpg",
+      "image_title": "Polizeibeamte haben den Straßenabschnitt Hamburg-Billstedt am Dienstag gesperrt"
     },
     {
       "title": "„Ich war so überlastet. Alles schien mir zu entgleiten“ – Esther Sedlaczek spricht über Depression",
@@ -253,34 +281,6 @@
       "author": "Tonci Petric"
     },
     {
-      "title": "Erdbeben erschüttert Nordwesten Chinas – Todesfälle und viele Verletzte",
-      "teaser": "Bei einem Erdbeben sind in China mindestens 61 Menschen ums Leben gekommen, berichten örtliche Behörden. Häuser stürzten ein, Menschen sollen unter Trümmern eingeschlossen sein.",
-      "url": "https://www.welt.de/vermischtes/",
-      "image_url": "https://images.welt.de/6b1f50f78324fcf23b743983/a7da6ed97aeff0914ea12a0e374069e3/ci23x11-w200/dpa-com-261214-99-570775-jpg",
-      "image_title": "Rettungskräfte in der chinesischen Provinz Gansun"
-    },
-    {
-      "title": "15-Jähriger soll Bus gestohlen haben und damit quer durch Berlin gefahren sein",
-      "teaser": "Von Tegel über die Berliner Innenstadt bis zum Ostbahnhof: Ein 15-Jähriger soll mit einem gestohlenen Gelenkbus eine beachtliche Strecke zurückgelegt haben. Wie es zu der Fahrt kam, beschäftigt nun die Ermittler.",
-      "url": "https://www.welt.de/vermischtes/",
-      "image_url": "https://images.welt.de/6b1ebfb78324fcf23b743245/c1969855aaa5dd0ddda3d65580b442bd/ci23x11-w200/dpa-com-261213-935-1805682-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden"
-    },
-    {
-      "title": "Mutmaßliche Sabotage überschattet Eröffnung von Bahnstrecke in die Niederlande",
-      "teaser": "Ermittlungen wegen des Verdachts des gefährlichen Eingriffs in den Bahnverkehr: Die reaktivierte Bahnstrecke zwischen Neuenhaus und Coevorden wurde beschädigt. Die Täter verfügten über „technisches Fachwissen“, heißt es von Seiten der Ermittler.",
-      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
-      "image_url": "https://images.welt.de/6b1ea73d474072c725050de9/7c1f57a1e4319bb9964833ceaf9586ae-master/ci23x11-w200/dpa-com-20090101-260106-935-1059166-jpg",
-      "image_title": "Blick auf eine Weiche"
-    },
-    {
-      "title": "Zwei tote Kinder, 3 und 5, in einer Wohnung – Verdächtige Frau tot entdeckt",
-      "teaser": "In einer Wohnung westlich von Heilbronn wurden zwei Kinder im Alter von drei und fünf Jahren tot aufgefunden. Polizei und Staatsanwaltschaft ermitteln wegen eines Tötungsdelikts. Wenig später entdeckten die Beamten eine weitere Leiche.",
-      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
-      "image_url": "https://images.welt.de/6b1e875dd86eb1fbaaa18e23/ae8d4483d112fc8015ee4b214f1b2362/ci23x11-w200/dpa-com-261213-935-1805388-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden"
-    },
-    {
       "title": "„Kontaktabbrüche durch erwachsene Kinder haben meistens zwei Gründe“",
       "teaser": "Wenn sich erwachsene Kinder distanzieren, versetzt das Eltern einen Schock. Dann folgen oft Wut und Verzweiflung. „Warum?“, fragen sich verlassene Eltern. Die Therapeutin Claudia Haarmann hilft Betroffenen – und erklärt, was geschehen muss für eine Annäherung.",
       "url": "https://www.welt.de/vermischtes/plus253967382/Eltern-Kontaktabbrueche-durch-erwachsene-Kinder-haben-meistens-zwei-Gruende.html",
@@ -376,12 +376,24 @@
       "author": "44 Min"
     },
     {
+      "title": "Er machte aus seinem Traum einen Antrieb für andere",
+      "url": "https://www.welt.de/iconist/mode/article6b22a90010ac5a83e014b5aa/virgil-abloh-diese-ausstellung-zieht-besucher-in-sein-ueberwaeltigendes-kreativ-universum.html"
+    },
+    {
+      "title": "„Die Bilder wirken, als könnten die Beatles selbst kaum glauben, was um sie herum geschah“",
+      "url": "https://www.welt.de/iconist/gesellschaft/plus6b20692e0a225cf940a81c70/beatles-fotos-do-die-bilder-wirken-als-koennten-sie-selbst-kaum-glauben-was-um-sie-herum-geschah.html"
+    },
+    {
+      "title": "Was mich an den Geschenken von Männern so oft enttäuscht",
+      "url": "https://www.welt.de/iconist/partnerschaft/plus6b2011580a225cf940a8174a/geschenke-warum-maenner-so-schlecht-schenken.html"
+    },
+    {
       "title": "Das große Jahreshoroskop für Ihr 2027",
       "url": "https://www.welt.de/iconist/service/article6b1a981d916d214ba02bba02/jahreshoroskop-2027-blick-ins-neue-jahr-so-stehen-ihre-sterne.html"
     },
     {
       "title": "Wassermänner finden Nähe und Unabhängigkeit – wenn sie Gefühle zeigen",
-      "url": "https://www.welt.de/iconist/plus6b1abb5ad2b3fb4def18404c/horoskop-wassermann-2027-sie-finden-naehe-und-unabhaengigkeit-wenn-sie-gefuehle-zeigen.html"
+      "url": "https://www.welt.de/iconist/plus6b1abb5ad2b3fb4def18404c/horoskop-wassermann-2027-sie-gewinnen-klarheit-und-setzen-grenzen.html"
     },
     {
       "title": "Fische dürfen ihre Gefühle und Bedürfnisse ernst nehmen",
@@ -393,15 +405,15 @@
     },
     {
       "title": "Stiere hinterfragen ihre Entscheidungen und Beziehungen",
-      "url": "https://www.welt.de/iconist/plus6b1ac64dd2b3fb4def184253/horoskop-stier-2027-was-ihnen-frueher-sicherheit-gab-koennte-sie-jetzt-einengen.html"
+      "url": "https://www.welt.de/iconist/plus6b1ac64dd2b3fb4def184253/horoskop-stier-2027-sie-hinterfragen-ihre-entscheidungen-und-beziehungen.html"
     },
     {
       "title": "Zwillinge lassen Erwartungen anderer los – und wählen ihren eigenen Weg",
-      "url": "https://www.welt.de/iconist/plus6b1aca0802a74c0ab784842a/horoskop-zwilling-2027-sie-lassen-erwartungen-anderer-los-und-waehlen-ihren-eigenen-weg.html"
+      "url": "https://www.welt.de/iconist/plus6b1aca0802a74c0ab784842a/horoskop-zwilling-2027-sie-waehlen-endlich-ihren-eigenen-weg.html"
     },
     {
       "title": "Krebse stellen den Beruf infrage – Jupiter eröffnet neue Chancen",
-      "url": "https://www.welt.de/iconist/plus6b1acbe3cb5b5040a94f48b6/horoskop-krebs-2027-sie-muessen-nicht-laenger-die-erwartungen-anderer-erfuellen.html"
+      "url": "https://www.welt.de/iconist/plus6b1acbe3cb5b5040a94f48b6/horoskop-krebs-2027-sie-hinterfragen-ihre-beziehungen-und-priorisieren-ihre-eigenen-beduerfnisse.html"
     },
     {
       "title": "Auf Löwen warten erst große Chancen – und dann extra Einnahmen",
@@ -413,23 +425,23 @@
     },
     {
       "title": "Waagen müssen Wunsch und Wirklichkeit in der Liebe trennen",
-      "url": "https://www.welt.de/iconist/plus6b1ad2fed4bc975648bf4e41/horoskop-waage-2027-sie-muessen-wunsch-und-wirklichkeit-in-der-liebe-trennen.html"
+      "url": "https://www.welt.de/iconist/plus6b1ad2fed4bc975648bf4e41/horoskop-waage-2027-liebe-freundschaften-und-beruf-verlangen-klare-entscheidungen.html"
     },
     {
       "title": "Für Skorpione könnte es sich lohnen, die Richtung zu ändern",
-      "url": "https://www.welt.de/iconist/plus6b1ad5b6cb5b5040a94f4a16/horoskop-skorpion-2027-fuer-sie-koennte-es-sich-lohnen-die-richtung-zu-aendern.html"
+      "url": "https://www.welt.de/iconist/plus6b1ad5b6cb5b5040a94f4a16/horoskop-skorpion-2027-ihre-beziehungen-verlangen-einen-ehrlicheren-blick.html"
     },
     {
       "title": "Das Jahr verlangt von Schützen Entscheidungen – für langfristige Erfüllung",
-      "url": "https://www.welt.de/iconist/plus6b1ad876cb5b5040a94f4a50/horoskop-schuetze-2027-das-jahr-verlangt-von-ihnen-entscheidungen-fuer-langfristige-erfuellung.html"
+      "url": "https://www.welt.de/iconist/plus6b1ad876cb5b5040a94f4a50/horoskop-schuetze-2027-ihnen-steht-ein-wendepunkt-bevor.html"
     },
     {
       "title": "Steinböcke definieren neu, wofür sich ihr Ehrgeiz wirklich lohnt",
-      "url": "https://www.welt.de/iconist/plus6b1adab202a74c0ab7848635/horoskop-steinbock-2027-sie-definieren-neu-wofuer-sich-ihr-ehrgeiz-wirklich-lohnt.html"
+      "url": "https://www.welt.de/iconist/plus6b1adab202a74c0ab7848635/horoskop-steinbock-2027-sie-muessen-nichts-mehr-beweisen-setzen-sie-auf-ihren-mut.html"
     },
     {
       "title": "Sonnenzeichen, Mondzeichen, Aszendent – Kennen Sie Ihre „Großen Drei“?",
-      "url": "https://www.welt.de/iconist/news/article6b2244849d5e4c6ef35aa1c3/sternzeichen-mondzeichen-und-aszendent-berechnen-das-bedeuten-die-grossen-drei.html"
+      "url": "https://www.welt.de/iconist/news/article6b2244849d5e4c6ef35aa1c3/astrologie-so-berechnen-sie-sternzeichen-mondzeichen-und-aszendent.html"
     },
     {
       "title": "„Wir wünschen uns alle das Cartier-Armband“, sagt die 11-Jährige. Es kostet 6700 Euro",
@@ -437,7 +449,7 @@
     },
     {
       "title": "„Ich will mich richtig ärgern!“ – die Lieblingsspiele unserer Redaktion",
-      "url": "https://www.welt.de/iconist/service/article6b1a67b6fea5b9236a197fb9/ich-will-mich-aergern-und-zwar-richtig-neun-autoren-verraten-ihre-liebsten-gesellschaftsspiele.html"
+      "url": "https://www.welt.de/iconist/service/article6b1a67b6fea5b9236a197fb9/spiele-ich-will-mich-aergern-und-zwar-richtig-die-lieblingsspiele-unserer-redaktion.html"
     },
     {
       "title": "„Ich bin im Recht, sieh das doch endlich ein!“ – der größte Fehler beim Streiten",
@@ -460,6 +472,22 @@
       "url": "https://www.welt.de/iconist/service/article6b1a761706dc7895683bb5f6/horoskop-14-bis-20-dezember-auf-waagen-wartet-ein-heisser-flirt-doch-vorsicht-ist-geboten.html"
     },
     {
+      "title": "Erdbeben erschüttert Nordwesten Chinas – Todesfälle und viele Verletzte",
+      "url": "https://www.welt.de/vermischtes/article6b1f50f78324fcf23b743983/beben-der-staerke-5-8-erdbeben-erschuettert-nordwesten-chinas-todesfaelle-und-viele-verletzte.html"
+    },
+    {
+      "title": "15-Jähriger soll Bus gestohlen haben und damit quer durch Berlin gefahren sein",
+      "url": "https://www.welt.de/vermischtes/article6b1ebfb78324fcf23b743245/unfallfrei-15-jaehriger-soll-bus-gestohlen-haben-und-damit-quer-durch-berlin-gefahren-sein.html"
+    },
+    {
+      "title": "Mutmaßliche Sabotage überschattet Eröffnung von Bahnstrecke in die Niederlande",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b1ea73d474072c725050de9/technische-bauteile-entfernt-mutmassliche-sabotage-ueberschattet-eroeffnung-von-bahnstrecke-in-die-niederlande.html"
+    },
+    {
+      "title": "Zwei tote Kinder, 3 und 5, in einer Wohnung – Verdächtige Frau tot entdeckt",
+      "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b1e875dd86eb1fbaaa18e23/gemmingen-baden-wuerttemberg-zwei-kinder-3-und-5-tot-in-einer-wohnung-verdaechtige-mutter-tot-entdeckt.html"
+    },
+    {
       "title": "Polizei findet nach Schüssen Toten im Berliner Ausgehviertel – weiterer Mann schwer verletzt",
       "url": "https://www.welt.de/vermischtes/kriminalitaet/article6b1e5562d86eb1fbaaa188e2/berlin-charlottenburg-polizei-findet-nach-schuessen-toten-im-berliner-ausgehviertel-weiterer-mann-schwer-verletzt.html"
     },
@@ -468,32 +496,28 @@
       "url": "https://www.welt.de/iconist/mode/article6afdb5784d1895cf2a8efdc1/mode-wenn-man-im-nirgendwo-aufwaechst-entwickelt-man-ein-anderes-verhaeltnis-zu-dingen.html"
     },
     {
-      "title": "Reisebus auf A24 wegen Glätte umgekippt – zwei Tote und mehrere Verletzte",
-      "url": "https://www.welt.de/vermischtes/article6b1e4d248324fcf23b7428b2/mecklenburg-vorpommern-reisebus-auf-a24-wegen-glaette-umgekippt-zwei-tote-und-mehrere-verletzte.html"
+      "title": "Mehr Menschen bei Konzerten und in Museen",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b23b7f22f70ce7336a31400/mehr-menschen-bei-konzerten-und-in-museen.html"
     },
     {
-      "title": "„Was liest du gerade?“ – „Buddenbrooks. Seit acht Jahren“",
-      "url": "https://www.welt.de/iconist/trends/plus6b1946cdc5abb272d628ed52/performative-reading-buecher-die-wir-lieber-gelesen-haetten-als-sie-zu-lesen.html"
+      "title": "Villeneuve: Pattinson wird James Bond mit Humor spielen",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b239f1a2864999b0c269d0e/villeneuve-pattinson-wird-james-bond-mit-humor-spielen.html"
     },
     {
-      "title": "„Am Sonntag schwingt ein melancholischer Wind mit“",
-      "url": "https://www.welt.de/iconist/gesellschaft/article6b1bed2868370b80b0981c68/alexandra-maria-lara-ueber-ihr-wochenende-am-sonntag-schwingt-ein-melancholischer-wind-mit.html"
+      "title": "Wie die NSDAP-Dateien die Deutschen verändert haben",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b238ba62f70ce7336a30e76/wie-die-nsdap-dateien-die-deutschen-veraendert-haben.html"
     },
     {
-      "title": "Zur Preiserhöhung verdonnert – der skurrilste Glühwein-Streit des Winters",
-      "url": "https://www.welt.de/vermischtes/article6b1e0f2fd86eb1fbaaa185cc/rostock-zur-preiserhoehung-verdonnert-der-skurrilste-gluehwein-streit-des-winters.html"
+      "title": "«Tatort» aus Köln: Keine heile Welt beim Bio-Bäcker",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b23891213d9c2a4b2c3eef0/tatort-aus-koeln-keine-heile-welt-beim-bio-baecker.html"
     },
     {
-      "title": "Zwölf Millionen für Familie des getöteten Kochs gesammelt",
-      "url": "https://www.welt.de/vermischtes/article6b1de5fcd86eb1fbaaa1851f/new-york-zwoelf-millionen-fuer-familie-des-getoeteten-kochs-gesammelt.html"
+      "title": "Doechii-Team verteidigt Sample-Nutzung von Gotye-Welthit",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b237d5a13d9c2a4b2c3edff/doechii-team-verteidigt-sample-nutzung-von-gotye-welthit.html"
     },
     {
-      "title": "„Die Kohle hätte ich jetzt gerne“ – Til Schweiger verlor acht Millionen Euro mit Restaurant",
-      "url": "https://www.welt.de/vermischtes/article6b1dae598324fcf23b74231d/til-schweiger-die-kohle-haette-ich-jetzt-gerne-schauspieler-verlor-acht-millionen-euro-mit-restaurant.html"
-    },
-    {
-      "title": "Zwei Tote bei Absturz eines Leichtflugzeugs in Südbaden",
-      "url": "https://www.welt.de/vermischtes/article6b1d6f94fac9e9a9dd41e4ea/in-flughafennaehe-zwei-tote-bei-absturz-eines-leichtflugzeugs-in-suedbaden.html"
+      "title": "Böhmermann verteidigt Ende seines «ZDF Magazin Royale»",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b236da62f70ce7336a30cc2/boehmermann-verteidigt-ende-seines-zdf-magazin-royale.html"
     },
     {
       "title": "Berichte: Sex Pistols unterbrechen Tour wegen Krankheit",
@@ -592,28 +616,18 @@
       "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b1d50f6c972872d7de25772/james-blunt-ueberrascht-gaeste-auf-berliner-weihnachtsmarkt.html"
     },
     {
-      "title": "Grönemeyer, Blondie, Kontra K: Diese 15 Alben kommen 2027",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b1d06aa8324fcf23b741603/groenemeyer-blondie-kontra-k-diese-15-alben-kommen-2027.html"
+      "title": "„Die Kohle hätte ich jetzt gerne“ – Til Schweiger verlor acht Millionen Euro mit Restaurant",
+      "teaser": "2016 eröffnete Til Schweiger das Restaurant „Barefood Deli“ in Hamburg, vier Jahre später zog er sich aus dem Geschäft zurück. Nun spricht der Schauspieler über die finanziellen Folgen – und darüber, warum er nicht auf seine Freunde hörte.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b1dae598324fcf23b74231d/a45d9e8d2ff51ac99b9d40bd36abee73-master/ci23x11-w200/gyi-2247344773-jpg",
+      "image_title": "Til Schweiger eröffnete 2016 sein Restaurant „Barefood Deli“ in Hamburg"
     },
     {
-      "title": "Ukraine-Krieg: Feuerpausen über die Feiertage?",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b1cb9cac7eb3296e00eb550/ukraine-krieg-feuerpausen-ueber-die-feiertage.html"
-    },
-    {
-      "title": "Ukraine-Krieg: Auch Selenskyj unterstützt Waffenruhen",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b1c30aec7eb3296e00eaec0/ukraine-krieg-auch-selenskyj-unterstuetzt-waffenruhen.html"
-    },
-    {
-      "title": "Lady Gaga übernimmt Rolle in Videospiel «The Witcher 4»",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b1bb1e2dada07c247d813e6/lady-gaga-uebernimmt-rolle-in-videospiel-the-witcher-4.html"
-    },
-    {
-      "title": "Kunst und Macht: Guggenheim-Museum öffnet in Abu Dhabi",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b1ba08aab5ac9bfce4cd7cb/kunst-und-macht-guggenheim-museum-oeffnet-in-abu-dhabi.html"
-    },
-    {
-      "title": "«Heated Rivalry»-Film für Weihnachten 2027 angekündigt",
-      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/boulevard_nt/article6b1b7b82cb5b5040a94f511b/heated-rivalry-film-fuer-weihnachten-2027-angekuendigt.html"
+      "title": "Zur Preiserhöhung verdonnert – der skurrilste Glühwein-Streit des Winters",
+      "teaser": "In Rostock sorgt ein Streit über Glühweinpreise an einem Asia-Imbiss in bester Innenstadtlage für Aufregung. Ein Betreiber wird zu Preiserhöhungen verpflichtet und zieht deswegen vor Gericht.",
+      "url": "https://www.welt.de/vermischtes/",
+      "image_url": "https://images.welt.de/6b1e0f2fd86eb1fbaaa185cc/485cd96fe3f067b7cb321457c4047a8e/ci23x11-w200/dpa-com-261213-935-1804557-jpg",
+      "image_title": "Der Asia-Imbiss in der Rostocker Innenstadt muss nach einem entsprechenden Erlass der Stadtverwaltung die Preise für Glühwein erhöhen"
     },
     {
       "title": "„Dass Klingbeil und Merz noch da sitzen, ist ein wahnsinniger Ausverkauf unserer Demokratie“",
@@ -644,20 +658,6 @@
       "image_url": "https://images.welt.de/6b1b6c38ab5ac9bfce4cd4fe/47d3379b341cd277e68c07fb53077c5c/ci23x11-w200/sp261210-230505-9562-jpg",
       "image_title": "Tobias Rausch am Donnerstagabend",
       "author": "Tonci Petric"
-    },
-    {
-      "title": "Zwei Männer binnen 24 Stunden niedergestochen – Polizei nimmt Verdächtigen fest",
-      "teaser": "Ein Angriff ereignet sich in einem Lebensmittelgeschäft, der zweite an einer Bushaltestelle. Beide Opfer schweben in Lebensgefahr. Die Polizei vermeldet eine Festnahme.",
-      "url": "https://www.welt.de/vermischtes/kriminalitaet/",
-      "image_url": "https://images.welt.de/6b1aa6a672a0119dd88e6d43/96aa31a8634585a015e3bfc26a634b8c-master/ci23x11-w200/dpa-com-261209-99-530358-jpg",
-      "image_title": "Markierungen der Polizei stehen neben einer Blutlache in einem Lebensmittelgeschäft"
-    },
-    {
-      "title": "Minderjähriger springt Mann mit Anlauf auf den Kopf – Trump schaltet sich nach tödlicher Attacke ein",
-      "teaser": "Drei Minderjährige greifen in der New Yorker U-Bahn einen Koch auf dem Heimweg an. Einer springt ihm mit Anlauf auf den Kopf. Der 42-Jährige stirbt. Tausende gehen auf die Straße, Trump bietet New York Hilfe an.",
-      "url": "https://www.welt.de/vermischtes/",
-      "image_url": "https://images.welt.de/6b1662375dd56e60f2c9065b/0198c9940690ccb5f8c80124001a18f0/ci23x11-w200/dpa-com-261206-99-492322-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden"
     }
   ]
 }

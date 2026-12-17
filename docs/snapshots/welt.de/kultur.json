@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T03:42:31",
+  "timestamp": "2026-12-17T10:39:19",
   "url": "https://www.welt.de/kultur/",
   "response": {
     "status": 200
@@ -7,7 +7,7 @@
   "scripts": [
     {
       "type": null,
-      "src": "https://affinity-track.prod.tech.as-nmt.de/v1/sdk/welt.js",
+      "src": "https://www.welt.de/tracklet.js",
       "id": null,
       "text": null
     },
@@ -19,12 +19,44 @@
     },
     {
       "type": "module",
-      "src": "https://www.welt.de/assets/bff-section/scripts/section.module.BSsyVJNt.js",
+      "src": "https://www.welt.de/assets/bff-section/scripts/section.module.DckpKvT_.js",
       "id": null,
       "text": null
     }
   ],
   "articles": [
+    {
+      "title": "Ist Spider-Man jetzt tot?",
+      "teaser": "Wenn Superhelden eine Brandmauer bilden: „Avengers: Doomsday“ erzählt eine Geschichte des Scheiterns. Die Helden werden alt und depressiv. Wäre da nicht die bemerkenswerte letzte Szene.",
+      "url": "https://www.welt.de/kultur/kino/plus6b206a290a225cf940a81c7d/avengers-doomsday-im-kino-mehr-superhelden-als-je-zuvor-und-sie-scheitern-krachend.html",
+      "image_url": "https://images.welt.de/6b206a290a225cf940a81c7d/0170b32ffea7d2cb0ce04a9848267aae-master/ci23x11-w200/dpa-com-261215-935-1810529-jpg",
+      "image_title": "Weltende mit Kapuze: Robert Downey Jr. als Victor von Doom",
+      "author": "Rüdiger Suchsland"
+    },
+    {
+      "title": "Kann man Grünsein und Mannsein verbinden?",
+      "teaser": "0,4 Liter kombinierter Verbrauch mit 272 PS und Schalensitze im Familienkombi: Auf dem Papier ist der Leon eine sparsame Rakete. Bis man aufs Gaspedal drückt.",
+      "url": "https://www.welt.de/kultur/stuetzen-der-gesellschaft/plus6b22a2082f70ce7336a302aa/autotest-cupra-leon-vz-hybrid-kann-man-gruensein-und-mannsein-verbinden.html",
+      "image_url": "https://images.welt.de/6b22a2082f70ce7336a302aa/b3fe246e52a33ce2f826fccbefe7b954/ci23x11-w200/dwosb-don-alphonso-cw-kopie-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "author": "Don Alphonso"
+    },
+    {
+      "title": "Staaten überleben im Schnitt 326 Jahre, Großreiche nur 155",
+      "teaser": "Lässt sich der Kollaps von Gesellschaften berechnen? Der Risikoforscher Luke Kemp hat den Untergang von Staaten und Imperien auf Datenbasis untersucht. Das Ergebnis nennt er „Goliaths Fluch“.",
+      "url": "https://www.welt.de/kultur/plus6b20f15a04944194581bd527/staaten-ueberleben-im-schnitt-326-jahre-grossreiche-nur-155.html",
+      "image_url": "https://images.welt.de/6b20f15a04944194581bd527/51adb195d545a776bf2e30035e77b851-master/ci23x11-w200/gettyimages-1181738353-jpg",
+      "image_title": "Was förderte den Körperwuchs der Germanen nach dem Untergang Roms größer? Kapitolinische Wölfin",
+      "author": "Dirk Schümer"
+    },
+    {
+      "title": "„CEO-Ehemann, vier Kinder, seit über zehn Jahren aus dem Beruf raus“",
+      "teaser": "Seit wir in den Vorort gezogen sind, versuche ich manisch, eine „gute“ Mutter zu sein. Doch woher kommt mein neuer Drang zum Basteln, Kochen und Kinder-Chauffieren? Hier draußen, erklärt mir eine andere Mutter, seien Frauen genau drei Berufe erlaubt.",
+      "url": "https://www.welt.de/kultur/plus6b193f6fdc60c704fe70b6c4/was-vororte-aus-frauen-machen-ceo-ehemann-vier-kinder-seit-ueber-zehn-jahren-aus-dem-beruf-raus.html",
+      "image_url": "https://images.welt.de/6b193f6fdc60c704fe70b6c4/4729494c4c59f52c7764715023f796a4/ci23x11-w200/gettyimages-82249586-jpg",
+      "image_title": "Children arriving at birthday party with gifts",
+      "author": "Hannah Lühmann"
+    },
     {
       "title": "Moses Pelham scheitert mit Verfassungsbeschwerde wegen Musik-Sampling",
       "teaser": "Nach fast 30 Jahren endet der Streit zwischen Musikproduzent Moses Pelham und Kraftwerk vor dem Verfassungsgericht. Pelham scheitert mit seiner Beschwerde wegen einer unzureichenden Begründung.",
@@ -49,40 +81,9 @@
       "author": "Jakob Hayner"
     },
     {
-      "title": "Haben die Salzburger Festspiele ein Russen-Problem?",
-      "teaser": "Einst forderte er ein härteres Vorgehen Putins gegen seine Gegner. Nun darf der Sänger nicht mehr an der Oper in New York auftreten. In Salzburg aber schon. Der Fall offenbart ein Muster im Umgang mit russischen Musikern.",
-      "url": "https://www.welt.de/kultur/plus6b1bac57dada07c247d81349/der-kreml-und-die-klassikwelt-haben-die-salzburger-festspiele-ein-russen-problem.html",
-      "image_url": "https://images.welt.de/6b1bac57dada07c247d81349/e5438421c364665d53883d4429ee0f86/ci23x11-w200/418205653-jpg",
-      "image_title": "Fotoprobe: \"Macbeth\", Die Neuinszenierung von Macbeth für die Salzburger Festspiele Im Bild: Vladislav Sulimsky SENDUNG: ORF2 - SA - 29.07.2023 - 20:15 UHR. Foto: ORF/Roman Zach-Kiesling. - 20230725_PD8449",
-      "author": "Manuel Brug"
-    },
-    {
-      "title": "„Ein Moloch, der nicht zu fassen ist“ – Ulrich Tukur rechnet mit der deutschen Hauptstadt ab",
-      "teaser": "Sein Sehnsuchts- und Wohnort sei Italien, so Schauspieler Ulrich Tukur. In Berlin fehlten ihm die „echte Substanz“ und der Wille, „großartig zu sein“.",
-      "url": "https://www.welt.de/kultur/",
-      "image_url": "https://images.welt.de/6b228088f68742fe093f1d15/d0d6d360bf19ba24e0f018a3b54973d0-master/ci23x11-w200/dpa-com-20090101-251117-935-959746-jpg",
-      "image_title": "Ulrich Tukur, hier eine Aufnahme aus dem Jahr 2025"
-    },
-    {
-      "title": "Jeden Morgen geht der Vater zur Arbeit – die er gar nicht mehr hat",
-      "teaser": "19 Millionen Franzosen sahen „Ziemlich beste Freunde“. Jetzt erzählen Olivier Nakache und Éric Toledano ihre eigene Jugend im Paris der Achtziger – zu einer Zeit, als es noch eine Schmach war, seinen Job zu verlieren.",
-      "url": "https://www.welt.de/kultur/kino/",
-      "image_url": "https://images.welt.de/6b096f6d3d0d9d6539f8f9b1/f6f90d4988aea9fd664525f74fa5c813/ci23x11-w200/dpa-com-261209-936-170380-jpg",
-      "image_title": "Fast 13, der Film ab 18: Vincent und seine Freunde in der Videothek",
-      "author": "Tilman Krause"
-    },
-    {
-      "title": "„Viele Verstimmungen haben damit zu tun, dass wir zu viel an Vergangenheit und an Zukunft denken“",
-      "teaser": "Wie bewahrt man in schwierigen Zeiten Leichtigkeit? Der Philosoph Michael Hampe klagt über öffentliche Humor­losigkeit, gibt Tipps in der Kunst der Gelassenheit – und erklärt, warum es unfroh macht, in großen Zusammenhängen zu denken.",
-      "url": "https://www.welt.de/kultur/plus6b20ff1df68742fe093efcc4/resilienz-in-krisen-heute-sitzen-die-miesepeter-ueberall-hat-man-den-eindruck.html",
-      "image_url": "https://images.welt.de/6b20ff1df68742fe093efcc4/45b3a9e17ef9d0a8161b076611d54296/ci23x11-w200/gettyimages-1181853350-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "author": "Nadja Pastega"
-    },
-    {
       "title": "Das Beuteschema des Frédéric Chopin",
       "teaser": "Frédéric Chopins Nachwelt hat rabiat versucht, die Homosexualität des genialen Komponisten zu vertuschen. Doch nun kommt die Wahrheit ans Licht. Und mit ihr eine oft verdrängte Erkenntnis.",
-      "url": "https://www.welt.de/kultur/plus6b194b20e8c087e9c41e0eee/chopin-und-seine-maenner-riesige-urinale-wo-es-trotzdem-zum-pinkeln-keinen-platz-hat.html",
+      "url": "https://www.welt.de/kultur/plus6b194b20e8c087e9c41e0eee/chopin-und-seine-maenner-nun-kommt-die-wahrheit-ans-licht-und-mit-ihr-eine-verdraengte-erkenntnis.html",
       "image_url": "https://images.welt.de/6b194b20e8c087e9c41e0eee/a64b47db661da5be81596239ed41507c-master/ci23x11-w200/dpapicture-2-388250495-jbh-jpg",
       "image_title": "Jagdgrund Champs-Élysées: Frédéric Chopin (1810 bis 1849)",
       "author": "Tilman Krause"
@@ -119,6 +120,14 @@
       "image_title": "Kein alternativer Text für dieses Bild vorhanden"
     },
     {
+      "title": "Jeden Morgen geht der Vater zur Arbeit – die er gar nicht mehr hat",
+      "teaser": "19 Millionen Franzosen sahen „Ziemlich beste Freunde“. Jetzt erzählen Olivier Nakache und Éric Toledano ihre eigene Jugend im Paris der Achtziger – zu einer Zeit, als es noch eine Schmach war, seinen Job zu verlieren.",
+      "url": "https://www.welt.de/kultur/kino/",
+      "image_url": "https://images.welt.de/6b096f6d3d0d9d6539f8f9b1/f6f90d4988aea9fd664525f74fa5c813/ci23x11-w200/dpa-com-261209-936-170380-jpg",
+      "image_title": "Fast 13, der Film ab 18: Vincent und seine Freunde in der Videothek",
+      "author": "Tilman Krause"
+    },
+    {
       "title": "„Als müsste ich mein Gehirn ausschalten, um die Sendung genießen zu können“",
       "teaser": "Ein Welterfolg aus Hannover: Mit der Highschool-Romance „Maxton Hall“ geht einer der größten deutschen Verkaufsschlager zu Ende. Oft wurde die Serie für ihren Kitsch verhöhnt. Aber was sagen die Fans, die das Liebesdrama erst groß gemacht haben?",
       "url": "https://www.welt.de/kultur/",
@@ -148,14 +157,6 @@
       "image_url": "https://images.welt.de/6b1941c5dc60c704fe70b71a/0ae4eeed94b3a54ffd6cbd3ce368ef5e-master/ci23x11-w200/rev-1-dun3-fp-0684-high-res-jpeg-jpeg",
       "image_title": "In der Romanvorlage steht „Dschihad“: „Dune: Part Three“",
       "author": "Jan Küveler"
-    },
-    {
-      "title": "Tennis ist der ekelhafteste Sport der Welt",
-      "teaser": "Leimen ist der Eingang zur Hölle: Nikias Chryssos, geboren in Boris Beckers Tennis-Mekka, macht aus dem weißen Sport einen blutigen Horrorfilm. Nur mit den Returns hat „Bloody Tennis“ ein Problem.",
-      "url": "https://www.welt.de/kultur/kino/",
-      "image_url": "https://images.welt.de/6b171fac2927ae030222f8c8/d98dd450d1339686494dc81618b3b754-master/ci23x11-w200/11-bloodytennis-c-augenscheinfilmproduktion-portauprincepictures-jpg",
-      "image_title": "Tennisakademie-Leiterin Mary Tyrone (Elina Löwensohn) und Schülerin Sophie (Sandra Guldberg-Kampp)",
-      "author": "Hanns-Georg Rodek"
     },
     {
       "title": "Ist der „Wanderer“ wirklich ein Caspar David Friedrich?",
@@ -247,7 +248,7 @@
     {
       "title": "In dieser Lebensphase entscheiden Sie selbst, ob Sie verbittert altern – oder versöhnlich",
       "teaser": "Manche Menschen werden mit dem Alter milder, andere verbittern. Tatsächlich ist das kein Schicksal, sondern eine Entscheidung, die in der Lebensmitte fällt. Fünf Eigenschaften helfen. Und eine Fähigkeit schlägt alle anderen.",
-      "url": "https://www.welt.de/kultur/plus6b0fa7b939eb86163fa32c16/psychologie-der-stille-wendepunkt-der-darueber-entscheidet-wie-zufrieden-man-alt-wird.html",
+      "url": "https://www.welt.de/kultur/plus6b0fa7b939eb86163fa32c16/sie-entscheiden-ob-sie-verbittert-altern-oder-versoehnlich-5-eigenschaften-auf-die-es-ankommt.html",
       "image_url": "https://images.welt.de/6b0fa7b939eb86163fa32c16/42ca51cbb14963b10c1ede9868870028/ci23x11-w200/gettyimages-113174382-jpg",
       "image_title": "Man leaning against tree with eyes closed.",
       "author": "Michael Pilz"
@@ -263,7 +264,7 @@
     {
       "title": "Warum Menschen arm bleiben, obwohl sie längst genug verdienen",
       "teaser": "Wer in Armut aufgewachsen ist, hat oft nicht nur ein schwieriges Verhältnis zum Geld, sondern auch zur Zukunft. Unsere Autorin litt selbst unter dem sogenannten „Poverty Mindset“. Geholfen hat nur simple Mathematik.",
-      "url": "https://www.welt.de/kultur/plus6b001a9239a3e8110f0e399f/psychologie-des-geldes-warum-manche-menschen-arm-bleiben-obwohl-sie-laengst-genug-verdienen.html",
+      "url": "https://www.welt.de/kultur/plus6b001a9239a3e8110f0e399f/geld-warum-manche-menschen-arm-bleiben-obwohl-sie-laengst-genug-verdienen.html",
       "image_url": "https://images.welt.de/6b001a9239a3e8110f0e399f/ded53b2c700651bf76236b0a353eb288/ci23x11-w200/gettyimages-2268972700-jpg",
       "image_title": "Young woman looking out a window, feeling worried and stressed about financial problems, depicting concepts of loneliness, sadness, depression, and debt",
       "author": "Marlen Hobrack"
@@ -301,20 +302,20 @@
       "author": "Don Alphonso"
     },
     {
+      "title": "Meine ADHS-Diagnose erklärte plötzlich alles. Genau das ist das Problem",
+      "teaser": "Jahrelang scheiterte ich an Routinen, Ordnung und Konzentration. Dann bekam ich die Diagnose ADHS – und endlich ergab mein Leben Sinn. Doch je länger ich mich in der Welt der Diagnostizierten bewege, desto unheimlicher wird mir das Ganze.",
+      "url": "https://www.welt.de/kultur/plus6aabd1c2a9420481bd214be3/psychologie-meine-adhs-diagnose-erklaerte-ploetzlich-alles-genau-das-ist-das-problem.html",
+      "image_url": "https://images.welt.de/6aabd1c2a9420481bd214be3/373b6052884d643273b892a8b84a2d94-master/ci23x11-w200/gettyimages-2187993108-jpg",
+      "image_title": "An ADHS erkrankt und dennoch ADHS-kritisch",
+      "author": "Hannah Lühmann"
+    },
+    {
       "title": "„Ich bin mittlerweile beim neunten Therapeuten. Mein letzter hat mich einfach geghostet“",
       "teaser": "Erst türmt eine Frau aus seiner Lesung, dann fehlt ihm seine Playstation und dann kommen wir endlich zu seiner Depression. Wir haben Tony Tulathimutte getroffen, der der Millennial-Generation aus der wunden Seele spricht.",
       "url": "https://www.welt.de/kultur/literarischewelt/plus6b1003fcd732f4e951de62a7/tony-tulathimutte-ablehnung-hat-fast-nie-gutes-zur-folge-ueber-liebe-und-selbsthass.html",
       "image_url": "https://images.welt.de/6b1003fcd732f4e951de62a7/30ce2a6f020c3e0f04aca48f719332c9-master/ci23x11-w200/gwe00178-jpg",
       "image_title": "18.11.2026, Hamburg: US-amerikanischer Schriftsteller Tony Tulathimutte anlässlich eines Interviews im Hotel Reichshof. Foto: Georg Wendt/Welt",
       "author": "Julian Theilen"
-    },
-    {
-      "title": "Mit Schweröl das grüne Wirtschaftswunder befeuern",
-      "teaser": "Was tun, wenn man aus Atom und Kohle aussteigt? Ein Schwerölkraftwerk einschalten. Es sollte längst abgerissen sein, aber mit der Energiewende qualmt es wieder.",
-      "url": "https://www.welt.de/kultur/stuetzen-der-gesellschaft/plus6b12d836ddca4313c12536bc/in-der-dunkelflaute-mit-schweroel-das-gruene-wirtschaftswunder-befeuern.html",
-      "image_url": "https://images.welt.de/6b12d836ddca4313c12536bc/276b9c785ddc1453f4f48132b4ecdf63/ci23x11-w200/dwosb-don-alphonso-solteas-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "author": "Don Alphonso"
     },
     {
       "title": "„Ich liebe es, Dinge zu erschaffen“ – Anton Corbijn gestaltet die WELT AM SONNTAG",
@@ -352,6 +353,29 @@
       "author": "7 Min"
     },
     {
+      "title": "Haben die Salzburger Festspiele ein Russen-Problem?",
+      "teaser": "Einst forderte er ein härteres Vorgehen Putins gegen seine Gegner. Nun darf der Sänger nicht mehr an der Oper in New York auftreten. In Salzburg aber schon. Der Fall offenbart ein Muster im Umgang mit russischen Musikern.",
+      "url": "https://www.welt.de/kultur/plus6b1bac57dada07c247d81349/der-kreml-und-die-klassikwelt-haben-die-salzburger-festspiele-ein-russen-problem.html",
+      "image_url": "https://images.welt.de/6b1bac57dada07c247d81349/e5438421c364665d53883d4429ee0f86/ci23x11-w200/418205653-jpg",
+      "image_title": "Fotoprobe: \"Macbeth\", Die Neuinszenierung von Macbeth für die Salzburger Festspiele Im Bild: Vladislav Sulimsky SENDUNG: ORF2 - SA - 29.07.2023 - 20:15 UHR. Foto: ORF/Roman Zach-Kiesling. - 20230725_PD8449",
+      "author": "Manuel Brug"
+    },
+    {
+      "title": "„Ein Moloch, der nicht zu fassen ist“ – Ulrich Tukur rechnet mit der deutschen Hauptstadt ab",
+      "teaser": "Sein Sehnsuchts- und Wohnort sei Italien, so Schauspieler Ulrich Tukur. In Berlin fehlten ihm die „echte Substanz“ und der Wille, „großartig zu sein“.",
+      "url": "https://www.welt.de/kultur/",
+      "image_url": "https://images.welt.de/6b228088f68742fe093f1d15/d0d6d360bf19ba24e0f018a3b54973d0-master/ci23x11-w200/dpa-com-20090101-251117-935-959746-jpg",
+      "image_title": "Ulrich Tukur, hier eine Aufnahme aus dem Jahr 2025"
+    },
+    {
+      "title": "„Viele Verstimmungen haben damit zu tun, dass wir zu viel an Vergangenheit und an Zukunft denken“",
+      "teaser": "Wie bewahrt man in schwierigen Zeiten Leichtigkeit? Der Philosoph Michael Hampe klagt über öffentliche Humor­losigkeit, gibt Tipps in der Kunst der Gelassenheit – und erklärt, warum es unfroh macht, in großen Zusammenhängen zu denken.",
+      "url": "https://www.welt.de/kultur/plus6b20ff1df68742fe093efcc4/resilienz-in-krisen-heute-sitzen-die-miesepeter-ueberall-hat-man-den-eindruck.html",
+      "image_url": "https://images.welt.de/6b20ff1df68742fe093efcc4/45b3a9e17ef9d0a8161b076611d54296/ci23x11-w200/gettyimages-1181853350-jpg",
+      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
+      "author": "Nadja Pastega"
+    },
+    {
       "title": "Die Politik ist der letzte große Blockbuster",
       "teaser": "Wer sich lieber eine politische Talkshow als ein Theaterstück ansieht, hat dafür gute Gründe. Während uns die Kulturindustrie mit „Pampe“ abzufüttern scheint, hat sich die Politik in ein viel faszinierenderes Gesamtkunstwerk verwandelt.",
       "url": "https://www.welt.de/kultur/plus6b2134730a225cf940a82a98/politik-ist-der-letzte-blockbuster-waehrend-uns-die-kulturindustrie-mit-pampe-abfuettert-hat-sich-die-politik-in-ein-gesamtkunstwerk-verwandelt.html",
@@ -369,7 +393,7 @@
     {
       "title": "Der Dirigent, der mit 33 schon da ist, wo andere erst nach Jahrzehnten ankommen",
       "teaser": "Er studierte Quantenphysik, wurde von Daniel Barenboim gefördert und gilt als einer der aufregendsten Dirigenten seiner Generation. Im Sommer wartet Bayreuth auf das Ausnahmetalent.",
-      "url": "https://www.welt.de/kultur/plus6b1bba31dada07c247d814bb/thomas-guggeis-der-dirigent-der-mit-33-schon-an-der-opernspitze-steht.html",
+      "url": "https://www.welt.de/kultur/plus6b1bba31dada07c247d814bb/thomas-guggeis-ausnahmetalent-und-einer-der-aufregendsten-dirigenten-seiner-generation.html",
       "image_url": "https://images.welt.de/6b1bba31dada07c247d814bb/ce364003297c4af4211b35e976d049e4-master/ci23x11-w200/thomas-guggeis-c-simon-pauly3-jpg",
       "image_title": "Kraftwerk der Gefühle: Dirigent Thomas Guggeis",
       "author": "Manuel Brug"
@@ -385,7 +409,7 @@
     {
       "title": "„Dann könnte jemand Kontostände verändern“",
       "teaser": "Von Online-Banking bis Bitcoin: Die Sicherheit des Internets hängt an unlösbaren mathematischen „Problemen“. Doch gibt es die im KI-Zeitalter noch? Ein Kryptograf erklärt, warum „die Aufregung angemessen ist“.",
-      "url": "https://www.welt.de/kultur/plus6b1fc5a20a225cf940a80c34/ki-bedroht-sicherheit-im-internet-dann-koennte-jemand-kontostaende-veraendern-warnt-experte.html",
+      "url": "https://www.welt.de/kultur/plus6b1fc5a20a225cf940a80c34/ki-bedroht-sicherheit-im-internet-sicherheitshalber-sollten-wir-schnell-handeln-warnt-experte.html",
       "image_url": "https://images.welt.de/6b1fc5a20a225cf940a80c34/2bb34e8542f7cca6f373cbf9470f9cbc/ci23x11-w200/portrait-prof-dr-jorn-muller-quade-jpg-jpg",
       "image_title": "Mit seinen KI-Agenten haben die Ingenieure des Internets nicht gerechnet",
       "author": "Adrian Lobe"
@@ -441,34 +465,10 @@
     {
       "title": "Der Wettbewerb ums Kind beginnt",
       "teaser": "Jahrelang mussten Eltern um Kita-Plätze betteln – ab jetzt könnte es andersherum laufen: Kindergärten schließen, die Zahl arbeitsloser Erzieher steigt. Eine gute Nachricht für das Kind und seine Seele ist das leider gar nicht.",
-      "url": "https://www.welt.de/kultur/plus6b1946cac5abb272d628ed4c/kita-krise-in-deutschland-erst-fehlten-die-plaetze-jetzt-fehlen-die-kinder-was-dahintersteckt.html",
+      "url": "https://www.welt.de/kultur/plus6b1946cac5abb272d628ed4c/kita-krise-in-deutschland-ploetzlich-muessen-kitas-um-kinder-betteln.html",
       "image_url": "https://images.welt.de/6b1946cac5abb272d628ed4c/ddef047f5c15604e9eefc1a550b03e31-master/ci23x11-w200/gettyimages-2293689745-1-jpg",
       "image_title": "Kinder gesucht! Immer mehr Kitas bleiben leer",
       "author": "Julian Theilen"
-    },
-    {
-      "title": "Hohe Umsätze. Schwache Nachfrage. Undurchschaubare Preise",
-      "teaser": "Garantien haben den Auktionshäusern die großen Lose gesichert. Das Risiko tragen oft Drittanbieter. Und Erben von Meisterwerken treffen auf eine jüngere Generation mit eigenen Vorstellungen vom Kunstmarkt.",
-      "url": "https://www.welt.de/kultur/",
-      "image_url": "https://images.welt.de/6b1a7c76eeb9ac052214dbd6/47bf56896800778f90e6ed4dc7b14251-master/ci23x11-w200/631432027-jpg",
-      "image_title": "Denk’ ich an den Kunstmarkt in der Nacht: Rodin-Skulptur",
-      "author": "Annegret Erhard"
-    },
-    {
-      "title": "„Mein Fleisch lacht, wenn es in Vibrationen versetzt wird“",
-      "teaser": "Doris Uhlich ist für ihre Splitternackt-Choreografien in Österreich weltberühmt. Jetzt wurde sie in Wien mit einer Retrospektive geehrt. Und in ihrem neuesten Stück geht es um eines ihrer Lieblingsthemen: Schleim.",
-      "url": "https://www.welt.de/kultur/",
-      "image_url": "https://images.welt.de/6b17ceac7dc4abf2161df202/fdb5c5c32bfa5394db639c4757165ded-master/ci23x11-w200/uhlich-more-than-naked-c-bernhard-mller-jpg",
-      "image_title": "Szene aus Doris Uhlichs Stück „More Than Naked“",
-      "author": "Jakob Hayner"
-    },
-    {
-      "title": "Fressen und von Siegmund gefressen werden",
-      "teaser": "Die einen beherrschen das Hinterzimmer der Berliner Republik, der andere hat die letzte Volkspartei des Landes hinter sich: Ulrich Siegmund lässt sich nicht einfach demütigen.",
-      "url": "https://www.welt.de/kultur/stuetzen-der-gesellschaft/plus6b1c08e668370b80b098207a/der-cheeseburger-den-die-massen-verstehen-fressen-und-von-siegmund-gefressen-werden.html",
-      "image_url": "https://images.welt.de/6b1c08e668370b80b098207a/1950124a70b53b03a14d7e8a2d1895d0/ci23x11-w200/dwosb-don-alphonso-cheteas-jpg",
-      "image_title": "Kein alternativer Text für dieses Bild vorhanden",
-      "author": "Don Alphonso"
     },
     {
       "title": "Jubiläum der „Spot“-Paintings – Damien Hirst gestaltet die WELT",

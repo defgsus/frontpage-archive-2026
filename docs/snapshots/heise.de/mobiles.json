@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T03:42:20",
+  "timestamp": "2026-12-17T10:39:10",
   "url": "https://www.heise.de/newsticker/mobiles/",
   "response": {
     "status": 200
@@ -20,8 +20,14 @@
   ],
   "articles": [
     {
+      "title": "Android 17 QPR3: Beta 6 mit Bugfixes für Pixel-Geräte",
+      "teaser": "Google hat die sechste Beta von Android 17 QPR3 veröffentlicht. Das Update enthält vornehmlich Bugfixes.",
+      "url": "https://www.heise.de/news/Android-17-QPR3-Beta-6-fuer-Pixel-6a-und-neuer-veroeffentlicht-11564138.html",
+      "image_title": "Android-Logo auf Smartphone vor verschwommenem Hintergrund"
+    },
+    {
       "title": "FAQFragen und Antworten zum digitalen Führerschein",
-      "teaser": "Außer dem Fahrzeugschein kann man nun auch den Führerschein in der i-Kfz-App speichern. Wir beantworten die wichtigsten Fragen aus Nutzersicht.",
+      "teaser": "Außer dem Fahrzeugschein kann man nun auch den Führerschein in der i-Kfz-App speichern. Wir beantworten die wichtigsten Fragen.",
       "url": "https://www.heise.de/ratgeber/FAQ-Grundlegende-Fragen-und-Antworten-zum-digitalen-Fuehrerschein-11528137.html",
       "image_title": "Ausschnitt eines deutschen Führerscheins mit dem Namen Christian Conrad Wölbert"
     },
@@ -36,12 +42,6 @@
       "teaser": "Motorola bereitet die Vorstellung seines eigenen breiten Foldables zur CES 2027 vor. Das Razr Flex 27 erinnert ans iPhone Duo und das Galaxy Z Fold 8.",
       "url": "https://www.heise.de/news/Razr-Flex-27-Motorolas-Antwort-aufs-iPhone-Duo-kommt-zur-CES-11562564.html",
       "image_title": "Eine Hand hält ein Smartphone vor schwarzem Hintergrund."
-    },
-    {
-      "title": "Digitaler Führerscheini-Kfz-App ist bereit für den digitalen Führerschein",
-      "teaser": "Am Mittwoch will die Bundesregierung den digitalen Führerschein offiziell vorstellen, die i-Kfz-App ist jetzt schon so weit.",
-      "url": "https://www.heise.de/news/i-Kfz-App-ist-bereit-fuer-den-digitalen-Fuehrerschein-11562136.html",
-      "image_title": "Screenshot der i-Kfz-App im Play Store mit einem Bild des Führerscheins in der App."
     },
     {
       "title": "Ratgeber27.3 auf iPhone, Mac und iPad: So nutzen Sie die neuen Apple-Funktionen",
@@ -82,6 +82,12 @@
       "title": "Sony ULT Tower 7 im Test: Partybox mit XLR, USB-Stick und wuchtigem Sound",
       "teaser": "Die Sony ULT Tower 7 spielt Musik vom USB-Stick, nimmt Cinch und XLR an und bietet einen 10-Band-EQ. Was kann die 22,8 kg schwere Partybox in der Praxis?",
       "url": "https://www.heise.de/bestenlisten/testbericht/sony-ult-tower-7-im-test-partybox-mit-xlr-usb-stick-und-wuchtigem-sound/hz3xsfp?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
+    },
+    {
+      "title": "i-Kfz-App ist bereit für den digitalen Führerschein",
+      "teaser": "Am Mittwoch will die Bundesregierung den digitalen Führerschein offiziell vorstellen, die i-Kfz-App ist jetzt schon so weit.",
+      "url": "https://www.heise.de/news/i-Kfz-App-ist-bereit-fuer-den-digitalen-Fuehrerschein-11562136.html",
+      "image_title": "Screenshot der i-Kfz-App im Play Store mit einem Bild des Führerscheins in der App."
     },
     {
       "title": "Thunderbird für Android: So sieht der neue Kalender aus",
@@ -135,15 +141,14 @@
       "url": "https://www.heise.de/bestenlisten/testbericht/tozo-nc9-pro-im-test-in-ear-kopfhoerer-mit-touch-case-anc-und-ldac-fuer-45-euro/zf3v3k0?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
     },
     {
-      "title": "Wero startet an der Ladenkasse: Praxistest bei Edeka",
-      "teaser": "Mit Wero kann man nun auch an der Ladenkasse bezahlen. Den Start macht Edeka in der hauseigenen App. Wir haben uns das Verfahren angesehen und ordnen ein.",
-      "url": "https://www.heise.de/news/Wero-ohne-viel-Aufhebens-im-Supermarkt-gestartet-11559608.html",
-      "image_title": "Wero-App auf einem Smartphone"
-    },
-    {
       "title": "NewsUngeplantes Windows-Update und Update-Probleme",
       "url": "https://www.heise.de/news/Ungeplantes-Windows-Update-und-Update-Probleme-11558454.html",
       "image_title": "Windows-Update-Einstellungen auf einem Bildschirm mit dem Hinweis zum Neustart."
+    },
+    {
+      "title": "NewsWero startet an der Ladenkasse: Praxistest bei Edeka",
+      "url": "https://www.heise.de/news/Wero-ohne-viel-Aufhebens-im-Supermarkt-gestartet-11559608.html",
+      "image_title": "Wero-App auf einem Smartphone"
     },
     {
       "title": "NewsUS-Verteidigungsgesetz könnte Cloud-Scans erzwingen",
@@ -154,11 +159,6 @@
       "title": "NewsMicrosoft verpennt Support-Ende und deinstalliert MS365-App-Updates",
       "url": "https://www.heise.de/news/Microsoft-verpennt-Support-Ende-und-deinstalliert-MS365-App-Updates-11560791.html",
       "image_title": "Eine Lupe vergrößert das Logo von Microsoft 365 auf einem Bildschirm."
-    },
-    {
-      "title": "NewsFast alle Saturn-Filialen schließen bundesweit – nur eine bleibt",
-      "url": "https://www.heise.de/news/Saturn-schliesst-alle-Maerkte-bis-auf-den-am-Berliner-Alexanderplatz-11561057.html",
-      "image_title": "Der Saturn Schriftzug und das Firmenlogo an einer Holzlattenfassade"
     },
     {
       "title": "TestsTheA1200 im Test: Wie viel Amiga im neuen, großen Amiga steckt",
