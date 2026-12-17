@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T10:39:11",
+  "timestamp": "2026-12-17T16:58:55",
   "url": "https://www.heise.de/security/",
   "response": {
     "status": 200
@@ -26,15 +26,15 @@
       "image_title": "Das Wort \"ATTACK\" in roten Großbuchstaben inmitten von weißen Ziffern auf schwarzem Grund."
     },
     {
-      "title": "KryptografieVerbreitung und Risiken von ECC mit 256 Bit",
+      "title": "UpdateKryptografieVerbreitung und Risiken von ECC mit 256 Bit",
       "teaser": "Das Vertrauen in die enorm verbreitete elliptische Kurve P-256 und vergleichbare Kryptosysteme schwindet rasant – eine Bestandsaufnahme.",
       "url": "https://www.heise.de/news/Verbreitung-und-Risiken-von-ECC-mit-256-Bit-11556180.html",
       "image_title": "Eine Kette mit einem durchtrennten roten Glied vor dunklem Hintergrund"
     },
     {
-      "title": "AlertIT-SicherheitAngriffe auf 22 Lücken in Cisco ASA, FortiWeb und SAP",
-      "url": "https://www.heise.de/news/Angriffe-auf-22-Luecken-etwa-in-Cisco-ASA-FortiWeb-Veeam-und-SAP-11563882.html",
-      "image_title": "Das Wort \"ATTACK\" in roten Großbuchstaben inmitten von weißen Ziffern auf schwarzem Grund."
+      "title": "AlertPHPKritische Sicherheitslücken in untypischen Setups",
+      "url": "https://www.heise.de/news/PHP-Updates-stopfen-kritische-Luecken-fuer-untypische-Installationen-11564326.html",
+      "image_title": "Hand bedient Touchscreen eines Tablets."
     },
     {
       "title": "Webinar | 21. Januar 2027Zertifizierungen und ihr Nutzen",
@@ -51,6 +51,41 @@
     {
       "title": "Aufzeichnungen im Shop verfügbarKI & Security im Webinar-Bundle",
       "url": "https://shop.heise.de/heise-security-bundle-kuenstliche-intelligenz-und-sicherheit-2026?wt_mc=intern.conf.security.web_ki-agenten.security_buehne_1.teaser.teaser"
+    },
+    {
+      "title": "Was KI-Agentenschwärme gefährlich macht",
+      "teaser": "KI-Agenten tun im Schwarm Dinge, auf die alleine keiner käme – auch gefährliche. IT-Systeme sollten daher für Schwarmüberfälle gewappnet sein.",
+      "url": "https://www.heise.de/hintergrund/Was-KI-Agentenschwaerme-gefaehrlich-macht-11537930.html"
+    },
+    {
+      "title": "Neun Fritzboxen erhalten FritzOS 8.55",
+      "teaser": "Fritz schließt eine kritische Sicherheitslücke per FritzOS-Update. Neun Modelle erhalten es in einem Schwung, darunter die Fritzbox 5690 Pro und 7590 (AX).",
+      "url": "https://www.heise.de/news/Neun-Fritzboxen-erhalten-FritzOS-8-55-11564926.html",
+      "image_title": "Ein Fritz!Box-Router steht auf einem weißen Tisch."
+    },
+    {
+      "title": "AlertMonatliches PHP-Update: Kritische Sicherheitslücken in untypischen Setups",
+      "teaser": "Die PHP-Entwickler schließen kritische Schwachstellen, die Nicht-Standard-Konfigurationen betreffen. Sie drängen zum raschen Upgrade.",
+      "url": "https://www.heise.de/news/PHP-Updates-stopfen-kritische-Luecken-fuer-untypische-Installationen-11564326.html",
+      "image_title": "Hand bedient Touchscreen eines Tablets."
+    },
+    {
+      "title": "iX-Workshop: GenAI für Security – Auditierbare GRC-Assistenten und SOC-Reporting",
+      "teaser": "Im Workshop entwickeln Sie einen GRC-Assistenten und ein SOC-Reporting – praxisnah, auditierbar und compliance-konform.",
+      "url": "https://www.heise.de/news/iX-Workshop-GenAI-fuer-Security-Auditierbare-GRC-Assistenten-und-SOC-Reporting-11548672.html",
+      "image_title": "Generative KI in der Security-Praxis – Governance-konforme Use Cases für GRC und SOC"
+    },
+    {
+      "title": "AlertTeamViewer: Lücken ermöglichen Rechteausweitung und Schreiben von Dateien",
+      "teaser": "TeamViewer verteilt Updates, die hochriskante Schwachstellen in der Fernwartungssoftware schließen. Die Lücken erlauben etwa Rechteausweitung.",
+      "url": "https://www.heise.de/news/TeamViewer-Luecken-ermoeglichen-Rechteausweitung-und-Schreiben-von-Dateien-11564156.html",
+      "image_title": "Das TeamViewer-Logo, betrachtet durch eine Lupe."
+    },
+    {
+      "title": "Gemini Titanium: Googles neue Cyber-KI findet 140 unbekannte Chromium-Lücken",
+      "teaser": "Titanium wurde laut Google als erstes Gemini-Modell gezielt auf das Reverse Engineering von Schadsoftware und Sicherheitstests von KI-Systemen trainiert.",
+      "url": "https://www.heise.de/news/Gemini-Titanium-Googles-neue-Cyber-KI-findet-140-unbekannte-Chromium-Luecken-11564194.html",
+      "image_title": "Weißer Schriftzug „Gemini Titanium“ mit Gemini-Logo vor einem stilisierten blauen Schutzschild."
     },
     {
       "title": "Deutschlands Innenminister möchten IT-Sicherheitsforscher nicht mehr einsperren",
@@ -109,42 +144,6 @@
       "teaser": "In der aktuellen Version von Nagios XI haben die Entwickler unter anderem zwei Sicherheitslücken geschlossen. Bislang gibt es keine Berichte zu Attacken.",
       "url": "https://www.heise.de/news/Monitoring-Software-Nagios-XI-Angreifer-koennen-auf-Passworthashes-zugreifen-11562631.html",
       "image_title": "Eine Hand drückt auf einen großen Knopf mit der Aufschrift Update."
-    },
-    {
-      "title": "Alert„NemesIIS“: Wurm verbreitet sich auf anfälligen IIS-Servern",
-      "teaser": "Die IT-Sicherheitsforscher von Eset haben einen Wurm entdeckt, der die „NemesIIS“ genannte Sicherheitslücke in IIS-Servern ausnutzt.",
-      "url": "https://www.heise.de/news/NemesIIS-Wurm-befaellt-anfaellige-IIS-Server-11562528.html",
-      "image_title": "Ein Finger tippt auf das Warnsymbol eines berührungsempfindlichen Bildschirms"
-    },
-    {
-      "title": "AlertAngriffe auf Lücken in OnlyOffice, NetScaler und vCenter",
-      "teaser": "Aktuell laufen Attacken auf Sicherheitslücken in OnlyOffice, NetScaler und VMware vCenter. Admins sollten rasch handeln.",
-      "url": "https://www.heise.de/news/Angriffe-auf-Luecken-in-OnlyOffice-NetScaler-und-vCenter-11562407.html",
-      "image_title": "Das Wort EXPLOIT inmitten von Binärcode auf einem Bildschirm"
-    },
-    {
-      "title": "BSI-Fristen im Blick: Webinar zur Migration auf quantensichere Kryptografie",
-      "teaser": "Ein heise-security-Webinar zeigt, wie Admins Krypto-Bestände erfassen, TLS-Dienste umstellen und Bibliotheken auf Post-Quanten-Verfahren migrieren.",
-      "url": "https://www.heise.de/news/Webinar-Der-Q-Tag-rueckt-naeher-jetzt-quantensicher-werden-11560312.html",
-      "image_title": "Aufmacherbild Quantensicherheits-Webinar"
-    },
-    {
-      "title": "EU-Abgeordnete nehmen Banken und Plattformen bei Zahlungsbetrug in die Pflicht",
-      "teaser": "Das EU-Parlament hat Zahlungsdiensteverordnung und PSD3 verabschiedet: mehr Betrugsschutz, Transparenz und Pflichten für Banken und Plattformen.",
-      "url": "https://www.heise.de/news/EU-Parlament-beschliesst-neue-Regeln-gegen-Zahlungsbetrug-11562073.html",
-      "image_title": "Ein älterer Mann sitzt vor einem Laptop und hält eine Karte in der Hand."
-    },
-    {
-      "title": "Windows-Updates: Hotpatching-Maschinen erhalten ungeplantes Update",
-      "teaser": "Microsoft räumt Probleme mit den Patches aus dem Dezember auf Hotpatch-Maschinen aus. Cloud Rebuild bekommt zudem Datenbereinigung.",
-      "url": "https://www.heise.de/news/Windows-Updates-Hotpatching-Maschinen-erhalten-ungeplantes-Update-11561474.html",
-      "image_title": "Ein Puzzle mit Windows-Logos und Code-Ausschnitten."
-    },
-    {
-      "title": "Angreifer fälschten über 100 Marken durch Exchange-Online-Spoofing-Lücke",
-      "teaser": "Seit Oktober lief eine Phishing-Kampagne, die mehr als 100 Marken gefälscht hat. Das gelang durch eine Exchange-Online-Schwachstelle.",
-      "url": "https://www.heise.de/news/Angreifer-faelschten-ueber-100-Marken-durch-Exchange-Online-Spoofing-Luecke-11561019.html",
-      "image_title": "Hände tippen auf einer Laptop-Tastatur, darüber ist ein blaues Grafikfenster mit E-Mail-Symbolen eingeblendet."
     },
     {
       "title": "Workshop | 14. – 15.01.2027Sichere Softwareentwicklung: Threat Modeling, Risiken, Schwachstellen",
