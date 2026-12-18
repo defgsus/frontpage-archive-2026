@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T17:22:19",
+  "timestamp": "2026-12-18T21:22:20",
   "url": "https://www.welt.de/wirtschaft/",
   "response": {
     "status": 200
@@ -25,6 +25,21 @@
     }
   ],
   "articles": [
+    {
+      "title": "USA setzen nach Nvidia-Skandal 47 Firmen auf schwarze Liste",
+      "teaser": "Washington befürchtet nach dem Spionage-Skandal, dass die Unternehmen fortschrittliche Nvidia-Technologie nach China umleiten ​oder aus der Ferne Rechenleistung zur Verfügung stellen könnten. ​Unter den betroffenen Firmen ist auch die indonesische Tochter von Megaspeed.",
+      "url": "https://www.welt.de/wirtschaft/",
+      "image_url": "https://images.welt.de/6b258fd427544939c2f0ed99/036ad0cbf209dd475ddc6a1238c5cdbc-master/ci23x11-w200/dpa-com-261218-99-616356-jpg",
+      "image_title": "US-Handelsminister Howard Lutnick vor dem Bankenausschuss des Senats im Kapitol in Washington"
+    },
+    {
+      "title": "Der 30-Cent-Schock – was Deutschlands Autofahrern ab Januar droht",
+      "teaser": "Nie war Tanken in Deutschland so teuer wie 2026. Doch was die meisten nicht ahnen: Nach dem Ende des Tankrabatts und der 12-Uhr-Regel wachen Autofahrer in einer neuen Realität auf – einer abermals deutlich teureren.",
+      "url": "https://www.welt.de/wirtschaft/plus6b254e418046f03a1d38c828/hohe-spritpreise-der-30-cent-schock-was-deutschlands-autofahrern-ab-januar-droht.html",
+      "image_url": "https://images.welt.de/6b254e418046f03a1d38c828/9d90db48d17b10f814cfcba596298039/ci23x11-w200/622146289-jpg",
+      "image_title": "Tankstelle in München",
+      "author": "Daniel Zwick"
+    },
     {
       "title": "Aus für russisches LNG – das sind die Folgen für deutsche Verbraucher",
       "teaser": "Die EU verzichtet ab 2027 vollständig auf russisches Flüssigerdgas. Drohen Verbrauchern deshalb höhere Gasrechnungen? Experten erklären die möglichen Auswirkungen des Importstopps.",
@@ -63,21 +78,6 @@
       "url": "https://www.welt.de/wirtschaft/",
       "image_url": "https://images.welt.de/6b24abe3c696b5361dcb32fb/e4d63e643abb162cf7835e491139416a/ci23x11-w200/dpa-com-261217-936-178289-jpg",
       "image_title": "Kein alternativer Text für dieses Bild vorhanden"
-    },
-    {
-      "title": "Verräterische Daten aus China – hier offenbart sich Nvidias Kontrollverlust",
-      "teaser": "US-Handelsminister Howard Lutnick verteidigte im Senat die Kontrollen gegen Chip-Schmuggel. Neue Daten zeigen jedoch, dass Nvidia-Prozessoren trotz des Verbots in chinesischen und russischen Rechenzentren gelandet sind.",
-      "url": "https://www.welt.de/wirtschaft/plus6b241d5e6ecd7f0d58d72fda/nvidia-verraeterische-daten-aus-china-hier-offenbart-sich-der-kontrollverlust.html",
-      "image_url": "https://images.welt.de/6b241d5e6ecd7f0d58d72fda/d2dcf87c4dd37037c4859f17f9e0b01c-master/ci23x11-w200/2026-12-17t100006z-291502232-rc21zoacyito-rtrmadp-3-nvidia-ceo-congress-jpg",
-      "image_title": "Nvidia-Chef Jensen Huang musste sich vor dem Kongress nicht nur wegen seiner Affären, sondern auch wegen des mutmaßlichen Chip-Schmuggels nach China verantworten",
-      "author": "Benedikt Fuest"
-    },
-    {
-      "title": "25, 50, 75 Prozent – Regeln für neue Teilkrankschreibung stehen fest",
-      "teaser": "Bei längeren Erkrankungen soll künftig eine Teilkrankschreibung möglich sein: Beschäftigte arbeiten dann 25, 50 oder 75 Prozent ihrer üblichen Wochenzeit. So soll sie funktionieren.",
-      "url": "https://www.welt.de/wirtschaft/",
-      "image_url": "https://images.welt.de/6b241bbdc07b4235d0164bdc/cbfb1eb429f4360cdeace2f18af2e5cc-master/ci23x11-w200/dpa-com-261217-935-1815429-jpg",
-      "image_title": "Teilkrankschreibung im Job – wie soll das gehen?"
     },
     {
       "title": "Mehr Alternativen, weniger Risiko",
@@ -265,6 +265,14 @@
       "author": "Hendrikje Rudnick"
     },
     {
+      "title": "Verräterische Daten aus China – hier offenbart sich Nvidias Kontrollverlust",
+      "url": "https://www.welt.de/wirtschaft/plus6b241d5e6ecd7f0d58d72fda/nvidia-verraeterische-daten-aus-china-hier-offenbart-sich-der-kontrollverlust.html"
+    },
+    {
+      "title": "25, 50, 75 Prozent – Regeln für neue Teilkrankschreibung stehen fest",
+      "url": "https://www.welt.de/wirtschaft/article6b241bbdc07b4235d0164bdc/krankschreibung-25-50-75-prozent-neue-regeln-fuer-teilkrankschreibung-stehen-fest.html"
+    },
+    {
       "title": "„Der deutsche Premiummarkt ist vielleicht der schwierigste der Welt“",
       "url": "https://www.welt.de/wirtschaft/plus6b21519904944194581be3ca/byd-der-deutsche-premiummarkt-ist-vielleicht-der-schwierigste-der-welt-sagt-deutschlandchef.html"
     },
@@ -375,14 +383,6 @@
     {
       "title": "„Schwierige Wirtschaftslage“ – Gaststätten rechnen mit schwachem Weihnachtsgeschäft",
       "url": "https://www.welt.de/wirtschaft/article6b2092b60a225cf940a81d0d/gastronomie-schwierige-wirtschaftslage-gaststaetten-rechnen-mit-schwachem-geschaeft-an-weihnachten.html"
-    },
-    {
-      "title": "Warren Buffetts Testament – so viel Geld erhalten Familienmitglieder und Mitarbeiter",
-      "url": "https://www.welt.de/wirtschaft/article6b203b760a225cf940a81a46/warren-buffett-so-viel-hinterlaesst-der-starinvestor-seinen-kindern-und-mitarbeitern.html"
-    },
-    {
-      "title": "„Haben jetzt schon Knappheit“ – Chemiepark kritisiert Importverbot für russisches LNG",
-      "url": "https://www.welt.de/wirtschaft/plus6b1fc1993ac23b09761a4175/gas-haben-jetzt-schon-knappheit-chemieparkbetreiber-kritisiert-verbot-fuer-russisches-lng.html"
     },
     {
       "title": "Bundesrat billigt Führerscheinreform - Bilger: Kosten senken",
@@ -529,6 +529,14 @@
       "author": "Daniel Zwick"
     },
     {
+      "title": "„Haben jetzt schon Knappheit“ – Chemiepark kritisiert Importverbot für russisches LNG",
+      "teaser": "Gas ist in diesem Winter nicht nur knapp, sondern vor allem teuer. Der Betreiber des Chemieparks Leuna rechnet deshalb mit der Abschaltung von Produktionsanlagen. Schuld seien neue Russland-Sanktionen – und der Fracking-Verzicht.",
+      "url": "https://www.welt.de/wirtschaft/plus6b1fc1993ac23b09761a4175/gas-haben-jetzt-schon-knappheit-chemieparkbetreiber-kritisiert-verbot-fuer-russisches-lng.html",
+      "image_url": "https://images.welt.de/6b1fc1993ac23b09761a4175/cb67ca2be3b616dbd6dea287c566f38b/ci23x11-w200/dscf8713-jpeg",
+      "image_title": "Im Chemiepark Leuna gibt es mehr als 30 produzierende Firmen, die auf bezahlbares Gas angewiesen sind",
+      "author": "Joana Lehner"
+    },
+    {
       "title": "Weniger Netto im Januar – jetzt trifft der Koalitionsstreit Millionen Arbeitnehmer",
       "teaser": "Weil sich Union und SPD nicht auf die Einkommensteuerreform einigen können, bekommen Millionen Beschäftigte zum Jahresbeginn weniger Netto als versprochen. Nur eine Gruppe profitiert von der Verzögerung.",
       "url": "https://www.welt.de/wirtschaft/",
@@ -543,14 +551,6 @@
       "image_url": "https://images.welt.de/6b1ac769cb5b5040a94f47d3/bba1a90a2ef321c1757f2834cf2ddbec-master/ci23x11-w200/472803445-jpg",
       "image_title": "Ryanair-Flieger am BER: In diesem Jahr zogen die Iren ihre Flugzeuge vom Hauptstadtflughafen ab.",
       "author": "Steffen Fründt"
-    },
-    {
-      "title": "„Keiner bekommt von mir nur einen Cent“ – Firmenchef feuert alle Mitarbeiter und droht mit Gewalt",
-      "teaser": "In einem wütenden Video rechnet Firmenchef Peer Leithold mit seinen Mitarbeitern ab. Keinen Cent würden sie mehr sehen, sie seien alle entlassen. Der Unternehmer glaubt, man wolle ihm die Firma wegnehmen.",
-      "url": "https://www.welt.de/wirtschaft/",
-      "image_url": "https://images.welt.de/6b1f9f858b14dffe6f152866/19dbe23c75118b6fcc3ba790478b6e7b/ci23x11-w200/bildschirmfoto-2026-12-14-um-08-53-25-png",
-      "image_title": "Unternehmer Peer Leithold in seinem Video",
-      "author": "Cornelia Hendrich"
     }
   ]
 }

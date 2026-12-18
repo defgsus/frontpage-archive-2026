@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T17:22:17",
+  "timestamp": "2026-12-18T21:22:17",
   "url": "https://www.heise.de/newsticker/it/",
   "response": {
     "status": 200
@@ -20,28 +20,27 @@
   ],
   "articles": [
     {
-      "title": "Quishing-Masche: Betrüger verschicken gefälschte apoBank-Schreiben",
-      "teaser": "Kriminelle verschicken erneut gefälschte Briefe im Namen der apoBank, sogar als Einschreiben und mit anderen Maschen. Aber auch andere Banken sind betroffen.",
-      "url": "https://www.heise.de/news/Einschreiben-Quishing-Ausgekluegelte-Betrugsmaschen-zielen-auf-apoBank-Kunden-11563567.html",
-      "image_title": "BRief an einem Angelhaken"
+      "title": "FaktencheckNeues OpenAI-Modell Astra 6.3 erkennt Geschriebenes, ohne es zu sehen",
+      "teaser": "Astra 6.3 soll Handschrift erkennen, PINs erraten, Würfel im Becher simulieren. Wir haben die Clips reproduziert und geprüft.",
+      "url": "https://www.heise.de/news/Faktencheck-Neues-OpenAI-Modell-Astra-erkennt-Geschriebenes-ohne-es-zu-sehen-11566492.html"
     },
     {
-      "title": "Warum man die Vorinstallation von Windows-Notebooks nutzen kann – und sollte",
-      "teaser": "Um das Windows, das Notebookhersteller ab Werk installieren, ranken sich Mythen. Wir klären auf, welche stimmen und was Sie leicht optimieren können.",
-      "url": "https://www.heise.de/ratgeber/Warum-man-die-Vorinstallation-von-Windows-Notebooks-nutzen-kann-und-sollte-11515056.html",
-      "image_title": "Ein Besen wischt Symbole aus einem Laptop-Bildschirm in eine Kehrschaufel."
+      "title": "AlertViele Lücken, erste Exploits: Apple-Nutzer sollten dringend patchen",
+      "teaser": "Ob iPhone, Mac oder iPad: Nutzer sollten Geräte unbedingt auf 27.3 bringen. Für ältere Systeme fehlen teils Patches, auf iOS lauert trotz Update ein Zero-Day.",
+      "url": "https://www.heise.de/news/Viele-Luecken-erste-Exploits-Apple-Nutzer-sollten-dringend-patchen-11566672.html",
+      "image_title": "Zwei MacBooks mit Apple-Logo."
+    },
+    {
+      "title": "Quishing-MascheBetrüger verschicken gefälschte apoBank-Schreiben",
+      "teaser": "Kriminelle versenden erneut gefälschte apoBank-Briefe – teils als Einschreiben. Auch andere Banken sind betroffen.",
+      "url": "https://www.heise.de/news/Einschreiben-Quishing-Ausgekluegelte-Betrugsmaschen-zielen-auf-apoBank-Kunden-11563567.html",
+      "image_title": "BRief an einem Angelhaken"
     },
     {
       "title": "Südkorea will Strafmaß für Cyberattacken verdoppeln",
       "teaser": "Nach einer Welle von Cyberattacken will Südkorea diese künftig härter bestrafen.",
       "url": "https://www.heise.de/news/Suedkorea-will-Strafmass-fuer-Cyberattacken-verdoppeln-11566412.html",
       "image_title": "Handschellen liegen auf einer Computertastatur."
-    },
-    {
-      "title": "BGH: Cookie-Anbieter können selbst für fehlende Einwilligung haften",
-      "teaser": "Der BGH stellt fest, dass neben einem Webseitenbetreiber auch die Anbieter der Cookies selbst für TDDDG-Verstöße haften können. Es kommt auf den Einzelfall an.",
-      "url": "https://www.heise.de/news/BGH-Cookie-Anbieter-koennen-selbst-fuer-fehlende-Einwilligung-haften-11566035.html",
-      "image_title": "Teller mit verschiedenen Weihnachtsplätzchen"
     },
     {
       "title": "RatgeberAngriffe durch KI-Agenten: Wie Sie sich schützen",
@@ -57,9 +56,20 @@
       "url": "https://www.heise.de/tests/Jourist-ScanFellow-Mobile-Aufsichtkamera-fuer-schnelle-Dokumentenscans-im-Test-11503428.html"
     },
     {
+      "title": "KI ohne Cloud: Agenten, Fotobearbeitung & große LLMs jetzt lokal & ohne Abo",
+      "teaser": "Welche Hardware reicht für lokale KI? Wir zeigen den Einstieg und testen große Sprachmodelle, Bild-KI und Agenten.",
+      "url": "https://www.heise.de/bestenlisten/ratgeber/ki-ohne-cloud-agenten-fotobearbeitung-und-grosse-llms-jetzt-lokal-und-ohne-abo/dc486xv?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
+    },
+    {
       "title": "Baseus Spacemate 11-in-1 im Test: Dockingstation sperrt den PC auf Knopfdruck",
       "teaser": "Die Baseus Spacemate 11-in-1 sperrt den PC per Taste und bietet elf Anschlüsse. Ob sie 90 Euro wert ist, zeigt der Test.",
       "url": "https://www.heise.de/bestenlisten/testbericht/baseus-spacemate-11-in-1-im-test-dockingstation-sperrt-den-pc-auf-knopfdruck/fpbfcjl?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
+    },
+    {
+      "title": "BGH: Cookie-Anbieter können selbst für fehlende Einwilligung haften",
+      "teaser": "Der BGH stellt fest, dass neben einem Webseitenbetreiber auch die Anbieter der Cookies selbst für TDDDG-Verstöße haften können. Es kommt auf den Einzelfall an.",
+      "url": "https://www.heise.de/news/BGH-Cookie-Anbieter-koennen-selbst-fuer-fehlende-Einwilligung-haften-11566035.html",
+      "image_title": "Teller mit verschiedenen Weihnachtsplätzchen"
     },
     {
       "title": "Collabora Office: Tippen ohne Warten auf den Server",
@@ -131,18 +141,6 @@
       "teaser": "Dieser Teil der Blogserie zum neuen .NET 11.0 beschäftigt sich mit den Installationsoptionen für Ziel- und Entwicklungssysteme.",
       "url": "https://www.heise.de/blog/Neu-in-NET-11-0-2-Die-Installation-von-NET-11-0-11565482.html",
       "image_title": "Verkehrsschild mit Aufschrift .NET"
-    },
-    {
-      "title": "Apps Lab: Neues Tool vereinfacht Nutzung von Linux-Apps auf Googlebooks",
-      "teaser": "Mit Apps Lab erhalten Googlebooks besseren Support für Linux-Anwendungen. Diese sollen sich dann mehr wie native Anwendungen anfühlen, sagt Google.",
-      "url": "https://www.heise.de/news/Apps-Lab-Neues-Tool-vereinfacht-Nutzung-von-Linux-Apps-auf-Googlebooks-11565801.html",
-      "image_title": "Ein Screenshot eines Bildbearbeitungsprogramms mit geöffnetem Kontextmenü und einer Androidfigur."
-    },
-    {
-      "title": "Model-Schau: Viel Auswahl unter offenen Modellen",
-      "teaser": "Auch kurz vor Weihnachten steht die LLM-Welt ganz und gar nicht still. Neben neuen Modellen gibt es neue Architekturen und Ideen, auch aus Deutschland.",
-      "url": "https://www.heise.de/hintergrund/Model-Schau-Neue-Modelle-Architekturen-und-Ideen-11565444.html",
-      "image_title": "Chatbot und Menschen"
     },
     {
       "title": "NewsBSI zeigt Hinweis auf Schadsoftware auf betroffenen Geräten",
