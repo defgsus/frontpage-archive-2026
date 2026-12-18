@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T11:59:13",
+  "timestamp": "2026-12-18T17:22:24",
   "url": "https://www.heise.de/newsticker/journal/",
   "response": {
     "status": 200
@@ -20,6 +20,18 @@
   ],
   "articles": [
     {
+      "title": "#TGIQF: Das vorweihnachtliche News-Quiz",
+      "teaser": "Von Festtagsruhe keine Spur: In der Woche vor Weihnachten gab es im heise online-Newsticker viele spannende Schlagzeilen. Wir fragen die wichtigsten ab.",
+      "url": "https://www.heise.de/news/TGIQF-Das-vorweihnachtliche-News-Quiz-11566227.html",
+      "image_title": "Ein Weihnachtsbaum auf einer schwimmenden Plattform im Wörthersee"
+    },
+    {
+      "title": "KI-Update Deep-Dive: Sprechende KI-Agenten verändern den Kundenservice",
+      "teaser": "Natürlichere Gespräche, schnellere Antworten: Parloa und OpenAI wollen gemeinsam KI im Kundenservice verbessern.",
+      "url": "https://www.heise.de/news/KI-Update-Deep-Dive-Sprechende-KI-Agenten-veraendern-den-Kundenservice-11555608.html",
+      "image_title": "KI-Update-Logo"
+    },
+    {
       "title": "c’t-Webinar – Wärmepumpentechnik für Einsteiger",
       "teaser": "Auch im Altbau kann eine Wärmepumpe effizient arbeiten. Das Webinar erklärt, welche Gebäudeeigenschaften entscheiden und wie Sie die passende Anlage finden.",
       "url": "https://www.heise.de/news/c-t-Webinar-Waermepumpentechnik-fuer-Einsteiger-11559291.html",
@@ -27,21 +39,9 @@
     },
     {
       "title": "E-Auto als StromspeicherEin Blick auf Wallboxen für V2G und V2H",
-      "teaser": "Neue Vorgaben ab 2027, AC oder DC und erste V2G-Tarife: Wir erklären, welche Wallbox zu welchem E-Auto passt und welche Einschränkungen weiterhin bestehen.",
+      "teaser": "Neue Vorgaben ab 2027, AC oder DC und erste V2G-Tarife: Wir erklären, welche Wallbox zu welchem E-Auto passt.",
       "url": "https://www.heise.de/ratgeber/E-Auto-als-Stromspeicher-Ein-Blick-auf-Wallboxen-fuer-V2G-und-V2H-11488335.html",
       "image_title": "Elektroauto an der heimischen Wallbox"
-    },
-    {
-      "title": "c’t-Story: Die Aufräumer",
-      "teaser": "Im Jahr 2121 blickt man auf 163 Jahre Satellitennutzung zurück, die jede Menge Technikmüll rings um die Erde hinterlassen hat. Gefragt sind Entsorgungsprofis.",
-      "url": "https://www.heise.de/hintergrund/c-t-Story-Die-Aufraeumer-11499999.html",
-      "image_title": "c’t-Story: \"Die Aufräumer\" von Martin Kreft"
-    },
-    {
-      "title": "Freitag: Google beschränkt Suchergebnisse, US-Senat lädt Nvidia-Vorstände vor",
-      "teaser": "Googeln mit nur 30 Treffern + Vorladung wegen Chipschmuggel + Datenlecks etlicher Plattformen + Teenager-Limits bei IG & Facebook + Verbraucherschutz-Podcast",
-      "url": "https://www.heise.de/news/Freitag-Google-beschraenkt-Suchergebnisse-US-Senat-laedt-Nvidia-Vorstaende-vor-11565396.html",
-      "image_title": "Person sitzt in gebeugter Haltung vor einem Laptop; Freitag: Google-Einschränkung, Nvidia-Vorladungen, Datenleck-Potpourri, Social-Media-Jugendschutz & Verbraucherschutz-Podcast"
     },
     {
       "title": "RatgeberE-Auto als Stromspeicher: Ein Blick auf Wallboxen für V2G und V2H",
@@ -54,8 +54,14 @@
       "image_title": "c’t-Story: \"Die Aufräumer\" von Martin Kreft"
     },
     {
-      "title": "TestsMeta Muse ausprobiert: Niedlicher KI-Freund oder gefährliche Datenkrake?",
+      "title": "UpdateTestsMeta Muse ausprobiert: Niedlicher KI-Freund oder gefährliche Datenkrake?",
       "url": "https://www.heise.de/tests/Meta-Muse-ausprobiert-Niedlicher-KI-Agent-mit-verstecktem-Vibe-Coding-11561431.html"
+    },
+    {
+      "title": "Freitag: Google beschränkt Suchergebnisse, US-Senat lädt Nvidia-Vorstände vor",
+      "teaser": "Googeln mit nur 30 Treffern + Vorladung wegen Chipschmuggel + Datenlecks etlicher Plattformen + Teenager-Limits bei IG & Facebook + Verbraucherschutz-Podcast",
+      "url": "https://www.heise.de/news/Freitag-Google-beschraenkt-Suchergebnisse-US-Senat-laedt-Nvidia-Vorstaende-vor-11565396.html",
+      "image_title": "Person sitzt in gebeugter Haltung vor einem Laptop; Freitag: Google-Einschränkung, Nvidia-Vorladungen, Datenleck-Potpourri, Social-Media-Jugendschutz & Verbraucherschutz-Podcast"
     },
     {
       "title": "Vorsicht, Kunde: Rechte bei Produktrückrufen kennen und durchsetzen",
@@ -137,11 +143,6 @@
       "teaser": "3 Jahre Vorbereitung, koordinierte Zugriffe in 13 Ländern: Behörden beschlagnahmen Hunderte Server und Millionen in Kryptowährung der Ransomwarebande Akira.",
       "url": "https://www.heise.de/news/300-Server-offline-Schlag-gegen-Ransomwarebande-Akira-11560735.html",
       "image_title": "Viel Bargeld, ausgebreitet auf einem Tisch. Darüber liegen Aufnäher verschiedener Polizeibehörden."
-    },
-    {
-      "title": "Design für die nächste Serie von Euro-Banknoten steht fest",
-      "teaser": "Der EZB-Rat entscheidet sich für den Entwurf eines Regensburger Designerpaars. Die ersten neuen Banknoten sollen Anfang der 2030er Jahre in Umlauf kommen.",
-      "url": "https://www.heise.de/news/Design-fuer-die-naechste-Serie-von-Euro-Banknoten-steht-fest-11560691.html"
     },
     {
       "title": "NewsBSI zeigt Hinweis auf Schadsoftware auf betroffenen Geräten",
