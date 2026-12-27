@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T17:09:18",
+  "timestamp": "2026-12-27T21:38:08",
   "url": "https://www.heise.de/newsticker/it/",
   "response": {
     "status": 200
@@ -20,8 +20,20 @@
   ],
   "articles": [
     {
+      "title": "Nature.com seit Heiligabend offline: Verlag spricht von Sicherheitsvorfall",
+      "teaser": "Seit Heiligabend sind Nature.com, Springer Nature Link und das Einreichungssystem Snapp nicht erreichbar. Der Verlag meldet einen Sicherheitsvorfall.",
+      "url": "https://www.heise.de/news/Nature-com-seit-Heiligabend-offline-Verlag-spricht-von-Sicherheitsvorfall-11572219.html",
+      "image_title": "Fehlermeldung 503 Service Unavailable von Springer Nature."
+    },
+    {
+      "title": "Cyberangriff auf Adesso: Kundendaten betroffen",
+      "teaser": "Die IT-Beratung Adesso meldet einen Cyberangriff auf Projektmanagement-Tools. Auch Kunden und Behörden wurden informiert.",
+      "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html",
+      "image_title": "Blick auf den Hauptsitz von Adesso in Dortmund"
+    },
+    {
       "title": "Bitkom: Drohnenshows gewinnen an Zustimmung",
-      "teaser": "51 Prozent wären laut Bitkom offen für eine Drohnenshow statt klassischen Feuerwerks. Die Zustimmung ist gegenüber dem Vorjahr gestiegen.",
+      "teaser": "51 Prozent wären laut Bitkom offen für eine Drohnenshow statt eines klassischen Feuerwerks. Die Zustimmung ist gegenüber dem Vorjahr gestiegen.",
       "url": "https://www.heise.de/news/Bitkom-Drohnenshows-gewinnen-an-Zustimmung-11572161.html",
       "image_title": "Front eines Feuerwehrfahrzeugs"
     },
@@ -30,18 +42,6 @@
       "teaser": "Unbekannte haben bei Coinbase Kryptowährung im Wert von vermutlich rund 86 Millionen US-Dollar entwendet.",
       "url": "https://www.heise.de/news/Waehrend-der-Weihnachtstage-Kryptoboerse-Coinbase-erleidet-Cyberangriff-11572151.html",
       "image_title": "Ether-Münzen vor Coinbase-Schriftzug"
-    },
-    {
-      "title": "40C3Warum verschlüsselte Gruppenchats trügerische Sicherheit bieten",
-      "teaser": "Forscher zeigten, dass Ende-zu-Ende-Verschlüsselung nicht vor Manipulation schützt und warum Anbieter nichts tun.",
-      "url": "https://www.heise.de/news/40C3-Warum-verschluesselte-Gruppenchats-truegerische-Sicherheit-bieten-11572173.html",
-      "image_title": "Gabriel Gegenhuber und Aljosha Judmayer bei ihrem Vortrag auf dem 40C3."
-    },
-    {
-      "title": "„Stärken Menschen durch Transparenz“Jensen Huang lehnt klare Nachfolgeregelung für Nvidia ab",
-      "teaser": "Ein Krisenstab soll Nvidia bei einem Ausfall von Jensen Huang weiterführen. Eine klare Nachfolgeregelung lehnt er jedoch ab.",
-      "url": "https://www.heise.de/news/Jensen-Huang-lehnt-klare-Nachfolgeregelung-fuer-Nvidia-ab-11572089.html",
-      "image_title": "Jensen Huang vor einem Mikrofon"
     },
     {
       "title": "RatgeberWorkshop kreativ gestalten mit Pages: So klappt ein Jahresrückblick",
@@ -59,10 +59,21 @@
       "image_title": "Ein Laptop zeigt das Programm KeePassXC, während eine Hand einen Schlüssel einführt"
     },
     {
-      "title": "IT-Sicherheitsvorfall bei Adesso: Auch Kunden werden informiert",
-      "teaser": "Die IT-Beratung Adesso meldet einen Cyberangriff auf Projektmanagement-Tools. Auch Kunden und Behörden wurden informiert.",
-      "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html",
-      "image_title": "Blick auf den Hauptsitz von Adesso in Dortmund"
+      "title": "Die besten Saugroboter im Test: Aufzug für die Wischmopps, Greifarm für Socken",
+      "teaser": "Saugroboter mit Wischfunktion erleichtern den Alltag. Wir zeigen die besten Modelle mit Reinigungsstation aus über 150 Tests.",
+      "url": "https://www.heise.de/bestenlisten/testsieger/die-besten-saugroboter-im-test-aufzug-fuer-die-wischmopps-greifarm-fuer-socken/2dxtvlp?wt_mc=intern.red.bestenlisten.newsticker.rubrikstart.teaser.teaser"
+    },
+    {
+      "title": "40C3: Warum verschlüsselte Gruppenchats trügerische Sicherheit bieten",
+      "teaser": "Auf dem 40C3 zeigten Forscher, dass Ende-zu-Ende-Verschlüsselung nicht vor Manipulation schützt – und warum Anbieter wie WhatsApp das Problem nicht lösen.",
+      "url": "https://www.heise.de/news/40C3-Warum-verschluesselte-Gruppenchats-truegerische-Sicherheit-bieten-11572173.html",
+      "image_title": "Gabriel Gegenhuber und Aljosha Judmayer bei ihrem Vortrag auf dem 40C3."
+    },
+    {
+      "title": "Jensen Huang lehnt klare Nachfolgeregelung für Nvidia ab",
+      "teaser": "Ein Krisenstab soll Nvidia bei einem Ausfall von Jensen Huang weiterführen. Eine klare Nachfolgeregelung lehnt CEO Jensen Huang jedoch ab.",
+      "url": "https://www.heise.de/news/Jensen-Huang-lehnt-klare-Nachfolgeregelung-fuer-Nvidia-ab-11572089.html",
+      "image_title": "Jensen Huang vor einem Mikrofon"
     },
     {
       "title": "40C3: CCC-Sprecherin khaleesi über API-Missbrauch und „Model Citizens“",
@@ -133,18 +144,6 @@
       "teaser": "Über einen manipulierten Patch gelangte Schadcode in Debian testing und Ubuntu 26.10, der Angreifern volle Systemrechte verschaffte. Ein Fix steht bereit.",
       "url": "https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html",
       "image_title": "Das Wort Linux aus Klötzen geformt, eingebettet in ein Feld aus dunklen Säulen."
-    },
-    {
-      "title": "iX-Workshop: Keycloak – der fundierte Einstieg in IAM und SSO",
-      "teaser": "SSO und Multifaktor-Authentifizierung – mehr Sicherheit und einfache Zugangsverwaltung mit dem OpenID-Connect-Provider Keycloak.",
-      "url": "https://www.heise.de/news/iX-Workshop-Keycloak-der-fundierte-Einstieg-in-IAM-und-SSO-11550399.html",
-      "image_title": "iX-Workshop: SSO und IAM mit Keycloak"
-    },
-    {
-      "title": "Neu in .NET 11.0 [3]: Support für 24 Monate, aber nicht für alle Teile",
-      "teaser": ".NET 11.0 ist eine Version mit Standard Term Support (STS) für 24 Monate. Für einige Bibliotheken ist der Support aber deutlich kürzer.",
-      "url": "https://www.heise.de/blog/Neu-in-NET-11-0-3-Support-fuer-24-Monate-aber-nicht-fuer-alle-Teile-11569367.html",
-      "image_title": "Verkehrsschild mit Aufschrift .NET"
     },
     {
       "title": "NewsPseudozufallszahlen statt Messwerte: Hunderte Forschungsarbeiten unter Verdacht",
