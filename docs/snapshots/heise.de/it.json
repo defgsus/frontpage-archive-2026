@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28T08:56:34",
+  "timestamp": "2026-12-28T19:36:45",
   "url": "https://www.heise.de/newsticker/it/",
   "response": {
     "status": 200
@@ -20,27 +20,33 @@
   ],
   "articles": [
     {
-      "title": "Home Assistant: So gelingt Ihr Einstieg mit der Smart-Home-Zentrale für 160 Euro",
-      "teaser": "Mit Home Assistant lässt sich ein lokales, herstellerunabhängiges Smart Home aufbauen. Wir zeigen Hardware, Einrichtung und die erste Automation.",
-      "url": "https://www.heise.de/ratgeber/Home-Assistant-So-gelingt-Ihr-Einstieg-mit-der-Smart-Home-Zentrale-fuer-160-Euro-11524200.html"
+      "title": "Datenleck beim 40C3: Mailinglisten-Archive veröffentlicht",
+      "teaser": "Die Daten stammen von E-Mail-Verteilern der Congress-Orga. Offenbar ursächlich: eine Sicherheitslücke in der webbasierten Archivsoftware.",
+      "url": "https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html",
+      "image_title": "Logo des 40C3"
     },
     {
-      "title": "Lokale KI: Wie weit man mit Mac mini und MacBook Air kommt",
-      "teaser": "Kein Abo, keine Datenpreisgabe: Viel spricht dafür, KI-Modelle selbst zu betreiben statt für ChatGPT & Co. zu blechen. Was bezahlbare Macs dabei leisten.",
-      "url": "https://www.heise.de/tests/Lokale-KI-Wie-weit-man-mit-Mac-mini-und-MacBook-Air-kommt-11570661.html",
-      "image_title": "Roboter in einem Mac mini – Grafik für den Artikel lokale KI auf bezahlbaren Macs."
+      "title": "Root-Zugriff auf Starlink: Hacker knacken Satellitenschüssel",
+      "teaser": "Beim 40C3 präsentierten Georg Felber und Johannes Berndorfer den ersten vollständigen Remote-Exploit des Starlink-Nutzerterminals.",
+      "url": "https://www.heise.de/news/40C3-Erfolgreicher-Root-Zugriff-auf-Starlink-Nutzerterminal-demonstriert-11572662.html",
+      "image_title": "Johannes Berndorfer und Gerog Felber auf der Bühne beim 40C3"
     },
     {
-      "title": "iX-Workshop MS Intune: Mobile Endgeräte und Apps sicher in der Cloud verwalten",
-      "teaser": "Mobile Endgeräte sicher und effektiv verwalten, Sicherheitsrichtlinien festlegen und Unternehmensanwendungen verteilen.",
-      "url": "https://www.heise.de/news/iX-Workshop-MS-Intune-Mobile-Endgeraete-und-Apps-sicher-in-der-Cloud-verwalten-11550439.html",
-      "image_title": "Workshop Mobile Device Management mit Intune"
+      "title": "Google: Maßnahmen sollen Gemini-Modelle am Knacken von Verschlüsselung hindern",
+      "teaser": "Google will nicht, dass man seine KI-Modelle gegen Verschlüsselung nutzt, und trifft technische Vorkehrungen.",
+      "url": "https://www.heise.de/news/Google-Massnahmen-sollen-Gemini-Modelle-am-Knacken-von-Verschluesselung-hindern-11572674.html",
+      "image_title": "Google Deepmind-Logo wird auf einem Bildschrim angezeigt."
     },
     {
-      "title": "Live-Objekterkennung mit eigener KI ohne tiefgehende Kenntnisse",
-      "teaser": "Fertige Modelle und browserbasierte Oberfläche: Wie SenseCraft zusammen mit dem Grove Vision AI V2 den Einstieg in die Live-Objekterkennung zugänglich macht.",
-      "url": "https://www.heise.de/ratgeber/Live-Objekterkennung-mit-eigener-KI-ohne-tiefgehende-Kenntnisse-11527404.html",
-      "image_title": ","
+      "title": "Unbefugter Zugriff auf Mistral-Sandboxes: API-Schlüssel in Gefahr",
+      "teaser": "Unbefugte griffen unlängst auf Sandboxes von Mistral zu. Was genau erbeutet wurde, ist unklar. Darunter könnten aber brisante API-Schlüssel und Quellcode sein.",
+      "url": "https://www.heise.de/news/Mistral-bestaetigt-Cyberangriff-auf-isolierte-Cloud-Umgebungen-von-Vibe-11572604.html",
+      "image_title": "Smartphone mit Mistral-AI-Logo."
+    },
+    {
+      "title": "HintergrundVom Prompt zur Autonomie: Eigene Agentic-AI-Plattformen mit Java konstruieren",
+      "url": "https://www.heise.de/hintergrund/Vom-Prompt-zur-Autonomie-Eigene-Agentic-AI-Plattformen-mit-Java-konstruieren-11567988.html",
+      "image_title": "Eine Person tippt auf einem Laptop, während eine Roboterhand aus dem Bildschirm heraus einer menschlichen Hand entgegenreicht."
     },
     {
       "title": "TestsLokale KI: Wie weit man mit Mac mini und MacBook Air kommt",
@@ -53,15 +59,58 @@
       "image_title": ","
     },
     {
-      "title": "HintergrundBit-Rauschen: Intel plant starken Start ins Jahr 2027",
-      "url": "https://www.heise.de/hintergrund/Bit-Rauschen-Intel-plant-starken-Start-ins-Jahr-2027-11531762.html",
-      "image_title": "Aufmacher Kolumne Bit-Rauschen"
+      "title": "iX-Workshop: Microsoft 365 Copilot für IT-Administratoren",
+      "teaser": "Lernen Sie, wie Sie Microsoft 365 Copilot sicher und datenschutzkonform implementieren.",
+      "url": "https://www.heise.de/news/iX-Workshop-Microsoft-365-Copilot-fuer-IT-Administratoren-11550479.html",
+      "image_title": "Microsoft 365 Copilot für IT-Administratoren"
+    },
+    {
+      "title": "GitHub-Projekt startet macOS 27 nativ auf dem Raspberry Pi 5",
+      "teaser": "Entwickler haben nach eigenen Angaben macOS 27.2.1 auf einem Raspberry Pi 5 zum Laufen gebracht. Der Port läuft ohne VM, aber mit deutlichen Einschränkungen.",
+      "url": "https://www.heise.de/news/GitHub-Projekt-startet-macOS-27-nativ-auf-dem-Raspberry-Pi-5-11572479.html",
+      "image_title": "Der Einplatinencomputer Raspberry Pi 5. Eine kleine grüne Platine mit vielen Schnittstellen."
+    },
+    {
+      "title": "40C3: Ernüchternde Bestandsaufnahme zu humanoiden Robotern",
+      "teaser": "Hamburger Forscher dämpfen Erwartungen an zweibeinige Roboter: Zwischen Fußballplatz, Haushalt und Fabrikhalle fehlen noch Daten, Safety und offene Hardware.",
+      "url": "https://www.heise.de/news/40C3-Humanoide-Roboter-viel-Hype-geringe-Alltagstauglichkeit-11572445.html",
+      "image_title": "Ein kleiner, schwarzer, humanoider Roboter auf der Bühne des 40C3."
+    },
+    {
+      "title": "macOS: ChatGPT-App verliert Intel-Unterstützung",
+      "teaser": "Künftig können Besitzer von x86-Apple-Rechnern die Desktop-App von OpenAI nicht mehr nutzen. Doch bei dieser Abkündigung bleibt es nicht.",
+      "url": "https://www.heise.de/news/macOS-ChatGPT-App-verliert-Intel-Unterstuetzung-11572275.html",
+      "image_title": "Logo von OpenAI (mit Glitch)"
+    },
+    {
+      "title": "Webinar: Der Q-Tag rückt näher – jetzt quantensicher werden!",
+      "teaser": "Krypto-Bestandsaufnahme, TLS-Dienste umstellen und Bibliotheken auf Post-Quanten-Verfahren migrieren - unser Webinar zeigt, wie Sie diese Aufgaben angehen.",
+      "url": "https://www.heise.de/news/Webinar-Der-Q-Tag-rueckt-naeher-jetzt-quantensicher-werden-11565984.html",
+      "image_title": "Aufmacherbild Quantensicherheits-Webinar"
+    },
+    {
+      "title": "40C3: Warum ein geknackter Bahnfunk noch keinen Zug steuert",
+      "teaser": "Die GSM-R-Verschlüsselung ist geknackt, Fahrbefehle lassen sich damit nicht fälschen. Auf dem 40C3 erklären Forschende, warum – und was das für FRMCS heißt.",
+      "url": "https://www.heise.de/news/40C3-Warum-ein-geknackter-Bahnfunk-noch-keinen-Zug-steuert-11572289.html",
+      "image_title": "Screenshot von der Präsentation"
     },
     {
       "title": "40C3: Forscher zeigt Weitergabe und Diebstahl von Identitäten bei d-you",
       "teaser": "Martin Tschirsich hat auf dem 40C3 Schwächen der „d-you“-Wallet aufgezeigt. Mit nachgebauter App konnte er in der Sandbox fremde digitale Identitäten kapern.",
       "url": "https://www.heise.de/news/40C3-Forscher-zeigt-Weitergabe-und-Diebstahl-von-Identitaeten-bei-d-you-11572305.html",
       "image_title": "Screenshot aus dem Talk: Martin Tschirsich erklärt PID"
+    },
+    {
+      "title": "iX-Workshop MS Intune: Mobile Endgeräte und Apps sicher in der Cloud verwalten",
+      "teaser": "Mobile Endgeräte sicher und effektiv verwalten, Sicherheitsrichtlinien festlegen und Unternehmensanwendungen verteilen.",
+      "url": "https://www.heise.de/news/iX-Workshop-MS-Intune-Mobile-Endgeraete-und-Apps-sicher-in-der-Cloud-verwalten-11550439.html",
+      "image_title": "Workshop Mobile Device Management mit Intune"
+    },
+    {
+      "title": "Bit-Rauschen: Intel plant starken Start ins Jahr 2027",
+      "teaser": "Im Januar stellt Intel den Core Ultra 4000 vor, der Apples M5 auf die Pelle rückt. Auch AMD und Apple planen neue Chips und viele Rechenzentren sind im Bau.",
+      "url": "https://www.heise.de/hintergrund/Bit-Rauschen-Intel-plant-starken-Start-ins-Jahr-2027-11531762.html",
+      "image_title": "Aufmacher Kolumne Bit-Rauschen"
     },
     {
       "title": "Die besten Saugroboter im Test: Aufzug für die Wischmopps, Greifarm für Socken",
@@ -75,7 +124,7 @@
       "image_title": "Fehlermeldung 503 Service Unavailable von Springer Nature."
     },
     {
-      "title": "Cyberangriff auf Adesso: Kundendaten betroffen",
+      "title": "UpdateCyberangriff auf Adesso: Kundendaten betroffen",
       "teaser": "Die IT-Beratung Adesso meldet einen Cyberangriff auf Projektmanagement-Tools. Auch Kunden und Behörden wurden informiert.",
       "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html",
       "image_title": "Blick auf den Hauptsitz von Adesso in Dortmund"
@@ -99,54 +148,6 @@
       "image_title": "Gabriel Gegenhuber und Aljosha Judmayer bei ihrem Vortrag auf dem 40C3."
     },
     {
-      "title": "Jensen Huang lehnt klare Nachfolgeregelung für Nvidia ab",
-      "teaser": "Ein Krisenstab soll Nvidia bei einem Ausfall von Jensen Huang weiterführen. Eine klare Nachfolgeregelung lehnt CEO Jensen Huang jedoch ab.",
-      "url": "https://www.heise.de/news/Jensen-Huang-lehnt-klare-Nachfolgeregelung-fuer-Nvidia-ab-11572089.html",
-      "image_title": "Jensen Huang vor einem Mikrofon"
-    },
-    {
-      "title": "40C3: CCC-Sprecherin khaleesi über API-Missbrauch und „Model Citizens“",
-      "teaser": "Der CCC-Hackerkongress ist neu in den Hamburger Messehallen. Wie das den 40C3 verändert, erläutert CCC-Sprecherin khaleesi im Gespräch.",
-      "url": "https://www.heise.de/news/40C3-CCC-Sprecherin-khaleesi-ueber-API-Missbrauch-und-Model-Citizens-11572075.html",
-      "image_title": "Eine Frau steht vor einem Kongresslogo und dem Text Sicherheitspanne bei Hackern"
-    },
-    {
-      "title": "Tanium Converge 2026: Dem KI-Wildwuchs begegnen",
-      "teaser": "Endpoint-Security-Spezialist Tanium nutzte seine Hauskonferenz, um Kurs in Richtung Agentic Defense zu setzen. Das hat auch mit den Usern zu tun. Ein Rückblick.",
-      "url": "https://www.heise.de/hintergrund/Tanium-Converge-2026-Dem-KI-Wildwuchs-begegnen-11571853.html",
-      "image_title": "Tanium-CTO Harman Kaur mit Podcaster Steven Bartlett auf der Tanium Converge 2026"
-    },
-    {
-      "title": "iX-Workshop: Active Directory Hardening – Vom Audit zur sicheren Umgebung",
-      "teaser": "Lernen in einer Übungsumgebung: Sicherheitsrisiken in der Windows-Active-Directory-Infrastruktur erkennen und beheben, um die IT vor Cyberangriffen zu schützen.",
-      "url": "https://www.heise.de/news/iX-Workshop-Active-Directory-Hardening-Vom-Audit-zur-sicheren-Umgebung-11550429.html",
-      "image_title": "Active Directory Hardening - Vom Audit zur sicheren Umgebung"
-    },
-    {
-      "title": "Sicherheitsvorfall bei Yotpo betrifft Millionen Onlinekunden weltweit",
-      "teaser": "IKEA, Flaconi, Patagonia und andere melden den Abfluss von Kundendaten. Millionen sind betroffen. Dahinter steckt ein Vorfall bei einem globalen Dienstleister.",
-      "url": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html",
-      "image_title": "Online-Shop auf dem Smartphone-Bildschirm"
-    },
-    {
-      "title": "Speicherkrise könnte durch noch längere Rahmenverträge anhalten",
-      "teaser": "Samsung und SK Hynix haben laut einem Bericht aus Südkorea ihre Langzeitverträge von vier auf sieben Jahre erweitert. DRAM und SSDs könnten teuer bleiben.",
-      "url": "https://www.heise.de/news/Speicherkrise-koennte-durch-noch-laengere-Rahmenvertraege-anhalten-11571909.html",
-      "image_title": "Eine Hand hält Speichermodule wie einen Fächer mit Spielkarten, im Hintergrund weitere DIMMs in Sortierkästen."
-    },
-    {
-      "title": "Ruby 4.1 beschleunigt parallele Programme und spart Speicher",
-      "teaser": "Mit Ruby 4.1 sollen Programme, die ihre Arbeit auf mehrere Kerne verteilen, deutlich schneller laufen. Der JIT-Compiler ZJIT gilt jetzt als produktionsreif.",
-      "url": "https://www.heise.de/news/Ruby-4-1-beschleunigt-parallele-Programme-und-spart-Speicher-11571881.html",
-      "image_title": "Ein grafisches Symbolbild, welches das Ruby-Logo, einen Rubin, auf einem Notebookdisplay zeigt."
-    },
-    {
-      "title": "iX-Workshop: Multiagentensysteme entwickeln und in eigene Software integrieren",
-      "teaser": "Üben Sie direkt am Code, wie Sie aus spezialisierten KI-Agenten ein eigenes Multiagentensystem aufbauen, das komplexe Aufgaben automatisiert erledigen kann.",
-      "url": "https://www.heise.de/news/iX-Workshop-Multiagentensysteme-entwickeln-und-in-eigene-Software-integrieren-11544060.html",
-      "image_title": "stilisierte Roboter sieben Mechaniker arbeiten an einem Rennwagen; links oben ein gelber Kreis mit weißer Schrift \"iX-Workshop\" (Dieses Bild wurde mit KI generiert)"
-    },
-    {
       "title": "NewsPseudozufallszahlen statt Messwerte: Hunderte Forschungsarbeiten unter Verdacht",
       "url": "https://www.heise.de/news/Pseudozufallszahlen-statt-Messwerte-Hunderte-Forschungsarbeiten-unter-Verdacht-11571743.html",
       "image_title": "Eine Lupe liegt auf ausgedruckten Finanzdaten und Diagrammen."
@@ -157,14 +158,14 @@
       "image_title": "Schwebende Inseln, Wasserfälle und überwucherte Ruinen in VR-Rollenspiel „Zenith: The Last City“."
     },
     {
+      "title": "NewsSicherheitsvorfall bei Yotpo betrifft Millionen Onlinekunden weltweit",
+      "url": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html",
+      "image_title": "Online-Shop auf dem Smartphone-Bildschirm"
+    },
+    {
       "title": "HintergrundVirtual Reality läuft die Zeit davon",
       "url": "https://www.heise.de/hintergrund/Virtual-Reality-laeuft-die-Zeit-davon-11560617.html",
       "image_title": "Eine Hand greift nach den kompakten Meta VR Glasses, die per Kabel mit einem externen Taschencomputer verbunden sind."
-    },
-    {
-      "title": "NewsFehlwarnung vor 40C3: „Hamburg verlassen!” stammt von einem Troll",
-      "url": "https://www.heise.de/news/Fehlwarnung-vor-40C3-Hamburg-verlassen-stammt-von-einem-Troll-11571861.html",
-      "image_title": "Logo des 40C3, daneben steht \"MODEL_ CITIZENS\""
     },
     {
       "title": "RatgeberKI-Jahresrückblick 2026: Was lokale KI jetzt wirklich kann",
