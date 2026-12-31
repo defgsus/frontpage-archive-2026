@@ -37,7 +37,8 @@ I'm in the habit of creating one repo every year, which each is about 1 gig in s
 - https://github.com/defgsus/frontpage-archive-2023
 - https://github.com/defgsus/frontpage-archive-2024
 - https://github.com/defgsus/frontpage-archive-2025
-- https://github.com/defgsus/frontpage-archive-2026
+- https://github.com/defgsus/frontpage-archive-2026 **(this one)**
+- https://github.com/defgsus/frontpage-archive-2027 (next one)
 
 However, i'm not so much in the habit of checking often, if the scrapers still work. 
 Here is a plot of the number of new articles per month and publisher:
